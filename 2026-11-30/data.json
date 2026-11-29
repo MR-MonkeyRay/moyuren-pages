@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026/11/30 02:09:01",
+  "updated_at": 1795975741611,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期一",
+  "lunar_date": "十月廿二",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.11",
+    "day": "30",
+    "week_cn": "星期一",
+    "week_en": "Mon",
+    "lunar_year": "丙午年",
+    "lunar_date": "十月廿二",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 5,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "大雪",
+    "name_en": "Major Snow",
+    "days_left": 7,
+    "date": "2026-12-07",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "沐浴",
+      "捕捉",
+      "畋猎"
+    ],
+    "ji": [
+      "嫁娶",
+      "纳采",
+      "订盟",
+      "安床"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 22,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 32,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 46,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 67,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 82,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 98,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 99,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 102,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 124,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 130,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "气象台：湖北、湖南、江西等地下周局部气温或回暖至 30℃，较常年同期偏高 10℃左右",
+    "今年前 10 个月物流业总收入 12.3 万亿元，同比增长 4.2%，稳中有进、持续向优",
+    "数据显示：全国电视开机率已降至 30%，开机广告、套娃会员劝退用户",
+    "多所高校打假 “同等学力申硕”：交费包过、不用上课、免试入学都是虚假宣传",
+    "澳门居民珠海养老服务落地：每人每月补助 5000 元，参与计划的澳门居民须年满 65 岁",
+    "国产全磁悬浮人工心脏已上市：重量仅 90 克，已落地全国超 150 家医院，覆盖 8 岁到 90 岁人群",
+    "青海发现一具保存完好的南方猛犸象头骨化石，系国内首次",
+    "国际金价大幅上涨重返 3650 美元，创三周来首次周线上涨，国内金饰克价涨至 1092 元",
+    "神舟二十三号和神舟二十四号航天员完成在轨交接，3 名航天员将携 “神秘礼物” 返回地球",
+    "巴基斯坦庆祝航天员进入太空，宣布将每年的 11 月 25 日定为本国 “航天纪念日”",
+    "全球最大 “人造太阳” 迎新进展：托卡马克装配提速，剩余模块或于明年二季度就位",
+    "日本拟调整 “老人” 定义：将现行的老年人标准从 65 岁上调至 70 岁或 75 岁",
+    "法国经济自二季度起已进入技术性轻微衰退，标普下调法国主权信用评级展望至负面",
+    "美国联合忠诚银行被关闭，总资产约 59 亿美元，为两年多来美最大银行倒闭案",
+    "近 30 万加拿大民众要求驱逐美国大使，实名联署请愿书已提交国会"
+  ],
+  "news_meta": {
+    "date": "2026-11-29",
+    "updated": "2026-11-29T08:02:00+08:00",
+    "updated_at": 1795910541440
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "工作再累，一天也是24小时；摸鱼再爽，一天也是24小时。既然都是24小时，为什么不选择爽呢？"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3606.49,
+        "change": 129.61,
+        "change_pct": 3.73,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10814.02,
+        "change": 729.98,
+        "change_pct": 7.24,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2443.96,
+        "change": 254.14,
+        "change_pct": 11.61,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22694.77,
+        "change": 467.89,
+        "change_pct": 2.11,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50774.94,
+        "change": 591.99,
+        "change_pct": 1.18,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/11/30 02:09:07",
+    "updated_at": 1795975747028,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "189.5",
+    "sell_price": "283.5",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "anodization",
+    "phonetic": null,
+    "translation": "[化] 阳极化",
+    "definition": null,
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-11-29",
+  "stale_sources": [],
+  "schema_version": 1
+}

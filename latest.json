@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026/11/30 17:41:27",
-  "updated_at": 1796031687355,
+  "date": "2026-12-01",
+  "updated": "2026/12/01 07:15:12",
+  "updated_at": 1796080512294,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期一",
-  "lunar_date": "十月廿二",
+  "weekday": "星期二",
+  "lunar_date": "十月廿三",
   "is_crazy_thursday": false,
   "date_info": {
-    "year_month": "2026.11",
-    "day": "30",
-    "week_cn": "星期一",
-    "week_en": "Mon",
+    "year_month": "2026.12",
+    "day": "1",
+    "week_cn": "星期二",
+    "week_en": "Tue",
     "lunar_year": "丙午年",
-    "lunar_date": "十月廿二",
+    "lunar_date": "十月廿三",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 5,
+    "days_left": 4,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "大雪",
     "name_en": "Major Snow",
-    "days_left": 7,
+    "days_left": 6,
     "date": "2026-12-07",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "祭祀",
-      "沐浴",
-      "捕捉",
-      "畋猎"
+      "开市",
+      "纳财",
+      "出行",
+      "祭祀"
     ],
     "ji": [
-      "嫁娶",
-      "纳采",
-      "订盟",
-      "安床"
+      "移徙",
+      "入宅",
+      "出火",
+      "入殓"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 22,
+      "days_left": 21,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 32,
+      "days_left": 31,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 46,
+      "days_left": 45,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 67,
+      "days_left": 66,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 82,
+      "days_left": 81,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 98,
+      "days_left": 97,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 99,
+      "days_left": 98,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 102,
+      "days_left": 101,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 124,
+      "days_left": 123,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 130,
+      "days_left": 129,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "moyu_quote",
     "title": "🐟 摸鱼语录",
-    "text": "工作再累，一天也是24小时；摸鱼再爽，一天也是24小时。既然都是24小时，为什么不选择爽呢？"
+    "text": "认真上班的人不一定会升职加薪，但会认真摸鱼的人一定会快乐无边。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -224,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 50774.94,
-        "change": 591.99,
-        "change_pct": 1.18,
+        "price": 50823.73,
+        "change": 48.79,
+        "change_pct": 0.1,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/11/30 17:41:33",
-    "updated_at": 1796031693732,
+    "updated": "2026/12/01 07:15:18",
+    "updated_at": 1796080518313,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,20 +242,20 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "783.87",
-    "sell_price": "780.87",
+    "today_price": "188.6",
+    "sell_price": "277.8",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "bustards",
-    "phonetic": null,
-    "translation": "(bustard 的复数) n. 大鸨",
-    "definition": "plural of bustard\nn. large heavy-bodied chiefly terrestrial game bird capable of powerful swift flight; classified with wading birds but frequents grassy steppes",
+    "word": "hangnails",
+    "phonetic": "'hæŋ.neɪl",
+    "translation": "na. (手指上的)倒刺\n[网络] 肉刺；倒拉刺；手指头的倒拉刺",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-11-30",
   "stale_sources": [],
   "schema_version": 1

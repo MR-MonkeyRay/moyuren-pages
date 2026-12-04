@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "updated": "2026/12/05 01:24:43",
+  "updated_at": 1796405083907,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期六",
+  "lunar_date": "十月廿七",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "5",
+    "week_cn": "星期六",
+    "week_en": "Sat",
+    "lunar_year": "丙午年",
+    "lunar_date": "十月廿七",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "大雪",
+    "name_en": "Major Snow",
+    "days_left": 2,
+    "date": "2026-12-07",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "塑绘",
+      "会亲友",
+      "安机械",
+      "塞穴"
+    ],
+    "ji": [
+      "嫁娶",
+      "开市",
+      "祈福",
+      "斋醮"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 17,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 27,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 41,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 62,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 77,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 93,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 94,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 97,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 119,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 125,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "超强厄尔尼诺峰值状态将持续，本月将有 4 次冷空气，分别为：4 日至 8 日，强度偏强；10 日至 12 日、22 日至 24 日、28 日至 30 日，均为中等强度",
+    "中疾控：流感病毒检测阳性率继续上升，全国整体处于中流行水平",
+    "机构：重点城市二手住宅 11 月成交同比增 17%，港澳居民赴大湾区购房需求升温",
+    "四川户籍再放开：成都全域取消积分落户，省内其他地区持续推进城镇落户 “零门槛”",
+    "广东 “五险一金” 将变 “六险一金”：2027 年初全省职工将参保缴费 “长护险” 并纳入保障范围",
+    "2026 字节跳动奖学金名单公布：24 位青年研究者各获 20 万元，平均 25 岁，有本科生首次入选",
+    "两办：全面推行中小学校教师交流轮岗，严禁以升学率等奖评学校和师生",
+    "央行：12 月 4 日开展 8000 亿元买断式逆回购操作，期限为 3 个月",
+    "港交所拟增设两个交易时段：最早 6 时开、最晚翌日凌晨 1 时收，5.5 小时扩至 19 小时",
+    "世界经济论坛：预计到 2032 年，AI 将带来 1900 万个新岗位并淘汰 1800 万个岗位",
+    "瑞银报告：今年全球亿万富豪人数超 3300 人，总财富增长近 25% 再创新高",
+    "美国上周首次申领失业救济人数为 18.1 万人，为 1969 年以来最低水平",
+    "全球气温偏离幅度创纪录：11 月平均气温较工业化前水平高出 2℃，为有记录以来的首次",
+    "朝鲜跆拳道申遗成功，成为朝鲜第 6 项人类非物质文化遗产，韩总统：遗憾没能共同申遗",
+    "日本小林制药 “保健品事件” 最新研究：超 3400 人就医，仅三成患者肾功能基本恢复"
+  ],
+  "news_meta": {
+    "date": "2026-12-04",
+    "updated": "2026-12-04T08:20:00+08:00",
+    "updated_at": 1796343600000
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "工作再累，一天也是24小时；摸鱼再爽，一天也是24小时。既然都是24小时，为什么不选择爽呢？"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [],
+    "updated": "2026/12/05 01:24:49",
+    "updated_at": 1796405089548,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": true
+    },
+    "is_stale": true,
+    "is_data_missing": true
+  },
+  "gold_price": {
+    "today_price": "206.1",
+    "sell_price": "277.7",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "genuflects",
+    "phonetic": "ˈdʒenjəˌflekts",
+    "translation": "v. 屈膝（尤指宗教礼节中）( genuflect的第三人称单数 )",
+    "definition": "v bend the knees and bow in church or before a religious superior or image\nv bend the knees and bow in a servile manner",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-04",
+  "stale_sources": [],
+  "schema_version": 1
+}

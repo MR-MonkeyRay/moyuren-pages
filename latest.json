@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated": "2026/12/05 01:24:43",
-  "updated_at": 1796405083907,
+  "updated": "2026/12/05 08:06:10",
+  "updated_at": 1796429170357,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -180,27 +180,77 @@
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/05 01:24:49",
-    "updated_at": 1796405089548,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3618.69,
+        "change": -45.33,
+        "change_pct": -1.24,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10701.06,
+        "change": -334.14,
+        "change_pct": -3.03,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2354.09,
+        "change": -110.42,
+        "change_pct": -4.48,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22272.52,
+        "change": -264.1,
+        "change_pct": -1.17,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50760.79,
+        "change": -396.08,
+        "change_pct": -0.77,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/05 08:06:18",
+    "updated_at": 1796429178408,
     "trading_day": {
       "A": false,
       "HK": false,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": {
-    "today_price": "206.1",
-    "sell_price": "277.7",
+    "today_price": "205.3",
+    "sell_price": "292",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "genuflects",
-    "phonetic": "ˈdʒenjəˌflekts",
-    "translation": "v. 屈膝（尤指宗教礼节中）( genuflect的第三人称单数 )",
-    "definition": "v bend the knees and bow in church or before a religious superior or image\nv bend the knees and bow in a servile manner",
+    "word": "ostensive",
+    "phonetic": "ɔs'tensiv",
+    "translation": "a. 直接表示的, 诡称的, 表面的, 外表的",
+    "definition": "s. manifestly demonstrative",
     "collins": null,
     "oxford": false,
     "tag": []

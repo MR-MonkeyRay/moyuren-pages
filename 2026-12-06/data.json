@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-06",
+  "updated": "2026/12/06 01:26:37",
+  "updated_at": 1796491597040,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期日",
+  "lunar_date": "十月廿八",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "6",
+    "week_cn": "星期日",
+    "week_en": "Sun",
+    "lunar_year": "丙午年",
+    "lunar_date": "十月廿八",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "大雪",
+    "name_en": "Major Snow",
+    "days_left": 1,
+    "date": "2026-12-07",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "纳采",
+      "移徙",
+      "纳财",
+      "开市"
+    ],
+    "ji": [
+      "开仓",
+      "盖屋",
+      "造桥",
+      "祭祀"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 16,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 26,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 40,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 61,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 76,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 92,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 93,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 96,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 118,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 124,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "11 月中国物流业景气指数为 50.9%，较上月有小幅回落，但已连续 7 个月保持扩张",
+    "今年中国电子竞技产业收入达 300.61 亿元，同比增长 2.49%；用户规模超 4.96 亿人，同比增长 0.26%",
+    "两部门出台新规：全链条治理涉企乱收费，为企业减负，将于 2027 年 1 月 1 日起施行",
+    "北京对共有产权房产权份额转让公开征求意见：放宽申购条件、取消持有年限、放开二套",
+    "教育部：我国已建成世界上规模最大且有质量的基础教育体系，总体达到世界高收入国家平均水平",
+    "中国 3 件被盗文物从法国成功追回，包括一对罕见的带盖礼器青铜豆和一件青铜镈钟",
+    "宁波宣布发现我国目前年代最早、埋藏最深的海岸贝丘遗址，将中华海洋文化溯源至一万年前",
+    "通过 “闲鱼” 等二手交易平台出售闲置物品是否需缴纳个税？官方回应：个人折价出售闲置物品无需缴纳个税",
+    "农夫山泉钟睒睒捐价值 100 亿元股份建钱塘大学，此前宣布计划未来 10 年内捐赠 400 亿元建大学",
+    "经合组织将 2026 年全球经济增速预期从 2.9% 上调至 3.2%，2027 年预期由 3% 上调至 3.3%",
+    "2026 年全球女运动员收入榜公布：谷爱凌 2730 万美元位居第四，郑钦文 2450 万美元位居第五",
+    "泰国发布七项保护游客安全措施：近期发生多起游客在泰失踪失联事件",
+    "法国贫困人口数创 20 年新高，报告称有 560 万人生活在贫困线以下，经济增长欧洲垫底",
+    "美国月球探测器一个轮子失窃，估值超 4 万美元，挂网上标价 2000 美元出售，嫌疑人系前 NASA 承包商",
+    "联合国称尚未收到出席 2026 年 G20 迈阿密峰会的邀请，以往联合国方面通常会被邀请参会"
+  ],
+  "news_meta": {
+    "date": "2026-12-05",
+    "updated": "2026-12-05T08:37:00+08:00",
+    "updated_at": 1796431060348
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "老板赚的是我们加班的钱，我摸的是老板的鱼。谁占便宜还不一定呢。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3618.69,
+        "change": -45.33,
+        "change_pct": -1.24,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10701.06,
+        "change": -334.14,
+        "change_pct": -3.03,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2354.09,
+        "change": -110.42,
+        "change_pct": -4.48,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22272.52,
+        "change": -264.1,
+        "change_pct": -1.17,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50760.79,
+        "change": -396.08,
+        "change_pct": -0.77,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/06 01:26:42",
+    "updated_at": 1796491602921,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "205",
+    "sell_price": "291",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "inadvisable",
+    "phonetic": ".inәd'vaizәbl",
+    "translation": "a. 不妥当的, 不明智的, 失策的",
+    "definition": "a. not prudent or wise; not recommended\ns. not advisable",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-05",
+  "stale_sources": [],
+  "schema_version": 1
+}

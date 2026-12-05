@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "updated": "2026/12/06 01:26:37",
-  "updated_at": 1796491597040,
+  "updated": "2026/12/06 07:26:02",
+  "updated_at": 1796513162541,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/06 01:26:42",
-    "updated_at": 1796491602921,
+    "updated": "2026/12/06 07:26:08",
+    "updated_at": 1796513168224,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -247,10 +247,10 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "inadvisable",
-    "phonetic": ".inәd'vaizәbl",
-    "translation": "a. 不妥当的, 不明智的, 失策的",
-    "definition": "a. not prudent or wise; not recommended\ns. not advisable",
+    "word": "shushes",
+    "phonetic": "ʃʌʃiz",
+    "translation": "v. 嘘, 别出声( shush的第三人称单数 )",
+    "definition": "v silence (someone) by uttering `shush!'",
     "collins": null,
     "oxford": false,
     "tag": []

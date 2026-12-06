@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "updated": "2026/12/06 12:14:45",
-  "updated_at": 1796530485460,
+  "updated": "2026/12/06 21:52:05",
+  "updated_at": 1796565125274,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/06 12:14:51",
-    "updated_at": 1796530491930,
+    "updated": "2026/12/06 21:52:10",
+    "updated_at": 1796565130581,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -242,15 +242,15 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "813",
-    "sell_price": "810",
+    "today_price": "205",
+    "sell_price": "291",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "mundaneness",
-    "phonetic": "dj:'mʌndenɪs",
-    "translation": "n. 俗世; 宇宙",
-    "definition": "n. the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment\nn. the quality of being commonplace and ordinary",
+    "word": "herniate",
+    "phonetic": "'hә:nieit",
+    "translation": "vi. 患疝气\n[医] 成疝, 突出",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

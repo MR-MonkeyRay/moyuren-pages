@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "updated": "2026/12/06 21:52:05",
-  "updated_at": 1796565125274,
+  "date": "2026-12-07",
+  "updated": "2026/12/07 05:43:40",
+  "updated_at": 1796593420001,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期日",
-  "lunar_date": "十月廿八",
+  "weekday": "星期一",
+  "lunar_date": "十月廿九",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "6",
-    "week_cn": "星期日",
-    "week_en": "Sun",
+    "day": "7",
+    "week_cn": "星期一",
+    "week_en": "Mon",
     "lunar_year": "丙午年",
-    "lunar_date": "十月廿八",
+    "lunar_date": "十月廿九",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,25 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 0,
-    "is_weekend": true
+    "days_left": 5,
+    "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "大雪",
     "name_en": "Major Snow",
-    "days_left": 1,
+    "days_left": 0,
     "date": "2026-12-07",
-    "is_today": false
+    "is_today": true
   },
   "guide": {
     "yi": [
-      "纳采",
-      "移徙",
-      "纳财",
-      "开市"
+      "祭祀",
+      "修饰垣墙",
+      "馀事勿取"
     ],
     "ji": [
-      "开仓",
-      "盖屋",
-      "造桥",
-      "祭祀"
+      "诸事不宜"
     ]
   },
   "holidays": [
@@ -64,7 +60,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 16,
+      "days_left": 15,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +69,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 26,
+      "days_left": 25,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +78,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 40,
+      "days_left": 39,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +87,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 61,
+      "days_left": 60,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +96,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 76,
+      "days_left": 75,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +105,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 92,
+      "days_left": 91,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +114,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 93,
+      "days_left": 92,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +123,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 96,
+      "days_left": 95,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +132,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 118,
+      "days_left": 117,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +141,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 124,
+      "days_left": 123,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -175,7 +171,7 @@
   "fun_content": {
     "type": "moyu_quote",
     "title": "🐟 摸鱼语录",
-    "text": "老板赚的是我们加班的钱，我摸的是老板的鱼。谁占便宜还不一定呢。"
+    "text": "认真工作只会让你的老板买上更好的车，而摸鱼会让你的心情更加愉悦。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -189,7 +185,7 @@
         "change_pct": -1.24,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "399001",
@@ -199,7 +195,7 @@
         "change_pct": -3.03,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "399006",
@@ -209,7 +205,7 @@
         "change_pct": -4.48,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "HSI",
@@ -219,7 +215,7 @@
         "change_pct": -1.17,
         "trend": "down",
         "market": "HK",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "DJIA",
@@ -232,11 +228,11 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/06 21:52:10",
-    "updated_at": 1796565130581,
+    "updated": "2026/12/07 05:43:45",
+    "updated_at": 1796593425392,
     "trading_day": {
-      "A": false,
-      "HK": false,
+      "A": true,
+      "HK": true,
       "US": false
     },
     "is_stale": false
@@ -247,15 +243,15 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "herniate",
-    "phonetic": "'hә:nieit",
-    "translation": "vi. 患疝气\n[医] 成疝, 突出",
+    "word": "oophorectomies",
+    "phonetic": "ˌəuəfəˈrektəmiz",
+    "translation": "n. 卵巢切除术( oophorectomy的名词复数 )",
     "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-06",
   "stale_sources": [],
   "schema_version": 1

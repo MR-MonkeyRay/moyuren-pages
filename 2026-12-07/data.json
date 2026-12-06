@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026/12/07 05:43:40",
+  "updated_at": 1796593420001,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期一",
+  "lunar_date": "十月廿九",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "7",
+    "week_cn": "星期一",
+    "week_en": "Mon",
+    "lunar_year": "丙午年",
+    "lunar_date": "十月廿九",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 5,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "大雪",
+    "name_en": "Major Snow",
+    "days_left": 0,
+    "date": "2026-12-07",
+    "is_today": true
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "修饰垣墙",
+      "馀事勿取"
+    ],
+    "ji": [
+      "诸事不宜"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 15,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 25,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 39,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 60,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 75,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 91,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 92,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 95,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 117,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 123,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三个月重回扩张区间",
+    "11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%",
+    "多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限",
+    "浙江：推行小学每周一天 “无作业日”，初中每周一天 “半小时作业日”，探索落实 “作业熔断” 机制",
+    "《我不是药神》原型明年 1 月停药，从曾经一年吃掉一套房，到现在每月最低只要 100 多块钱",
+    "世界最快高铁列车 CR450 动车组完成设计定型，标志着我国率先构建起时速 400 公里高速列车技术体系",
+    "天问二号探测器对小行星 2016HO3 实施首次采样，成功获取到小行星样品",
+    "张雪机车新工厂正式动工：达产后预计年产摩托车 50 万辆、年产值突破百亿元",
+    "“南天门计划：” 新机型 “寒光” 乙型概念战机模型，首次亮相中国航展",
+    "证监会拟立处罚新规：严打内幕交易、“老鼠仓”",
+    "比特币跌破 4.2 万美元，年内累计跌超 52%，近 24 小时超 59 万人爆仓",
+    "瑞银：全球亿万富豪财富创历史新高，一年增长近 25%，亚太地区亿万富豪人数最多",
+    "巴西总统宣布巴西将不再遵守南方共同市场规则，指责阿根廷、乌拉圭私自与外部国家达成协议",
+    "美国发布 73 页肯尼迪遇刺重磅报告：CIA 在案发前已监控了枪手 4 年",
+    "法、英等约 40 国达成共识，将加强对俄 “影子舰队” 船只拦截力度，以提高俄运营成本"
+  ],
+  "news_meta": {
+    "date": "2026-12-06",
+    "updated": "2026-12-06T09:00:00+08:00",
+    "updated_at": 1796518813695
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "认真工作只会让你的老板买上更好的车，而摸鱼会让你的心情更加愉悦。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3618.69,
+        "change": -45.33,
+        "change_pct": -1.24,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10701.06,
+        "change": -334.14,
+        "change_pct": -3.03,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2354.09,
+        "change": -110.42,
+        "change_pct": -4.48,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22272.52,
+        "change": -264.1,
+        "change_pct": -1.17,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50760.79,
+        "change": -396.08,
+        "change_pct": -0.77,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/07 05:43:45",
+    "updated_at": 1796593425392,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "205",
+    "sell_price": "291",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "oophorectomies",
+    "phonetic": "ˌəuəfəˈrektəmiz",
+    "translation": "n. 卵巢切除术( oophorectomy的名词复数 )",
+    "definition": null,
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-06",
+  "stale_sources": [],
+  "schema_version": 1
+}

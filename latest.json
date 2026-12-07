@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "updated": "2026/12/07 11:13:40",
-  "updated_at": 1796613220075,
+  "updated": "2026/12/07 22:04:13",
+  "updated_at": 1796652253623,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -180,9 +180,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3607.59,
-        "change": -11.1,
-        "change_pct": -0.31,
+        "price": 3600.62,
+        "change": -18.07,
+        "change_pct": -0.5,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -190,9 +190,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10660.21,
-        "change": -40.85,
-        "change_pct": -0.38,
+        "price": 10599.24,
+        "change": -101.82,
+        "change_pct": -0.95,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -200,9 +200,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2321.41,
-        "change": -32.68,
-        "change_pct": -1.39,
+        "price": 2301.07,
+        "change": -53.02,
+        "change_pct": -2.25,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -210,9 +210,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22293.72,
-        "change": 21.2,
-        "change_pct": 0.1,
+        "price": 22351.86,
+        "change": 79.34,
+        "change_pct": 0.36,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -225,31 +225,34 @@
         "change_pct": -0.77,
         "trend": "down",
         "market": "US",
-        "is_trading_day": false
+        "is_trading_day": true
       }
     ],
-    "updated": "2026/12/07 11:13:47",
-    "updated_at": 1796613227351,
+    "updated": "2026/12/07 22:04:18",
+    "updated_at": 1796652258499,
     "trading_day": {
       "A": true,
       "HK": true,
-      "US": false
+      "US": true
     },
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "204.7",
+    "today_price": "200.2",
     "sell_price": "287.9",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "butterfingered",
-    "phonetic": "'bʌtә,fiŋ^әd",
-    "translation": "a. 东西容易从手中滑掉的, 不小心的",
-    "definition": "s lacking physical movement skills, especially with the hands",
+    "word": "indefatigable",
+    "phonetic": ".indi'fætigәbl",
+    "translation": "a. 不知疲倦的, 有耐性的, 不屈不挠的",
+    "definition": "s. showing sustained enthusiastic action with unflagging vitality",
     "collins": null,
     "oxford": false,
-    "tag": []
+    "tag": [
+      "toefl",
+      "gre"
+    ]
   },
   "is_stale": false,
   "source_date": "2026-12-07",

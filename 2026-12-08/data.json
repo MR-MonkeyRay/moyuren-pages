@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "updated": "2026/12/08 11:44:09",
-  "updated_at": 1796701449059,
+  "updated": "2026/12/08 23:20:52",
+  "updated_at": 1796743252096,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3632.99,
-        "change": 32.37,
-        "change_pct": 0.9,
+        "price": 3639.59,
+        "change": 38.97,
+        "change_pct": 1.08,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -194,9 +194,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10783.41,
-        "change": 184.17,
-        "change_pct": 1.74,
+        "price": 10768.18,
+        "change": 168.94,
+        "change_pct": 1.59,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +204,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2346.22,
-        "change": 45.15,
-        "change_pct": 1.96,
+        "price": 2335.84,
+        "change": 34.77,
+        "change_pct": 1.51,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -214,9 +214,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22585.54,
-        "change": 233.68,
-        "change_pct": 1.05,
+        "price": 22552.78,
+        "change": 200.92,
+        "change_pct": 0.9,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -224,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 50420.61,
-        "change": -340.18,
-        "change_pct": -0.67,
-        "trend": "down",
+        "price": 50528.71,
+        "change": 108.1,
+        "change_pct": 0.21,
+        "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/08 11:44:15",
-    "updated_at": 1796701455385,
+    "updated": "2026/12/08 23:20:56",
+    "updated_at": 1796743256934,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,21 +242,18 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "199.3",
-    "sell_price": "287.4",
+    "today_price": "811.31",
+    "sell_price": "808.31",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "other",
-    "phonetic": "'ʌðә",
-    "translation": "a. 其他的, 另外的, 从前的\npron. 其他的, 他人, 另外一个",
-    "definition": "a. not the same one or ones already mentioned or implied\ns. recently past",
-    "collins": 5,
-    "oxford": true,
-    "tag": [
-      "zk",
-      "gk"
-    ]
+    "word": "cacique",
+    "phonetic": "kæ'si:k",
+    "translation": "n. 酋长, 领袖",
+    "definition": "n. black-and-red or black-and-yellow orioles of the American tropics",
+    "collins": null,
+    "oxford": false,
+    "tag": []
   },
   "is_stale": false,
   "source_date": "2026-12-08",

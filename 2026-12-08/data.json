@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026/12/08 11:44:09",
+  "updated_at": 1796701449059,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期二",
+  "lunar_date": "十月三十",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "8",
+    "week_cn": "星期二",
+    "week_en": "Tue",
+    "lunar_year": "丙午年",
+    "lunar_date": "十月三十",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 4,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 14,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "入宅",
+      "安床",
+      "开光",
+      "祭祀"
+    ],
+    "ji": [
+      "嫁娶",
+      "开市",
+      "作灶",
+      "置产"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 14,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 24,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 38,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 59,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 74,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 90,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 91,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 94,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 116,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 122,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "暴雪、寒潮等 4 预警齐发：江西、湖南、广西等局地降温可达 14 至 16℃；湖北、陕西、河南等地有暴雪",
+    "医保个人账户跨省共济全面支持跨省就医购药使用，覆盖所有省份、所有统筹地区",
+    "2026 年访澳旅客累计已突破 4000 万人次，较 2025 年提前 26 天",
+    "中国商飞在航展首日获 C919 超 200 架订单，其实际执行航班量超 7.1 万班次",
+    "官方通报 “付费参观中国天眼”：全面停止有偿进入基地参观，涉事酒店停业，多人被处理",
+    "两部门：社保基金境内投资股票等权益类资产比例合计不得超过 40%",
+    "11 月末我国外汇储备规模为 33841 亿美元，降幅为 0.62%；央行连续 25 个月增持黄金，11 月末黄金储备约 2455 吨",
+    "全球首例商业化脑机接口植入者：总费用近 50 万元，手部功能有提升但尚难应付正常生活",
+    "中国物理学家黄燕萍入选《自然》年度十大科学人物，其在寻找 “胶球” 方面取得突破",
+    "特斯拉与 SpaceX 正式终止合并谈判，双方未能就估值等条款达成一致，特斯拉盘前跌超 10%",
+    "美国拟放宽商业火箭发射规定，目标到 2035 年实现每年 10000 次火箭发射",
+    "YouTube 拟将全 AI 生成音乐排除出订阅收入分成计划，以保人类创作者权益",
+    "韩国选出最能代表 2026 年的成语 “无耻之耻”，意为应当以不知羞耻为耻，出自中国古籍《孟子》",
+    "越南拟在河内建设耗资 9.19 亿美元的特朗普大厦，楼高 360 米为全越南最高",
+    "英国计划 2027 年底废除纸质股票，推动证券市场全面数字化"
+  ],
+  "news_meta": {
+    "date": "2026-12-08",
+    "updated": "2026-12-08T08:00:00+08:00",
+    "updated_at": 1796688022132
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "打工人，打工魂，打工都是人上人。摸鱼人，摸鱼魂，摸鱼才是人上人！"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3632.99,
+        "change": 32.37,
+        "change_pct": 0.9,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10783.41,
+        "change": 184.17,
+        "change_pct": 1.74,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2346.22,
+        "change": 45.15,
+        "change_pct": 1.96,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22585.54,
+        "change": 233.68,
+        "change_pct": 1.05,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50420.61,
+        "change": -340.18,
+        "change_pct": -0.67,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/08 11:44:15",
+    "updated_at": 1796701455385,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "199.3",
+    "sell_price": "287.4",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "other",
+    "phonetic": "'ʌðә",
+    "translation": "a. 其他的, 另外的, 从前的\npron. 其他的, 他人, 另外一个",
+    "definition": "a. not the same one or ones already mentioned or implied\ns. recently past",
+    "collins": 5,
+    "oxford": true,
+    "tag": [
+      "zk",
+      "gk"
+    ]
+  },
+  "is_stale": false,
+  "source_date": "2026-12-08",
+  "stale_sources": [],
+  "schema_version": 1
+}

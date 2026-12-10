@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026/12/10 12:58:56",
-  "updated_at": 1796878736520,
+  "date": "2026-12-11",
+  "updated": "2026/12/11 04:45:04",
+  "updated_at": 1796935504995,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期四",
-  "lunar_date": "冬月初二",
-  "is_crazy_thursday": true,
+  "weekday": "星期五",
+  "lunar_date": "冬月初三",
+  "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "10",
-    "week_cn": "星期四",
-    "week_en": "Thu",
+    "day": "11",
+    "week_cn": "星期五",
+    "week_en": "Fri",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初二",
+    "lunar_date": "冬月初三",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,26 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 2,
+    "days_left": 1,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 12,
+    "days_left": 11,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "破屋",
-      "坏垣",
+      "安床",
       "祭祀",
-      "沐浴"
+      "祈福",
+      "求嗣"
     ],
     "ji": [
-      "诸事不宜"
+      "安门",
+      "栽种",
+      "作灶",
+      "治病"
     ]
   },
   "holidays": [
@@ -61,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 12,
+      "days_left": 11,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -70,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 22,
+      "days_left": 21,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -79,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 36,
+      "days_left": 35,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -88,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 57,
+      "days_left": 56,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -97,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 72,
+      "days_left": 71,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -106,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 88,
+      "days_left": 87,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -115,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 89,
+      "days_left": 88,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -124,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 92,
+      "days_left": 91,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -133,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 114,
+      "days_left": 113,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -142,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 120,
+      "days_left": 119,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -170,43 +173,89 @@
     "updated_at": 1796851840187
   },
   "fun_content": {
-    "type": "dad_joke",
-    "title": "🤣 冷笑话",
-    "text": "为什么蚕宝宝很有钱？因为它超会节俭（结茧）。"
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "人与人的邂逅充满了神奇，各种刑案更是迷题重重，能够遇到你真是有缘……"
   },
-  "kfc_content": "你好，我是奥特曼，我正在外星和敌人战斗！没有能量了！听说今天肯德基疯狂星期四，我现在需要有人给我带 29.9 块钱 4 个的吮指原味鸡补充能量。恢复后我请你来外星做客。",
-  "kfc_content_full": {
-    "title": "CRAZY THURSDAY",
-    "sub_title": "V我50",
-    "content": "你好，我是奥特曼，我正在外星和敌人战斗！没有能量了！听说今天肯德基疯狂星期四，我现在需要有人给我带 29.9 块钱 4 个的吮指原味鸡补充能量。恢复后我请你来外星做客。"
-  },
+  "kfc_content": null,
+  "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/10 12:59:01",
-    "updated_at": 1796878741554,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3652.71,
+        "change": 17.64,
+        "change_pct": 0.49,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10795.1,
+        "change": 127.65,
+        "change_pct": 1.2,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2339.31,
+        "change": 35.02,
+        "change_pct": 1.52,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22424.43,
+        "change": -18.86,
+        "change_pct": -0.08,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49269.68,
+        "change": -1465.49,
+        "change_pct": -2.89,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/11 04:45:14",
+    "updated_at": 1796935514439,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": {
-    "today_price": "196",
-    "sell_price": "285",
+    "today_price": "189",
+    "sell_price": "279.8",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "inpourings",
+    "word": "churro",
     "phonetic": null,
-    "translation": "adj. 注入的\nn. 注入\n[网络] 流入的；流入；当涌流",
+    "translation": " 油炸饼",
     "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-10",
   "stale_sources": [],
   "schema_version": 1

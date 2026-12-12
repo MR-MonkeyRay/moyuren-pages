@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026/12/11 18:50:43",
-  "updated_at": 1796986243016,
+  "date": "2026-12-12",
+  "updated": "2026/12/12 12:02:27",
+  "updated_at": 1797048147935,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期五",
-  "lunar_date": "冬月初三",
+  "weekday": "星期六",
+  "lunar_date": "冬月初四",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "11",
-    "week_cn": "星期五",
-    "week_en": "Fri",
+    "day": "12",
+    "week_cn": "星期六",
+    "week_en": "Sat",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初三",
+    "lunar_date": "冬月初四",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,25 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 1,
-    "is_weekend": false
+    "days_left": 0,
+    "is_weekend": true
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 11,
+    "days_left": 10,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "安床",
-      "祭祀",
-      "祈福",
-      "求嗣"
+      "解除",
+      "扫舍",
+      "馀事勿取"
     ],
     "ji": [
-      "安门",
-      "栽种",
-      "作灶",
-      "治病"
+      "诸事不宜"
     ]
   },
   "holidays": [
@@ -64,7 +60,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 11,
+      "days_left": 10,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +69,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 21,
+      "days_left": 20,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +78,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 35,
+      "days_left": 34,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +87,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 56,
+      "days_left": 55,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +96,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 71,
+      "days_left": 70,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +105,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 87,
+      "days_left": 86,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +114,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 88,
+      "days_left": 87,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +123,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 91,
+      "days_left": 90,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +132,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 113,
+      "days_left": 112,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,37 +141,37 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 119,
+      "days_left": 118,
       "is_legal_holiday": false,
       "is_off_day": false
     }
   ],
   "news_list": [
-    "中央气象台：12 日至 15 日，山西、山东等地有大到暴雪，河南、湖北局地大暴雪，湖北、湖南、贵州等地有冻雨或冰粒",
-    "发改委：12 月 10 日 24 时国内成品油价格不作调整，是今年第三次调价搁浅",
-    "中央定调明年继续 \"国补\"，专家称补贴范围有望扩容，家政、养老、文旅都可考虑纳入，不同地区配额可进一步优化",
-    "中央明确明年继续提高城乡居民和退休人员养老金，提高劳动报酬和居民收入 “两个比重”",
-    "中汽协：前 11 个月我国汽车出口量首次突破 1000 万辆，其中新能源汽车出口占比过半",
-    "中疾控：流感病毒检测阳性率低于去年同期，全国未发现新发传染病",
-    "女子列车上霸座自称 “养 128 个人”，西安铁警通报：系无业人员，已行拘",
-    "DeepSeek 拟以约 2500 亿美元估值在上海科创板 IPO，计划明年 2 月初提交申请",
-    "我国科学家完成星际空间三维 “CT” 扫描，刷新银河系结构认知",
-    "中国加入世贸组织 25 周年，商务部：中国经济总量增长 11 倍多，从世界第六上升到第二位",
-    "英国气象局预测：2027 年 “极有可能” 成为全球有记录以来最热的一年",
-    "高市被列为《福布斯》“全球最具影响力女性” 榜首，欧盟冯德莱恩第二，意总理第三",
-    "美联储如期加息 25 个基点，点阵图预计明年或再加息两次",
-    "黄仁勋基本年薪降至 1 美元，丧失价值上亿美元期权；英伟达临时 CEO 任职 11 天，报酬达 2025 万美元",
-    "美国众议院通过法案，限制在职总统、副总统等新购入个股；特朗普名下账户 9 月被披露 751 笔证券交易，2025 年超 2.1 万笔"
+    "我国多地将冷如三九四九，预计这一偏低状态将持续至 12 月 20 日前后",
+    "“秋假” 结束 “雪假” 来了，多个热门雪场的儿童滑雪营、研学营预订量翻番",
+    "联合国旅游组织评选 2026 年 “最佳旅游乡村”：我国浙江径山村、安徽西溪南村、海南博后村、云南芒景村入选",
+    "2026 年全国粮食总产量 72235 万吨，比上年增长 1.0%，已连续三年稳定在 1.4 万亿斤以上",
+    "中指研究院：2027 年房地产市场筑底分化将延续，沪深等核心城市房价有望率先企稳",
+    "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
+    "新一批 23 项食品安全国标发布：涵盖食品污染物、食品产品、食品添加剂、检验方法等多个领域",
+    "中国民航局公开征求意见：拟严禁在托运行李中携带充电宝，禁止在飞机上使用充电宝",
+    "央视曝 AI 短剧课程骗局：声称零基础学 AI、月入过万，大学生、中老年人是上当主要群体",
+    "中国造船行业全球爆单：船企手持订单排期已至 2030 年之后，造价连续 8 个月上涨",
+    "今年第三季度韩国游客来华人数排第二，12 月中韩航班排出百万座位，比去年同期多了三成",
+    "美国将延长与中国之间的贸易休战协议，中方：中美应当共同落实好两国元首达成的重要共识",
+    "美国大幅提高工签申请最低工资标准，美国科技巨头面临更高成本",
+    "美国总统特朗普签署行政命令，寻求对 “少年暴徒” 处以更严厉惩罚",
+    "美众议院通过法案：除非经国会授权，否则无权对伊采取敌对行动"
   ],
   "news_meta": {
-    "date": "2026-12-11",
-    "updated": "2026-12-11T05:31:00+08:00",
-    "updated_at": 1796938264988
+    "date": "2026-12-12",
+    "updated": "2026-12-12T09:31:00+08:00",
+    "updated_at": 1797039084643
   },
   "fun_content": {
-    "type": "hitokoto",
-    "title": "💬 一言",
-    "text": "我也不懂，我怎么会，如此的在意。"
+    "type": "dad_joke",
+    "title": "🤣 冷笑话",
+    "text": "小明理了个新发型，同学说像风筝，他委屈地哭了，哭着哭着就飞起来了。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -189,7 +185,7 @@
         "change_pct": -0.65,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "399001",
@@ -199,7 +195,7 @@
         "change_pct": -1.03,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "399006",
@@ -209,7 +205,7 @@
         "change_pct": -0.96,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "HSI",
@@ -219,44 +215,44 @@
         "change_pct": -0.88,
         "trend": "down",
         "market": "HK",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49148.59,
-        "change": -1586.58,
-        "change_pct": -3.13,
+        "price": 48993.88,
+        "change": -154.71,
+        "change_pct": -0.31,
         "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/11 18:50:47",
-    "updated_at": 1796986247929,
+    "updated": "2026/12/12 12:02:35",
+    "updated_at": 1797048155612,
     "trading_day": {
-      "A": true,
-      "HK": true,
+      "A": false,
+      "HK": false,
       "US": true
     },
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "192.2",
-    "sell_price": "272.6",
+    "today_price": "191.9",
+    "sell_price": "279.3",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "nondormant",
-    "phonetic": "nɔnˈdɔ:mənt",
-    "translation": "a. （植物等）非休眠的, 蓬勃生长的； （种子）处于发芽状态的",
-    "definition": null,
+    "word": "conjugally",
+    "phonetic": null,
+    "translation": "adv. conjugal的变形",
+    "definition": "adv. In a conjugal manner; matrimonially; connubially.",
     "collins": null,
     "oxford": false,
     "tag": []
   },
   "is_stale": false,
-  "source_date": "2026-12-11",
+  "source_date": "2026-12-12",
   "stale_sources": [],
   "schema_version": 1
 }

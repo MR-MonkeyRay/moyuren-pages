@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-12",
+  "updated": "2026/12/12 12:02:27",
+  "updated_at": 1797048147935,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期六",
+  "lunar_date": "冬月初四",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "12",
+    "week_cn": "星期六",
+    "week_en": "Sat",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月初四",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 10,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "解除",
+      "扫舍",
+      "馀事勿取"
+    ],
+    "ji": [
+      "诸事不宜"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 10,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 20,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 34,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 55,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 70,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 86,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 87,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 90,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 112,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 118,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "我国多地将冷如三九四九，预计这一偏低状态将持续至 12 月 20 日前后",
+    "“秋假” 结束 “雪假” 来了，多个热门雪场的儿童滑雪营、研学营预订量翻番",
+    "联合国旅游组织评选 2026 年 “最佳旅游乡村”：我国浙江径山村、安徽西溪南村、海南博后村、云南芒景村入选",
+    "2026 年全国粮食总产量 72235 万吨，比上年增长 1.0%，已连续三年稳定在 1.4 万亿斤以上",
+    "中指研究院：2027 年房地产市场筑底分化将延续，沪深等核心城市房价有望率先企稳",
+    "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
+    "新一批 23 项食品安全国标发布：涵盖食品污染物、食品产品、食品添加剂、检验方法等多个领域",
+    "中国民航局公开征求意见：拟严禁在托运行李中携带充电宝，禁止在飞机上使用充电宝",
+    "央视曝 AI 短剧课程骗局：声称零基础学 AI、月入过万，大学生、中老年人是上当主要群体",
+    "中国造船行业全球爆单：船企手持订单排期已至 2030 年之后，造价连续 8 个月上涨",
+    "今年第三季度韩国游客来华人数排第二，12 月中韩航班排出百万座位，比去年同期多了三成",
+    "美国将延长与中国之间的贸易休战协议，中方：中美应当共同落实好两国元首达成的重要共识",
+    "美国大幅提高工签申请最低工资标准，美国科技巨头面临更高成本",
+    "美国总统特朗普签署行政命令，寻求对 “少年暴徒” 处以更严厉惩罚",
+    "美众议院通过法案：除非经国会授权，否则无权对伊采取敌对行动"
+  ],
+  "news_meta": {
+    "date": "2026-12-12",
+    "updated": "2026-12-12T09:31:00+08:00",
+    "updated_at": 1797039084643
+  },
+  "fun_content": {
+    "type": "dad_joke",
+    "title": "🤣 冷笑话",
+    "text": "小明理了个新发型，同学说像风筝，他委屈地哭了，哭着哭着就飞起来了。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3629.1,
+        "change": -23.61,
+        "change_pct": -0.65,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10684.36,
+        "change": -110.74,
+        "change_pct": -1.03,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2316.96,
+        "change": -22.35,
+        "change_pct": -0.96,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22227.41,
+        "change": -197.02,
+        "change_pct": -0.88,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 48993.88,
+        "change": -154.71,
+        "change_pct": -0.31,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/12 12:02:35",
+    "updated_at": 1797048155612,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "191.9",
+    "sell_price": "279.3",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "conjugally",
+    "phonetic": null,
+    "translation": "adv. conjugal的变形",
+    "definition": "adv. In a conjugal manner; matrimonially; connubially.",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": false,
+  "source_date": "2026-12-12",
+  "stale_sources": [],
+  "schema_version": 1
+}

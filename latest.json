@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026/12/12 12:02:27",
-  "updated_at": 1797048147935,
+  "date": "2026-12-13",
+  "updated": "2026/12/13 03:59:44",
+  "updated_at": 1797105584144,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期六",
-  "lunar_date": "冬月初四",
+  "weekday": "星期日",
+  "lunar_date": "冬月初五",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "12",
-    "week_cn": "星期六",
-    "week_en": "Sat",
+    "day": "13",
+    "week_cn": "星期日",
+    "week_en": "Sun",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初四",
+    "lunar_date": "冬月初五",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -40,18 +40,22 @@
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 10,
+    "days_left": 9,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "解除",
-      "扫舍",
-      "馀事勿取"
+      "祭祀",
+      "开光",
+      "理发",
+      "整手足甲"
     ],
     "ji": [
-      "诸事不宜"
+      "伐木",
+      "纳畜",
+      "破土",
+      "安葬"
     ]
   },
   "holidays": [
@@ -60,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 10,
+      "days_left": 9,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -69,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 20,
+      "days_left": 19,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -78,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 34,
+      "days_left": 33,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -87,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 55,
+      "days_left": 54,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -96,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 70,
+      "days_left": 69,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -105,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 86,
+      "days_left": 85,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -114,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 87,
+      "days_left": 86,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -123,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 90,
+      "days_left": 89,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -132,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 112,
+      "days_left": 111,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -141,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 118,
+      "days_left": 117,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -171,7 +175,7 @@
   "fun_content": {
     "type": "dad_joke",
     "title": "🤣 冷笑话",
-    "text": "小明理了个新发型，同学说像风筝，他委屈地哭了，哭着哭着就飞起来了。"
+    "text": "为什么保尔·柯察金过不了安检门？因为他有钢铁般的意志。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -225,15 +229,15 @@
         "change_pct": -0.31,
         "trend": "down",
         "market": "US",
-        "is_trading_day": true
+        "is_trading_day": false
       }
     ],
-    "updated": "2026/12/12 12:02:35",
-    "updated_at": 1797048155612,
+    "updated": "2026/12/13 03:59:50",
+    "updated_at": 1797105590753,
     "trading_day": {
       "A": false,
       "HK": false,
-      "US": true
+      "US": false
     },
     "is_stale": false
   },
@@ -243,15 +247,15 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "conjugally",
-    "phonetic": null,
-    "translation": "adv. conjugal的变形",
-    "definition": "adv. In a conjugal manner; matrimonially; connubially.",
+    "word": "playa",
+    "phonetic": "'plaiә",
+    "translation": "n. 干盐湖, 河滩, 海边休养地",
+    "definition": "n. A beach; a strand; in the plains and deserts of Texas, New\n   Mexico, and Arizona, a broad, level spot, on which subsequently becomes",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-12",
   "stale_sources": [],
   "schema_version": 1

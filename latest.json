@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "updated": "2026/12/13 16:30:13",
-  "updated_at": 1797150613929,
+  "date": "2026-12-14",
+  "updated": "2026/12/14 08:06:17",
+  "updated_at": 1797206777586,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期日",
-  "lunar_date": "冬月初五",
+  "weekday": "星期一",
+  "lunar_date": "冬月初六",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "13",
-    "week_cn": "星期日",
-    "week_en": "Sun",
+    "day": "14",
+    "week_cn": "星期一",
+    "week_en": "Mon",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初五",
+    "lunar_date": "冬月初六",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 0,
-    "is_weekend": true
+    "days_left": 5,
+    "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 9,
+    "days_left": 8,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
       "祭祀",
-      "开光",
-      "理发",
-      "整手足甲"
+      "祈福",
+      "求嗣",
+      "开光"
     ],
     "ji": [
-      "伐木",
-      "纳畜",
-      "破土",
-      "安葬"
+      "嫁娶",
+      "进人口",
+      "安葬",
+      "出行"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 9,
+      "days_left": 8,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 19,
+      "days_left": 18,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 33,
+      "days_left": 32,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 54,
+      "days_left": 53,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 69,
+      "days_left": 68,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 85,
+      "days_left": 84,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 86,
+      "days_left": 85,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 89,
+      "days_left": 88,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 111,
+      "days_left": 110,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 117,
+      "days_left": 116,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -173,89 +173,39 @@
     "updated_at": 1797118254197
   },
   "fun_content": {
-    "type": "dad_joke",
-    "title": "🤣 冷笑话",
-    "text": "别人说我太温柔了，所以我要把裤子剪坏，从此做一个残裤（残酷）的人!"
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "钱是老板的，命是自己的。工作做不完还有明天，命没了就真的没了。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3629.1,
-        "change": -23.61,
-        "change_pct": -0.65,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10684.36,
-        "change": -110.74,
-        "change_pct": -1.03,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2316.96,
-        "change": -22.35,
-        "change_pct": -0.96,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 22227.41,
-        "change": -197.02,
-        "change_pct": -0.88,
-        "trend": "down",
-        "market": "HK",
-        "is_trading_day": false
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 48993.88,
-        "change": -154.71,
-        "change_pct": -0.31,
-        "trend": "down",
-        "market": "US",
-        "is_trading_day": false
-      }
-    ],
-    "updated": "2026/12/13 16:30:17",
-    "updated_at": 1797150617001,
+    "items": [],
+    "updated": "2026/12/14 08:06:24",
+    "updated_at": 1797206784251,
     "trading_day": {
-      "A": false,
-      "HK": false,
+      "A": true,
+      "HK": true,
       "US": false
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": {
-    "today_price": "191.9",
-    "sell_price": "279.3",
+    "today_price": "805.97",
+    "sell_price": "802.97",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "trowelling",
-    "phonetic": "tra'ʊəllɪŋ",
-    "translation": " 抹平, 镘平",
-    "definition": "v use a trowel on; for light garden work or plaster work",
+    "word": "boozer",
+    "phonetic": null,
+    "translation": "n. 痛饮者",
+    "definition": "n a person who drinks alcohol to excess habitually",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-13",
   "stale_sources": [],
   "schema_version": 1

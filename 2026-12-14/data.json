@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026/12/14 08:06:17",
+  "updated_at": 1797206777586,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期一",
+  "lunar_date": "冬月初六",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "14",
+    "week_cn": "星期一",
+    "week_en": "Mon",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月初六",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 5,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 8,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "祈福",
+      "求嗣",
+      "开光"
+    ],
+    "ji": [
+      "嫁娶",
+      "进人口",
+      "安葬",
+      "出行"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 8,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 18,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 32,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 53,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 68,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 84,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 85,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 88,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 110,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 116,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等地雪量历史同期罕见",
+    "2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江 13 地入选，全国第一",
+    "长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上海连续 12 年居首位",
+    "南水北调东中线一期工程全面通水 12 周年：累计调水 929 亿立方米，为近 2 亿人提供水资源",
+    "18 部门联合印发《家庭教育发展 “十五五” 规划》：德育为先，注重家庭家教家风建设",
+    "医保局：2027 年居民医保个人缴费标准明确为 400 元，实现个人缴费标准连续 3 年不涨",
+    "医保局：2027 年新增 107 种药品可由医保报销；职工医保个账有望买商保产品",
+    "央行：羊年贺岁普通纪念币、纪念钞将于 2027 年 1 月 5 日发行，总量各 1 亿，12 月 22 日开启预约，每人限额 10 枚/张",
+    "甘肃省博镇馆之宝 “马踏飞燕” 将被国博 “借” 走，预计明年 5 月 1 日返还",
+    "“马东铁” 开通运营 中国标准轨距客运动车组首次在马来西亚投入商用",
+    "2027 年女足世界杯分组抽签结果揭晓：中国女足与加拿大、意大利同组",
+    "英伟达拟调整算力供货模式：新一代 AI 整机对海外只租不卖，产权只属于英伟达",
+    "美国会参议院以 82:14 通过短期拨款法案，停摆危机暂缓",
+    "“世界最大数码相机” 鲁宾天文台正式启用：32 亿像素 “宇宙电影” 开拍",
+    "美俄总统通话约 45 分钟，俄方提议在新年和相关节日期间停火两次，乌表示支持提议"
+  ],
+  "news_meta": {
+    "date": "2026-12-13",
+    "updated": "2026-12-13T07:30:00+08:00",
+    "updated_at": 1797118254197
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "钱是老板的，命是自己的。工作做不完还有明天，命没了就真的没了。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [],
+    "updated": "2026/12/14 08:06:24",
+    "updated_at": 1797206784251,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": false
+    },
+    "is_stale": true,
+    "is_data_missing": true
+  },
+  "gold_price": {
+    "today_price": "805.97",
+    "sell_price": "802.97",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "boozer",
+    "phonetic": null,
+    "translation": "n. 痛饮者",
+    "definition": "n a person who drinks alcohol to excess habitually",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-13",
+  "stale_sources": [],
+  "schema_version": 1
+}

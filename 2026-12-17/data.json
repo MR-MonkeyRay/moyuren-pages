@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-17",
+  "updated": "2026/12/17 00:58:38",
+  "updated_at": 1797440318425,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期四",
+  "lunar_date": "冬月初九",
+  "is_crazy_thursday": true,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "17",
+    "week_cn": "星期四",
+    "week_en": "Thu",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月初九",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 2,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 5,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "嫁娶",
+      "纳采",
+      "订盟",
+      "造车器"
+    ],
+    "ji": [
+      "斋醮",
+      "伐木",
+      "作梁",
+      "安葬"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 5,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 15,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 29,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 50,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 65,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 81,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 82,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 85,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 107,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 113,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "中央气象台：17 日夜间至 19 日黄河以南地区仍有低温雨雪冰冻天气；安徽大别山、湖北南部、湖南西北部局地有大暴雪",
+    "11 月国民经济 “成绩单” 出炉：全国规上工业增加值同比增长 4.6%；社会消费品零售总额同比增长 0.5%",
+    "11 月 70 城房价出炉：一线城市新房、二手房同比双双由降转涨，深圳二手房结束 58 个月连跌",
+    "今年前 11 个月上海进出口 4.89 万亿元，同比增长 19.1%，已超去年全年总额",
+    "统计局：11 月全国城镇调查失业率为 5.1%，与上月持平",
+    "山东大学成立工程机器人系，成为全国首个成立工程机器人系的高校",
+    "新一代全国产超节点发布：单个机柜可集成 192 张算力卡，性能刷新纪录，可支撑 10 万亿大模型",
+    "香港宣布：将于 12 月 31 日举办跨年倒数烟花汇演，为历年最大规模，横跨中环至铜锣湾",
+    "世界羽联公布 2026 年终排名，系 21 分制最后一份榜单：国羽混双、女双稳居世界第一，男单无人进入前十",
+    "谷歌分析 6000 万次 AI 交互：年轻人使用率领先，AI 应用覆盖全球九成以上职业",
+    "日本今年超 2 万种食品涨价，鸡蛋价格涨至有统计以来最高值，10 个装鸡蛋平均价格 314 日元",
+    "泰国宣布将向外国游客收取旅游入境费，每人收取约 88 元，费用将用于为外国游客提供安全保障等",
+    "欧元纸币发行 20 年来首次大改版：新版纸币将印有鸟类、河流以及欧盟地标图案",
+    "美越南签署贸易协议，越南取消几乎所有美国商品关税，并采购波音飞机",
+    "美国拟解除 53 年超音速飞行禁令：在音爆影响不超标的前提下，允许民用飞机在美国上空超音速飞行"
+  ],
+  "news_meta": {
+    "date": "2026-12-16",
+    "updated": "2026-12-16T12:38:00+08:00",
+    "updated_at": 1797395902571
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "工作做得再好，老板也只会说：这是你应该做的。但摸鱼带来的快乐，是实实在在的！"
+  },
+  "kfc_content": "网恋了 5 年，多了 27 个外卖地址，15 个收货地址，别的什么也没留下。时常被人玩弄感情，但还是憧憬爱情，想起这些事趴桌子上大哭，正当我打开窗户想跳楼的时候，不小心打开了肯德基，想起来今天原来是肯德基疯狂星期四，所以说请我肯德基 吃完我继续说",
+  "kfc_content_full": {
+    "title": "CRAZY THURSDAY",
+    "sub_title": "V我50",
+    "content": "网恋了 5 年，多了 27 个外卖地址，15 个收货地址，别的什么也没留下。时常被人玩弄感情，但还是憧憬爱情，想起这些事趴桌子上大哭，正当我打开窗户想跳楼的时候，不小心打开了肯德基，想起来今天原来是肯德基疯狂星期四，所以说请我肯德基 吃完我继续说"
+  },
+  "stock_indices": {
+    "items": [],
+    "updated": "2026/12/17 00:58:43",
+    "updated_at": 1797440323842,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": true,
+    "is_data_missing": true
+  },
+  "gold_price": {
+    "today_price": "185.1",
+    "sell_price": "272.8",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "plasminogen",
+    "phonetic": "plæz'minәdʒin",
+    "translation": "[化] 纤溶酶原; 血纤维蛋白溶酶原",
+    "definition": "n. an inactive form of plasmin that occurs in plasma and is converted to plasmin by organic solvents",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-16",
+  "stale_sources": [],
+  "schema_version": 1
+}

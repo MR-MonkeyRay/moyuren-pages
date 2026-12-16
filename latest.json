@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "updated": "2026/12/16 13:51:13",
-  "updated_at": 1797400273937,
+  "date": "2026-12-17",
+  "updated": "2026/12/17 00:58:38",
+  "updated_at": 1797440318425,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期三",
-  "lunar_date": "冬月初八",
-  "is_crazy_thursday": false,
+  "weekday": "星期四",
+  "lunar_date": "冬月初九",
+  "is_crazy_thursday": true,
   "date_info": {
     "year_month": "2026.12",
-    "day": "16",
-    "week_cn": "星期三",
-    "week_en": "Wed",
+    "day": "17",
+    "week_cn": "星期四",
+    "week_en": "Thu",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初八",
+    "lunar_date": "冬月初九",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 3,
+    "days_left": 2,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 6,
+    "days_left": 5,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "交易",
-      "进人口",
-      "祭祀",
-      "沐浴"
+      "嫁娶",
+      "纳采",
+      "订盟",
+      "造车器"
     ],
     "ji": [
       "斋醮",
-      "入宅",
-      "修造",
-      "动土"
+      "伐木",
+      "作梁",
+      "安葬"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 6,
+      "days_left": 5,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 16,
+      "days_left": 15,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 30,
+      "days_left": 29,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 51,
+      "days_left": 50,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 66,
+      "days_left": 65,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 82,
+      "days_left": 81,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 83,
+      "days_left": 82,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 86,
+      "days_left": 85,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 108,
+      "days_left": 107,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 114,
+      "days_left": 113,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -173,89 +173,43 @@
     "updated_at": 1797395902571
   },
   "fun_content": {
-    "type": "duanzi",
-    "title": "😂 搞笑段子",
-    "text": "人生最大的耻辱是什么，考试作弊了还不及格。"
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "工作做得再好，老板也只会说：这是你应该做的。但摸鱼带来的快乐，是实实在在的！"
   },
-  "kfc_content": null,
-  "kfc_content_full": null,
+  "kfc_content": "网恋了 5 年，多了 27 个外卖地址，15 个收货地址，别的什么也没留下。时常被人玩弄感情，但还是憧憬爱情，想起这些事趴桌子上大哭，正当我打开窗户想跳楼的时候，不小心打开了肯德基，想起来今天原来是肯德基疯狂星期四，所以说请我肯德基 吃完我继续说",
+  "kfc_content_full": {
+    "title": "CRAZY THURSDAY",
+    "sub_title": "V我50",
+    "content": "网恋了 5 年，多了 27 个外卖地址，15 个收货地址，别的什么也没留下。时常被人玩弄感情，但还是憧憬爱情，想起这些事趴桌子上大哭，正当我打开窗户想跳楼的时候，不小心打开了肯德基，想起来今天原来是肯德基疯狂星期四，所以说请我肯德基 吃完我继续说"
+  },
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3626.99,
-        "change": -0.57,
-        "change_pct": -0.02,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10822.48,
-        "change": 50.61,
-        "change_pct": 0.47,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2360.48,
-        "change": 31.32,
-        "change_pct": 1.34,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 21952.93,
-        "change": -173.43,
-        "change_pct": -0.78,
-        "trend": "down",
-        "market": "HK",
-        "is_trading_day": true
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 47713.51,
-        "change": -786.04,
-        "change_pct": -1.62,
-        "trend": "down",
-        "market": "US",
-        "is_trading_day": true
-      }
-    ],
-    "updated": "2026/12/16 13:51:19",
-    "updated_at": 1797400279302,
+    "items": [],
+    "updated": "2026/12/17 00:58:43",
+    "updated_at": 1797440323842,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": {
-    "today_price": "796.24",
-    "sell_price": "793.24",
+    "today_price": "185.1",
+    "sell_price": "272.8",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "kickstarts",
-    "phonetic": null,
-    "translation": "[网络] 踢球",
-    "definition": null,
+    "word": "plasminogen",
+    "phonetic": "plæz'minәdʒin",
+    "translation": "[化] 纤溶酶原; 血纤维蛋白溶酶原",
+    "definition": "n. an inactive form of plasmin that occurs in plasma and is converted to plasmin by organic solvents",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-16",
   "stale_sources": [],
   "schema_version": 1

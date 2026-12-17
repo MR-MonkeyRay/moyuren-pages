@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "updated": "2026/12/18 00:52:37",
-  "updated_at": 1797526357042,
+  "updated": "2026/12/18 05:02:17",
+  "updated_at": 1797541337623,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -224,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 48826.86,
-        "change": 910.44,
-        "change_pct": 1.9,
+        "price": 48974.53,
+        "change": 1058.11,
+        "change_pct": 2.21,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/18 00:52:46",
-    "updated_at": 1797526366639,
+    "updated": "2026/12/18 05:02:27",
+    "updated_at": 1797541347345,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -243,13 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "silage",
-    "phonetic": "'sailidʒ",
-    "translation": "n. 青贮饲料\nvt. 青贮",
-    "definition": "n. fodder harvested while green and kept succulent by partial fermentation as in a silo",
+    "word": "freshen",
+    "phonetic": "'freʃn",
+    "translation": "v. (使)显得新鲜, (使)精神饱满, (使)减少咸味",
+    "definition": "v. become or make oneself fresh again",
     "collins": null,
     "oxford": false,
-    "tag": []
+    "tag": [
+      "cet6"
+    ]
   },
   "is_stale": true,
   "source_date": "2026-12-17",

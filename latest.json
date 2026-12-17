@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026/12/17 18:26:56",
-  "updated_at": 1797503216915,
+  "date": "2026-12-18",
+  "updated": "2026/12/18 00:52:37",
+  "updated_at": 1797526357042,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期四",
-  "lunar_date": "冬月初九",
-  "is_crazy_thursday": true,
+  "weekday": "星期五",
+  "lunar_date": "冬月初十",
+  "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "17",
-    "week_cn": "星期四",
-    "week_en": "Thu",
+    "day": "18",
+    "week_cn": "星期五",
+    "week_en": "Fri",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初九",
+    "lunar_date": "冬月初十",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 2,
+    "days_left": 1,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 5,
+    "days_left": 4,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "嫁娶",
       "纳采",
       "订盟",
-      "造车器"
+      "开市",
+      "交易"
     ],
     "ji": [
-      "斋醮",
-      "伐木",
-      "作梁",
-      "安葬"
+      "嫁娶",
+      "动土",
+      "破土",
+      "祈福"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 5,
+      "days_left": 4,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 15,
+      "days_left": 14,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 29,
+      "days_left": 28,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 50,
+      "days_left": 49,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 65,
+      "days_left": 64,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 81,
+      "days_left": 80,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 82,
+      "days_left": 81,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 85,
+      "days_left": 84,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 107,
+      "days_left": 106,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 113,
+      "days_left": 112,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -174,15 +174,11 @@
   },
   "fun_content": {
     "type": "moyu_quote",
-    "title": "🐟 摸鱼语录",
-    "text": "工作做得再好，老板也只会说：这是你应该做的。但摸鱼带来的快乐，是实实在在的！"
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
   },
-  "kfc_content": "兄弟们，刚 Steam 上买艾尔登法环的 key 买多了一个，送你们了。KFC - CRAZY - THURSDAY - VME50",
-  "kfc_content_full": {
-    "title": "CRAZY THURSDAY",
-    "sub_title": "V我50",
-    "content": "兄弟们，刚 Steam 上买艾尔登法环的 key 买多了一个，送你们了。KFC - CRAZY - THURSDAY - VME50"
-  },
+  "kfc_content": null,
+  "kfc_content_full": null,
   "stock_indices": {
     "items": [
       {
@@ -228,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 47916.42,
-        "change": 202.91,
-        "change_pct": 0.43,
+        "price": 48826.86,
+        "change": 910.44,
+        "change_pct": 1.9,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/17 18:27:04",
-    "updated_at": 1797503224920,
+    "updated": "2026/12/18 00:52:46",
+    "updated_at": 1797526366639,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -247,15 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "cayuses",
-    "phonetic": null,
-    "translation": "n. 〈美〉印地安种小马；卡育斯人\n[网络] 卡尤塞人；印第安种的小马；凯伊尤丝",
-    "definition": null,
+    "word": "silage",
+    "phonetic": "'sailidʒ",
+    "translation": "n. 青贮饲料\nvt. 青贮",
+    "definition": "n. fodder harvested while green and kept succulent by partial fermentation as in a silo",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-17",
   "stale_sources": [],
   "schema_version": 1

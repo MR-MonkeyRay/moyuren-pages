@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-18",
+  "updated": "2026/12/18 00:52:37",
+  "updated_at": 1797526357042,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期五",
+  "lunar_date": "冬月初十",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "18",
+    "week_cn": "星期五",
+    "week_en": "Fri",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月初十",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 1,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 4,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "纳采",
+      "订盟",
+      "开市",
+      "交易"
+    ],
+    "ji": [
+      "嫁娶",
+      "动土",
+      "破土",
+      "祈福"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 4,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 14,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 28,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 49,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 64,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 80,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 81,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 84,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 106,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 112,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "元旦不调休，铁路官方购票日历公布：12 月 18 日可以购买元旦假期首日的火车票",
+    "哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区：元旦及春节门票预订中均位列第一",
+    "新一轮大范围雨雪即将来袭，渝甘鄂等 6 省份 13 条高速公路道路结冰风险高",
+    "税务总局：我国职工基本医疗保险缴费收入 2.22 万亿元，同比增长 6.9%；缴费人数达 2.75 亿人，同比增长 1.6%",
+    "脉脉 2026 年度人才洞察：AI 岗位量增长 173.1%，北京新发 AI 岗位量占比过半，深圳、上海 AI 招聘增幅均超 250%",
+    "苏州明确：全市中小学课间下课铃响必须立即停止授课，不得拖堂",
+    "微信上线 “声音清晰度增强” 功能：听力受损用户可更清晰听到微信里的声音",
+    "新国标充电宝有的卖到 400 元冲上热搜，商家称目前新国标比旧国标贵 60 到 100 元左右",
+    "力箭一号遥十六运载火箭发射成功，全球最大多折伞天线随星入轨，卫星一次过境可跟拍数千公里",
+    "people mountain people sea（人山人海）被收入《牛津英语词典》，中式英语 “转正” 折射汉语独特审美",
+    "国际足联决定维持 2030 年世界杯 48 支参赛队规模，亚洲区仍获 8 个直通名额和 1 个洲际附加赛席位",
+    "欧盟拟禁止 AI 裁人，要求重大雇佣决策必须由人类做出",
+    "GPT-6.3 Astra 测试引关注：屏幕被遮挡 AI 仍能猜出手机密码，4 份碎掉文件 20 分钟被 AI 复原",
+    "欧洲批准 2.6 亿欧元预算，拟发展自主载人航天能力，送宇航员上太空",
+    "韩国独居家庭达到 824.4 万户，占全部家庭户数的 36.6%，相当于每 10 户家庭中就有近 4 户只有一人居住"
+  ],
+  "news_meta": {
+    "date": "2026-12-17",
+    "updated": "2026-12-17T05:33:00+08:00",
+    "updated_at": 1797456804100
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3616.04,
+        "change": -6.1,
+        "change_pct": -0.17,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10813.23,
+        "change": 7.04,
+        "change_pct": 0.07,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2366.47,
+        "change": 7.26,
+        "change_pct": 0.31,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 21872.67,
+        "change": -84.14,
+        "change_pct": -0.38,
+        "trend": "down",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 48826.86,
+        "change": 910.44,
+        "change_pct": 1.9,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/18 00:52:46",
+    "updated_at": 1797526366639,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "silage",
+    "phonetic": "'sailidʒ",
+    "translation": "n. 青贮饲料\nvt. 青贮",
+    "definition": "n. fodder harvested while green and kept succulent by partial fermentation as in a silo",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-17",
+  "stale_sources": [],
+  "schema_version": 1
+}

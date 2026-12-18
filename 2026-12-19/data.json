@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-19",
+  "updated": "2026/12/19 02:19:45",
+  "updated_at": 1797617985308,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期六",
+  "lunar_date": "冬月十一",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "19",
+    "week_cn": "星期六",
+    "week_en": "Sat",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十一",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 3,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "平治道涂",
+      "除服",
+      "成服"
+    ],
+    "ji": [
+      "嫁娶",
+      "入宅",
+      "纳采",
+      "订盟"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 3,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 13,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 27,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 48,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 63,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 79,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 80,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 83,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 105,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 111,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "2027 年总台羊年春晚吉祥物发布：“美绵绵”“祥绵绵”“善绵绵” 三只吉羊携手亮相",
+    "羊年第一波福利来袭：上海野生动物园对属羊游客免费，多地景区将推出 “羊” 元素优惠",
+    "国铁集团：全国铁路今年发送旅游旅客 14.4 亿人次，占全国铁路总客流的 34.3%",
+    "医保钱包 2.0 跨省就医购药功能上线 18 天，惠及 17.71 万人次",
+    "调制乳新国标出炉：新增浓缩乳为原料，零乳糖牛奶划出标准，将于 2027 年 6 月 1 日起实施",
+    "北京、上海考研规定考生须摘眼镜检查，建议不穿戴金属饰品",
+    "湖北一酒企宣布：每周 4.5 天工作制，全员年薪上涨 6000 元，且人员总量只增不减",
+    "一博主称向甘肃红十字会捐款 100 万元，实际仅捐 0.1 元，官方通报：为博取关注，已行拘",
+    "国家移民管理局推出 6 项措施支持海南自贸港，新增 20 国免签入境海南",
+    "苹果收紧 Apple 账户换区限制转入国区需验证 +86 手机号、新增 90 天换区等待期，明年 1 月 21 日起生效",
+    "英国一 98 岁老人连续做 25 个俯卧撑，获得吉尼斯世界纪录认证，计划 99 岁再挑战纪录",
+    "全球航空业步入微利时代：每客只赚 2.7 美元，甚至买不到一杯咖啡",
+    "黄仁勋身家两个月缩水超千亿美元，相当于福特汽车创始人一生积累的财富；马斯克约 9261 亿美元居美媒比较榜首",
+    "美国净国际移民人数转负，人口增速创历史新低，为 72 年来首次",
+    "英首相公布 “英国希望” 十年发展计划，旨在 “重塑英国”，涵涵盖住房、公共服务、交通、能源、AI 等领域"
+  ],
+  "news_meta": {
+    "date": "2026-12-18",
+    "updated": "2026-12-18T07:23:00+08:00",
+    "updated_at": 1797549838327
+  },
+  "fun_content": {
+    "type": "dad_joke",
+    "title": "🤣 冷笑话",
+    "text": "富士山在哪？在负12和负14之间。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [],
+    "updated": "2026/12/19 02:19:49",
+    "updated_at": 1797617989347,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": true
+    },
+    "is_stale": true,
+    "is_data_missing": true
+  },
+  "gold_price": {
+    "today_price": "193.4",
+    "sell_price": "278.1",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "chirped",
+    "phonetic": "tʃɜ:pt",
+    "translation": "v. 鸟叫, 虫鸣( chirp的过去式 )",
+    "definition": "imp. & p. p. of Chirp",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-18",
+  "stale_sources": [],
+  "schema_version": 1
+}

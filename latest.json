@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026/12/18 21:15:24",
-  "updated_at": 1797599724140,
+  "date": "2026-12-19",
+  "updated": "2026/12/19 02:19:45",
+  "updated_at": 1797617985308,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期五",
-  "lunar_date": "冬月初十",
+  "weekday": "星期六",
+  "lunar_date": "冬月十一",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "18",
-    "week_cn": "星期五",
-    "week_en": "Fri",
+    "day": "19",
+    "week_cn": "星期六",
+    "week_en": "Sat",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月初十",
+    "lunar_date": "冬月十一",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 1,
-    "is_weekend": false
+    "days_left": 0,
+    "is_weekend": true
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 4,
+    "days_left": 3,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "纳采",
-      "订盟",
-      "开市",
-      "交易"
+      "祭祀",
+      "平治道涂",
+      "除服",
+      "成服"
     ],
     "ji": [
       "嫁娶",
-      "动土",
-      "破土",
-      "祈福"
+      "入宅",
+      "纳采",
+      "订盟"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 4,
+      "days_left": 3,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 14,
+      "days_left": 13,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 28,
+      "days_left": 27,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 49,
+      "days_left": 48,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 64,
+      "days_left": 63,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 80,
+      "days_left": 79,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 81,
+      "days_left": 80,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 84,
+      "days_left": 83,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 106,
+      "days_left": 105,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 112,
+      "days_left": 111,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -173,89 +173,39 @@
     "updated_at": 1797549838327
   },
   "fun_content": {
-    "type": "duanzi",
-    "title": "😂 搞笑段子",
-    "text": "这次期末考，我会用实力告诉你，我们年级共有多少人。"
+    "type": "dad_joke",
+    "title": "🤣 冷笑话",
+    "text": "富士山在哪？在负12和负14之间。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3619.74,
-        "change": 3.7,
-        "change_pct": 0.1,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10722.55,
-        "change": -90.68,
-        "change_pct": -0.84,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2338.39,
-        "change": -28.08,
-        "change_pct": -1.19,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 22006.64,
-        "change": 133.97,
-        "change_pct": 0.61,
-        "trend": "up",
-        "market": "HK",
-        "is_trading_day": true
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 48973.79,
-        "change": 1057.37,
-        "change_pct": 2.21,
-        "trend": "up",
-        "market": "US",
-        "is_trading_day": true
-      }
-    ],
-    "updated": "2026/12/18 21:15:29",
-    "updated_at": 1797599729899,
+    "items": [],
+    "updated": "2026/12/19 02:19:49",
+    "updated_at": 1797617989347,
     "trading_day": {
-      "A": true,
-      "HK": true,
+      "A": false,
+      "HK": false,
       "US": true
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": {
-    "today_price": "190.5",
+    "today_price": "193.4",
     "sell_price": "278.1",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "worksheet",
-    "phonetic": null,
-    "translation": "[计] 工作表\n[化] 工作单; 加工单",
-    "definition": "n. a sheet of paper with multiple columns; used by an accountant to assemble figures for financial statements\nn. a piece of paper recording work planned or done on a project",
+    "word": "chirped",
+    "phonetic": "tʃɜ:pt",
+    "translation": "v. 鸟叫, 虫鸣( chirp的过去式 )",
+    "definition": "imp. & p. p. of Chirp",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-18",
   "stale_sources": [],
   "schema_version": 1

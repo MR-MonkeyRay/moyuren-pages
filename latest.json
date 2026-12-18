@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "updated": "2026/12/18 08:56:31",
-  "updated_at": 1797555391281,
+  "updated": "2026/12/18 14:26:22",
+  "updated_at": 1797575182072,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "duanzi",
     "title": "😂 搞笑段子",
-    "text": "人们常说，不要让青春留白，所以我把它抹黑了！"
+    "text": "不是吃燕窝的人皮肤好，是吃得起燕窝的人皮肤好。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3614.12,
-        "change": -1.92,
-        "change_pct": -0.05,
+        "price": 3610.62,
+        "change": -5.42,
+        "change_pct": -0.15,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -194,30 +194,30 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10813.23,
-        "change": 0.0,
-        "change_pct": 0.0,
-        "trend": "flat",
+        "price": 10724.64,
+        "change": -88.59,
+        "change_pct": -0.82,
+        "trend": "down",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2366.47,
-        "change": 0.0,
-        "change_pct": 0.0,
-        "trend": "flat",
+        "price": 2342.08,
+        "change": -24.39,
+        "change_pct": -1.03,
+        "trend": "down",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 21872.67,
-        "change": -84.14,
-        "change_pct": -0.38,
-        "trend": "down",
+        "price": 22010.4,
+        "change": 137.73,
+        "change_pct": 0.63,
+        "trend": "up",
         "market": "HK",
         "is_trading_day": true
       },
@@ -232,8 +232,8 @@
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/18 08:56:34",
-    "updated_at": 1797555394269,
+    "updated": "2026/12/18 14:26:26",
+    "updated_at": 1797575186395,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -241,12 +241,16 @@
     },
     "is_stale": false
   },
-  "gold_price": null,
+  "gold_price": {
+    "today_price": "191.6",
+    "sell_price": "279.9",
+    "unit": "元/克"
+  },
   "daily_english": {
-    "word": "underage",
-    "phonetic": "'ʌndәridʒ",
-    "translation": "a. 未成年的, 未及法定年龄的\nn. 缺乏, 不足",
-    "definition": "s. dependent by virtue of youth",
+    "word": "gnashed",
+    "phonetic": "næʃ",
+    "translation": "v. 咬牙切齿\nn. 咬",
+    "definition": "imp. & p. p. of Gnash",
     "collins": null,
     "oxford": false,
     "tag": []

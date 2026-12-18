@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "updated": "2026/12/18 14:26:22",
-  "updated_at": 1797575182072,
+  "updated": "2026/12/18 21:15:24",
+  "updated_at": 1797599724140,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "duanzi",
     "title": "😂 搞笑段子",
-    "text": "不是吃燕窝的人皮肤好，是吃得起燕窝的人皮肤好。"
+    "text": "这次期末考，我会用实力告诉你，我们年级共有多少人。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,19 +184,19 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3610.62,
-        "change": -5.42,
-        "change_pct": -0.15,
-        "trend": "down",
+        "price": 3619.74,
+        "change": 3.7,
+        "change_pct": 0.1,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10724.64,
-        "change": -88.59,
-        "change_pct": -0.82,
+        "price": 10722.55,
+        "change": -90.68,
+        "change_pct": -0.84,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +204,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2342.08,
-        "change": -24.39,
-        "change_pct": -1.03,
+        "price": 2338.39,
+        "change": -28.08,
+        "change_pct": -1.19,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -214,9 +214,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22010.4,
-        "change": 137.73,
-        "change_pct": 0.63,
+        "price": 22006.64,
+        "change": 133.97,
+        "change_pct": 0.61,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -232,8 +232,8 @@
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/18 14:26:26",
-    "updated_at": 1797575186395,
+    "updated": "2026/12/18 21:15:29",
+    "updated_at": 1797599729899,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,15 +242,15 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "191.6",
-    "sell_price": "279.9",
+    "today_price": "190.5",
+    "sell_price": "278.1",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "gnashed",
-    "phonetic": "næʃ",
-    "translation": "v. 咬牙切齿\nn. 咬",
-    "definition": "imp. & p. p. of Gnash",
+    "word": "worksheet",
+    "phonetic": null,
+    "translation": "[计] 工作表\n[化] 工作单; 加工单",
+    "definition": "n. a sheet of paper with multiple columns; used by an accountant to assemble figures for financial statements\nn. a piece of paper recording work planned or done on a project",
     "collins": null,
     "oxford": false,
     "tag": []

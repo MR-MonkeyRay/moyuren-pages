@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-20",
+  "updated": "2026/12/20 02:16:38",
+  "updated_at": 1797704198571,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期日",
+  "lunar_date": "冬月十二",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "20",
+    "week_cn": "星期日",
+    "week_en": "Sun",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十二",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 2,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "纳采",
+      "订盟",
+      "祭祀",
+      "祈福"
+    ],
+    "ji": [
+      "开市",
+      "造庙",
+      "置产",
+      "掘井"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 2,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 12,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 26,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 47,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 62,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 78,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 79,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 82,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 104,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 110,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "元旦假期旅游预订升温：跨年当天 “南北两头热”，演唱会带动周边酒店预订涨超 13 倍",
+    "财政部：前 11 月全国税收收入 17.41 万亿元，增长 5.6%；个人所得税 17968 亿元，同比增长 22.3%",
+    "中疾控：全国流感处于中流行水平，人偏肺病毒检测阳性率有上升",
+    "三部门发布低温心脑血管健康风险提示：青海、湖北、湖南、安徽、浙江五省局部地区风险高",
+    "山东、广东、四川、福建等发布通知：符合条件的退役大学生士兵可以免试读本科",
+    "报告：未成年人网络娱乐用时中刷视频居首占 26.5%，玩游戏较去年下降 2.1% 至 17.6%，排第二",
+    "上海市出租汽车客运服务规范出台，网约车不得线下揽客",
+    "市场研究机构：预计明年逾 5000 万部智能手机将搭载二手存储芯片，博主称尽量别买杂牌",
+    "我国又一型重复使用火箭 “智神星一号” 完成垂直起降技术验证，飞行高度 5 公里，落点精度 1.72 米",
+    "《科学》2026 十大科学突破公布：AI 变革数学获头号突破，中国团队胶球研究和核光钟研制成果入选十大突破",
+    "福布斯发布 2026 年女运动员收入榜：谷爱凌 2510 万美元位列全球第四，郑钦文 2450 万美元稳居第五",
+    "日本央行加息 25 个基点至 1.5%，为近 40 年来首次在同一年内三次加息，利率升至 1995 年以来最高",
+    "德国 30 亿欧元补贴新能源汽车引发关注：中国生产车型获补数量超德国本土",
+    "意大利最新人口数据公布：在意中国籍居民超 31 万，普拉托每 6 人中就有 1 人为中国籍，米兰华人入籍比例仅 0.5%",
+    "英国首相要废除 700 多年 “祖制”： 用民选参议院取代议会上议院"
+  ],
+  "news_meta": {
+    "date": "2026-12-19",
+    "updated": "2026-12-19T08:03:00+08:00",
+    "updated_at": 1797638585804
+  },
+  "fun_content": {
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "一个受过伤的人，他的内心是否就像这秋日里的树木一般，即使尚有残存的绿色，却也终将在秋风中枯黄凋零？"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3619.74,
+        "change": 3.7,
+        "change_pct": 0.1,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10722.55,
+        "change": -90.68,
+        "change_pct": -0.84,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2338.39,
+        "change": -28.08,
+        "change_pct": -1.19,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22006.64,
+        "change": 133.97,
+        "change_pct": 0.61,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49574.63,
+        "change": 600.84,
+        "change_pct": 1.23,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/20 02:16:44",
+    "updated_at": 1797704204296,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "194",
+    "sell_price": "283.5",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "callas",
+    "phonetic": "ˈkæləz",
+    "translation": "abbr. calla lilies 马蹄莲\nn. 马蹄莲, 水芋, 荷兰海芋( calla的复数形式 )",
+    "definition": "n. Greek coloratura soprano (born in the United States) known for her dramatic intensity in operatic roles (1923-1977)\nn. South African plant widely cultivated for its showy pure white spathe and yel…",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-19",
+  "stale_sources": [],
+  "schema_version": 1
+}

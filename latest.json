@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "updated": "2026/12/19 21:58:49",
-  "updated_at": 1797688729245,
+  "date": "2026-12-20",
+  "updated": "2026/12/20 02:16:38",
+  "updated_at": 1797704198571,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期六",
-  "lunar_date": "冬月十一",
+  "weekday": "星期日",
+  "lunar_date": "冬月十二",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "19",
-    "week_cn": "星期六",
-    "week_en": "Sat",
+    "day": "20",
+    "week_cn": "星期日",
+    "week_en": "Sun",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十一",
+    "lunar_date": "冬月十二",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -40,22 +40,22 @@
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 3,
+    "days_left": 2,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
+      "纳采",
+      "订盟",
       "祭祀",
-      "平治道涂",
-      "除服",
-      "成服"
+      "祈福"
     ],
     "ji": [
-      "嫁娶",
-      "入宅",
-      "纳采",
-      "订盟"
+      "开市",
+      "造庙",
+      "置产",
+      "掘井"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 3,
+      "days_left": 2,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 13,
+      "days_left": 12,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 27,
+      "days_left": 26,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 48,
+      "days_left": 47,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 63,
+      "days_left": 62,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 79,
+      "days_left": 78,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 80,
+      "days_left": 79,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 83,
+      "days_left": 82,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 105,
+      "days_left": 104,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 111,
+      "days_left": 110,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -173,9 +173,9 @@
     "updated_at": 1797638585804
   },
   "fun_content": {
-    "type": "dad_joke",
-    "title": "🤣 冷笑话",
-    "text": "什么地方的人最喜欢关机？“河南”（很难）开机。"
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "一个受过伤的人，他的内心是否就像这秋日里的树木一般，即使尚有残存的绿色，却也终将在秋风中枯黄凋零？"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/19 21:58:54",
-    "updated_at": 1797688734814,
+    "updated": "2026/12/20 02:16:44",
+    "updated_at": 1797704204296,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -247,15 +247,15 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "indefinableness",
-    "phonetic": null,
-    "translation": "n. indefinable的变形",
-    "definition": null,
+    "word": "callas",
+    "phonetic": "ˈkæləz",
+    "translation": "abbr. calla lilies 马蹄莲\nn. 马蹄莲, 水芋, 荷兰海芋( calla的复数形式 )",
+    "definition": "n. Greek coloratura soprano (born in the United States) known for her dramatic intensity in operatic roles (1923-1977)\nn. South African plant widely cultivated for its showy pure white spathe and yel…",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-19",
   "stale_sources": [],
   "schema_version": 1

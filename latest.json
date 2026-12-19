@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "updated": "2026/12/19 09:33:16",
-  "updated_at": 1797643996566,
+  "updated": "2026/12/19 15:40:29",
+  "updated_at": 1797666029957,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "dad_joke",
     "title": "🤣 冷笑话",
-    "text": "金木水火土，谁的腿最长？火，因为火腿肠。"
+    "text": "许仙给白娘子买了顶帽子，但是白娘子不敢戴，为什么？因为买的是压蛇（鸭舌）帽。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -229,15 +229,15 @@
         "change_pct": 1.23,
         "trend": "up",
         "market": "US",
-        "is_trading_day": true
+        "is_trading_day": false
       }
     ],
-    "updated": "2026/12/19 09:33:20",
-    "updated_at": 1797644000963,
+    "updated": "2026/12/19 15:40:34",
+    "updated_at": 1797666034409,
     "trading_day": {
       "A": false,
       "HK": false,
-      "US": true
+      "US": false
     },
     "is_stale": false
   },
@@ -247,13 +247,16 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "drecky",
-    "phonetic": "'dreki",
-    "translation": "a. <美俚>低劣的,极糟糕的",
-    "definition": null,
-    "collins": null,
-    "oxford": false,
-    "tag": []
+    "word": "rain",
+    "phonetic": "rein",
+    "translation": "n. 雨, 下雨, 雨天\nvi. 下雨\nvt. 使大量落下",
+    "definition": "n. water falling in drops from vapor condensed in the atmosphere\nn. drops of fresh water that fall as precipitation from clouds",
+    "collins": 4,
+    "oxford": true,
+    "tag": [
+      "zk",
+      "gk"
+    ]
   },
   "is_stale": false,
   "source_date": "2026-12-19",

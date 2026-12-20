@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "updated": "2026/12/20 14:00:20",
-  "updated_at": 1797746420773,
+  "updated": "2026/12/20 19:59:31",
+  "updated_at": 1797767971377,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -175,71 +175,21 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "人的道路是不会中断，是会一直联系下去的，即使是多么小的事情，无论是多么短的时间，即使不会留在记忆里，也不会留在记录中，被缔结的缘是不会消失的！"
+    "text": "广结众缘，就是不要去伤害任何一个人"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3619.74,
-        "change": 3.7,
-        "change_pct": 0.1,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10722.55,
-        "change": -90.68,
-        "change_pct": -0.84,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2338.39,
-        "change": -28.08,
-        "change_pct": -1.19,
-        "trend": "down",
-        "market": "A",
-        "is_trading_day": false
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 22006.64,
-        "change": 133.97,
-        "change_pct": 0.61,
-        "trend": "up",
-        "market": "HK",
-        "is_trading_day": false
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 49574.63,
-        "change": 600.84,
-        "change_pct": 1.23,
-        "trend": "up",
-        "market": "US",
-        "is_trading_day": false
-      }
-    ],
-    "updated": "2026/12/20 14:00:25",
-    "updated_at": 1797746425518,
+    "items": [],
+    "updated": "2026/12/20 19:59:35",
+    "updated_at": 1797767975460,
     "trading_day": {
       "A": false,
       "HK": false,
       "US": false
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": {
     "today_price": "194",
@@ -247,10 +197,10 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "trigos",
-    "phonetic": null,
-    "translation": "n. 小麦 (trigo的变形)",
-    "definition": null,
+    "word": "impingement",
+    "phonetic": "im'pindʒmәnt",
+    "translation": "[化] 碰撞",
+    "definition": "n. influencing strongly\nn. a sharp collision produced by striking or dashing against something",
     "collins": null,
     "oxford": false,
     "tag": []

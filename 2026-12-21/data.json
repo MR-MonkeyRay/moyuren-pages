@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-21",
+  "updated": "2026/12/21 01:12:30",
+  "updated_at": 1797786750040,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期一",
+  "lunar_date": "冬月十三",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "21",
+    "week_cn": "星期一",
+    "week_en": "Mon",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十三",
+    "zodiac": "马",
+    "constellation": "射手座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 5,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 1,
+    "date": "2026-12-22",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "嫁娶",
+      "冠笄",
+      "祭祀",
+      "祈福"
+    ],
+    "ji": [
+      "开生坟",
+      "破土",
+      "行丧",
+      "安葬"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 1,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 11,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 25,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 46,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 61,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 77,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 78,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 81,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 103,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 109,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
+    "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
+    "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
+    "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
+    "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+    "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新方法，可准确检出猪鸭鸡成分含量",
+    "前 11 月证券交易印花税收入 2675 亿元，同比增长 44.2%，距 2022 年峰值 2759 亿元仅差 84 亿元",
+    "国内金饰克价跌至 1106 元，较年内高点跌去 607 元",
+    "我国刷新超导温度纪录，从零下 269℃ 到逼近 0℃，人类探索了 115 年",
+    "世界人工智能合作组织进入实体化运行新阶段，总部设在中国上海，目前有 38 个创始成员国",
+    "OpenAI 内部报告称：AI 搞科研开始 “自作主张”，约一半关键操作根本不告诉人类",
+    "最新民调：特朗普在 MAGA 中支持率高达 92%，但近三分之二的忠实支持者认为他对俄 “过于宽容”",
+    "美国科技巨头让 AI “读书”：计划扫描 2000 万册书，整仓采购旧书，把书脊切掉放进扫描仪",
+    "日本拟将 65 至 74 岁人群改称 “持续活跃一代”，旨在让人们以更积极的态度看待高龄期",
+    "美国同意扩大关税退款范围，小型进口商有望获得最高达 300 亿美元的关税退款"
+  ],
+  "news_meta": {
+    "date": "2026-12-20",
+    "updated": "2026-12-20T05:36:00+08:00",
+    "updated_at": 1797716181645
+  },
+  "fun_content": {
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "All for one, one for all."
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3619.74,
+        "change": 3.7,
+        "change_pct": 0.1,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10722.55,
+        "change": -90.68,
+        "change_pct": -0.84,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2338.39,
+        "change": -28.08,
+        "change_pct": -1.19,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22006.64,
+        "change": 133.97,
+        "change_pct": 0.61,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49574.63,
+        "change": 600.84,
+        "change_pct": 1.23,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/21 01:12:36",
+    "updated_at": 1797786756111,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "194",
+    "sell_price": "283.5",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "hysteria",
+    "phonetic": "his'tiәriә",
+    "translation": "n. 歇斯底里症, 不正常的兴奋, 癔病\n[医] 癔病, 歇斯底里",
+    "definition": "n. excessive or uncontrollable fear\nn. neurotic disorder characterized by violent emotional outbreaks and disturbances of sensory and motor functions",
+    "collins": 1,
+    "oxford": false,
+    "tag": [
+      "cet6",
+      "gre"
+    ]
+  },
+  "is_stale": true,
+  "source_date": "2026-12-20",
+  "stale_sources": [],
+  "schema_version": 1
+}

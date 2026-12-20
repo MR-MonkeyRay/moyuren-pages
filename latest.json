@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026/12/20 19:59:31",
-  "updated_at": 1797767971377,
+  "date": "2026-12-21",
+  "updated": "2026/12/21 01:12:30",
+  "updated_at": 1797786750040,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期日",
-  "lunar_date": "冬月十二",
+  "weekday": "星期一",
+  "lunar_date": "冬月十三",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "20",
-    "week_cn": "星期日",
-    "week_en": "Sun",
+    "day": "21",
+    "week_cn": "星期一",
+    "week_en": "Mon",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十二",
+    "lunar_date": "冬月十三",
     "zodiac": "马",
     "constellation": "射手座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 0,
-    "is_weekend": true
+    "days_left": 5,
+    "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 2,
+    "days_left": 1,
     "date": "2026-12-22",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "纳采",
-      "订盟",
+      "嫁娶",
+      "冠笄",
       "祭祀",
       "祈福"
     ],
     "ji": [
-      "开市",
-      "造庙",
-      "置产",
-      "掘井"
+      "开生坟",
+      "破土",
+      "行丧",
+      "安葬"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 2,
+      "days_left": 1,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 12,
+      "days_left": 11,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 26,
+      "days_left": 25,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 47,
+      "days_left": 46,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 62,
+      "days_left": 61,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 78,
+      "days_left": 77,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 79,
+      "days_left": 78,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 82,
+      "days_left": 81,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 104,
+      "days_left": 103,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 110,
+      "days_left": 109,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -175,21 +175,71 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "广结众缘，就是不要去伤害任何一个人"
+    "text": "All for one, one for all."
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/20 19:59:35",
-    "updated_at": 1797767975460,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3619.74,
+        "change": 3.7,
+        "change_pct": 0.1,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10722.55,
+        "change": -90.68,
+        "change_pct": -0.84,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2338.39,
+        "change": -28.08,
+        "change_pct": -1.19,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22006.64,
+        "change": 133.97,
+        "change_pct": 0.61,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49574.63,
+        "change": 600.84,
+        "change_pct": 1.23,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/21 01:12:36",
+    "updated_at": 1797786756111,
     "trading_day": {
-      "A": false,
-      "HK": false,
+      "A": true,
+      "HK": true,
       "US": false
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": {
     "today_price": "194",
@@ -197,15 +247,18 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "impingement",
-    "phonetic": "im'pindʒmәnt",
-    "translation": "[化] 碰撞",
-    "definition": "n. influencing strongly\nn. a sharp collision produced by striking or dashing against something",
-    "collins": null,
+    "word": "hysteria",
+    "phonetic": "his'tiәriә",
+    "translation": "n. 歇斯底里症, 不正常的兴奋, 癔病\n[医] 癔病, 歇斯底里",
+    "definition": "n. excessive or uncontrollable fear\nn. neurotic disorder characterized by violent emotional outbreaks and disturbances of sensory and motor functions",
+    "collins": 1,
     "oxford": false,
-    "tag": []
+    "tag": [
+      "cet6",
+      "gre"
+    ]
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-20",
   "stale_sources": [],
   "schema_version": 1

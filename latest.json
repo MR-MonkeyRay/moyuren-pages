@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "updated": "2026/12/20 08:39:09",
-  "updated_at": 1797727149920,
+  "updated": "2026/12/20 14:00:20",
+  "updated_at": 1797746420773,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "养狗用饲料，养人用金钱！养我斋藤一，谁也不可能！"
+    "text": "人的道路是不会中断，是会一直联系下去的，即使是多么小的事情，无论是多么短的时间，即使不会留在记忆里，也不会留在记录中，被缔结的缘是不会消失的！"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/20 08:39:14",
-    "updated_at": 1797727154594,
+    "updated": "2026/12/20 14:00:25",
+    "updated_at": 1797746425518,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -247,9 +247,9 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "tooters",
+    "word": "trigos",
     "phonetic": null,
-    "translation": "n. 〈美〉宣传员\n[网络] 嘟嘟声；吹喇叭",
+    "translation": "n. 小麦 (trigo的变形)",
     "definition": null,
     "collins": null,
     "oxford": false,

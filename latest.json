@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "updated": "2026/12/20 05:37:29",
-  "updated_at": 1797716249544,
+  "updated": "2026/12/20 08:39:09",
+  "updated_at": 1797727149920,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,21 +175,71 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "长生之法，人人艳羡，却又有几人真正明白自己想要什么。"
+    "text": "养狗用饲料，养人用金钱！养我斋藤一，谁也不可能！"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/20 05:37:34",
-    "updated_at": 1797716254437,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3619.74,
+        "change": 3.7,
+        "change_pct": 0.1,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10722.55,
+        "change": -90.68,
+        "change_pct": -0.84,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2338.39,
+        "change": -28.08,
+        "change_pct": -1.19,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22006.64,
+        "change": 133.97,
+        "change_pct": 0.61,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49574.63,
+        "change": 600.84,
+        "change_pct": 1.23,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/20 08:39:14",
+    "updated_at": 1797727154594,
     "trading_day": {
       "A": false,
       "HK": false,
       "US": false
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": {
     "today_price": "194",
@@ -197,9 +247,9 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "denudations",
+    "word": "tooters",
     "phonetic": null,
-    "translation": "[网络] 剥蚀",
+    "translation": "n. 〈美〉宣传员\n[网络] 嘟嘟声；吹喇叭",
     "definition": null,
     "collins": null,
     "oxford": false,

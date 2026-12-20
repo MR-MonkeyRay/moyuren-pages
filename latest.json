@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "updated": "2026/12/21 01:12:30",
-  "updated_at": 1797786750040,
+  "updated": "2026/12/21 04:39:42",
+  "updated_at": 1797799182198,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "All for one, one for all."
+    "text": "我不介意啊 反正所谓人类多多少少都有些不正常"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/21 01:12:36",
-    "updated_at": 1797786756111,
+    "updated": "2026/12/21 04:39:46",
+    "updated_at": 1797799186701,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -247,16 +247,13 @@
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "hysteria",
-    "phonetic": "his'tiәriә",
-    "translation": "n. 歇斯底里症, 不正常的兴奋, 癔病\n[医] 癔病, 歇斯底里",
-    "definition": "n. excessive or uncontrollable fear\nn. neurotic disorder characterized by violent emotional outbreaks and disturbances of sensory and motor functions",
-    "collins": 1,
+    "word": "unfurls",
+    "phonetic": "ʌnˈfə:lz",
+    "translation": "v. 展开, 张开, 铺开（某物）( unfurl的第三人称单数 )",
+    "definition": "v unroll, unfold, or spread out or be unrolled, unfolded, or spread out from a furled state",
+    "collins": null,
     "oxford": false,
-    "tag": [
-      "cet6",
-      "gre"
-    ]
+    "tag": []
   },
   "is_stale": true,
   "source_date": "2026-12-20",

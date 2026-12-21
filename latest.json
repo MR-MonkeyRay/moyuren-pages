@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "updated": "2026/12/21 08:19:26",
-  "updated_at": 1797812366127,
+  "updated": "2026/12/21 14:07:06",
+  "updated_at": 1797833226431,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "未来不迎，当下不杂，既往不恋。"
+    "text": "十九岁以前把这辈子没机会看的书看了，十九岁以后把以前没机会看的电视补上。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3619.74,
-        "change": 3.7,
-        "change_pct": 0.1,
+        "price": 3622.34,
+        "change": 2.6,
+        "change_pct": 0.07,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -194,29 +194,29 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10722.55,
-        "change": -90.68,
-        "change_pct": -0.84,
-        "trend": "down",
+        "price": 10824.67,
+        "change": 102.12,
+        "change_pct": 0.95,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2338.39,
-        "change": -28.08,
-        "change_pct": -1.19,
-        "trend": "down",
+        "price": 2364.78,
+        "change": 26.39,
+        "change_pct": 1.13,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22006.64,
-        "change": 133.97,
-        "change_pct": 0.61,
+        "price": 22173.73,
+        "change": 167.09,
+        "change_pct": 0.76,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -229,27 +229,27 @@
         "change_pct": 1.23,
         "trend": "up",
         "market": "US",
-        "is_trading_day": false
+        "is_trading_day": true
       }
     ],
-    "updated": "2026/12/21 08:19:30",
-    "updated_at": 1797812370231,
+    "updated": "2026/12/21 14:07:11",
+    "updated_at": 1797833231316,
     "trading_day": {
       "A": true,
       "HK": true,
-      "US": false
+      "US": true
     },
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "198.2",
-    "sell_price": "283.3",
+    "today_price": "194.1",
+    "sell_price": "283.2",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "preslicing",
+    "word": "carminatives",
     "phonetic": null,
-    "translation": "[网络] 预先",
+    "translation": "[网络] 驱风药；通气泻药；消胀剂",
     "definition": null,
     "collins": null,
     "oxford": false,

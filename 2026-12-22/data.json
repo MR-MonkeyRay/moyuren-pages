@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated": "2026/12/22 00:00:28",
-  "updated_at": 1797868828019,
+  "updated": "2026/12/22 06:58:22",
+  "updated_at": 1797893902033,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -173,82 +173,32 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "所谓生活就是一半是幸福，一半是痛苦，一个人之所以幸福，并不是他得天独厚，只是那个人心想着幸福，为忘记痛苦而努力，为变得幸福而努力。只有这样才能使人真正幸福，反之，再多的幸福也被当成了痛苦 。"
+    "text": "风筝的线你随时可以放开，只是别盼望我会回来。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3624.26,
-        "change": 4.52,
-        "change_pct": 0.12,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10833.03,
-        "change": 110.48,
-        "change_pct": 1.03,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2365.32,
-        "change": 26.93,
-        "change_pct": 1.15,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 22214.8,
-        "change": 208.16,
-        "change_pct": 0.95,
-        "trend": "up",
-        "market": "HK",
-        "is_trading_day": true
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 49877.36,
-        "change": 302.73,
-        "change_pct": 0.61,
-        "trend": "up",
-        "market": "US",
-        "is_trading_day": true
-      }
-    ],
-    "updated": "2026/12/22 00:00:34",
-    "updated_at": 1797868834484,
+    "items": [],
+    "updated": "2026/12/22 06:58:26",
+    "updated_at": 1797893906022,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": {
-    "today_price": "192.5",
-    "sell_price": "280.9",
+    "today_price": "192.4",
+    "sell_price": "282.4",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "dimmest",
-    "phonetic": "'dɪmɪst",
-    "translation": "a. 最迟钝的; 暗淡的( dim的最高级 ); 不光明的; 看不清的; （性质和特征上）不显著的",
-    "definition": "s. lacking in light; not bright or harsh\ns. lacking clarity or distinctness",
+    "word": "phagocytize",
+    "phonetic": "'fæ^әjsaitaiz, -si-",
+    "translation": "vt.[生](吞噬细胞) 吞噬(异物或细菌)",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-22",
+  "updated": "2026/12/22 00:00:28",
+  "updated_at": 1797868828019,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期二",
+  "lunar_date": "冬月十四",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "22",
+    "week_cn": "星期二",
+    "week_en": "Tue",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十四",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": "冬至节",
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 4,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "冬至",
+    "name_en": "Winter Solstice",
+    "days_left": 0,
+    "date": "2026-12-22",
+    "is_today": true
+  },
+  "guide": {
+    "yi": [
+      "破屋",
+      "坏垣",
+      "治病",
+      "馀事勿取"
+    ],
+    "ji": [
+      "移徙",
+      "入宅"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "冬至节",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "duration": 1,
+      "days_left": 0,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 10,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 24,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 45,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 60,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 76,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 77,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 80,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 102,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 108,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    }
+  ],
+  "news_list": [
+    "中央气象台：近期中东部地区低温雨雪冰冻过程为近两年最强，14 个站点最低气温跌破 12 月极值",
+    "2026 电影贺岁档票房已突破 13 亿元，观影人次超过 3000 万、放映场次超 900 万场",
+    "央视解答 “充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带",
+    "保险车型分级制度征求意见：新能源车上市须经碰撞试验进行分级",
+    "中国社科院：基准情形下 2027 年我国 GDP 增速约为 4.5%~4.6%",
+    "700 项重要国家标准发布，涉及高新技术、产业发展、安全生产、百姓生活等领域",
+    "黑龙江提级调查濒死病猪问题：已对 60 人采取刑事强制措施",
+    "多地乡村理发店因招牌有 “东尼”“标榜” 字样，被英国公司起诉，一小学文化老板自学法律胜诉",
+    "澳门回归祖国 27 周年，中式队列步操首次亮相纪念日升旗仪式",
+    "2026 年马来西亚年度汉字揭晓，“霾” 字高居榜首，智、压、选、油紧随其后",
+    "SpaceX 有望明年 1 月首次从佛州发射星舰，已完成超级重型助推器推进剂加注",
+    "继黎曼猜想后，OpenAI 宣称证明 BSD 秩猜想，千禧年 7 大难题 AI 或已拿下 5 个",
+    "美国家庭为 AI 付费占比年内翻倍，其中超过三分之二的付费家庭正在使用 ChatGPT",
+    "英国 “无烟世代” 新规明年上路，2009 年 1 月 1 日及之后出生的英国人终身禁购烟草",
+    "国际奥委会明确：从 2028 年洛杉矶奥运会起，将通过基因筛查确定性别，跨性别女性不可参加女子组比赛"
+  ],
+  "news_meta": {
+    "date": "2026-12-21",
+    "updated": "2026-12-21T08:11:00+08:00",
+    "updated_at": 1797811900583
+  },
+  "fun_content": {
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "所谓生活就是一半是幸福，一半是痛苦，一个人之所以幸福，并不是他得天独厚，只是那个人心想着幸福，为忘记痛苦而努力，为变得幸福而努力。只有这样才能使人真正幸福，反之，再多的幸福也被当成了痛苦 。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3624.26,
+        "change": 4.52,
+        "change_pct": 0.12,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10833.03,
+        "change": 110.48,
+        "change_pct": 1.03,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2365.32,
+        "change": 26.93,
+        "change_pct": 1.15,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22214.8,
+        "change": 208.16,
+        "change_pct": 0.95,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49877.36,
+        "change": 302.73,
+        "change_pct": 0.61,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/22 00:00:34",
+    "updated_at": 1797868834484,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "192.5",
+    "sell_price": "280.9",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "dimmest",
+    "phonetic": "'dɪmɪst",
+    "translation": "a. 最迟钝的; 暗淡的( dim的最高级 ); 不光明的; 看不清的; （性质和特征上）不显著的",
+    "definition": "s. lacking in light; not bright or harsh\ns. lacking clarity or distinctness",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-21",
+  "stale_sources": [],
+  "schema_version": 1
+}

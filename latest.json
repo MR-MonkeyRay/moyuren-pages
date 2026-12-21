@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026/12/21 14:07:06",
-  "updated_at": 1797833226431,
+  "date": "2026-12-22",
+  "updated": "2026/12/22 00:00:28",
+  "updated_at": 1797868828019,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,48 +14,46 @@
       }
     ]
   },
-  "weekday": "星期一",
-  "lunar_date": "冬月十三",
+  "weekday": "星期二",
+  "lunar_date": "冬月十四",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "21",
-    "week_cn": "星期一",
-    "week_en": "Mon",
+    "day": "22",
+    "week_cn": "星期二",
+    "week_en": "Tue",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十三",
+    "lunar_date": "冬月十四",
     "zodiac": "马",
-    "constellation": "射手座",
+    "constellation": "摩羯座",
     "moon_phase": "残月",
     "festival_solar": null,
-    "festival_lunar": null,
+    "festival_lunar": "冬至节",
     "legal_holiday": null,
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 5,
+    "days_left": 4,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "冬至",
     "name_en": "Winter Solstice",
-    "days_left": 1,
+    "days_left": 0,
     "date": "2026-12-22",
-    "is_today": false
+    "is_today": true
   },
   "guide": {
     "yi": [
-      "嫁娶",
-      "冠笄",
-      "祭祀",
-      "祈福"
+      "破屋",
+      "坏垣",
+      "治病",
+      "馀事勿取"
     ],
     "ji": [
-      "开生坟",
-      "破土",
-      "行丧",
-      "安葬"
+      "移徙",
+      "入宅"
     ]
   },
   "holidays": [
@@ -64,7 +62,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "duration": 1,
-      "days_left": 1,
+      "days_left": 0,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -73,7 +71,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 11,
+      "days_left": 10,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -82,7 +80,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 25,
+      "days_left": 24,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -91,7 +89,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 46,
+      "days_left": 45,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -100,7 +98,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 61,
+      "days_left": 60,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +107,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 77,
+      "days_left": 76,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +116,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 78,
+      "days_left": 77,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +125,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 81,
+      "days_left": 80,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -136,7 +134,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 103,
+      "days_left": 102,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -145,7 +143,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 109,
+      "days_left": 108,
       "is_legal_holiday": false,
       "is_off_day": false
     }
@@ -175,7 +173,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "十九岁以前把这辈子没机会看的书看了，十九岁以后把以前没机会看的电视补上。"
+    "text": "所谓生活就是一半是幸福，一半是痛苦，一个人之所以幸福，并不是他得天独厚，只是那个人心想着幸福，为忘记痛苦而努力，为变得幸福而努力。只有这样才能使人真正幸福，反之，再多的幸福也被当成了痛苦 。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,9 +182,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3622.34,
-        "change": 2.6,
-        "change_pct": 0.07,
+        "price": 3624.26,
+        "change": 4.52,
+        "change_pct": 0.12,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -194,9 +192,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10824.67,
-        "change": 102.12,
-        "change_pct": 0.95,
+        "price": 10833.03,
+        "change": 110.48,
+        "change_pct": 1.03,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +202,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2364.78,
-        "change": 26.39,
-        "change_pct": 1.13,
+        "price": 2365.32,
+        "change": 26.93,
+        "change_pct": 1.15,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -214,9 +212,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22173.73,
-        "change": 167.09,
-        "change_pct": 0.76,
+        "price": 22214.8,
+        "change": 208.16,
+        "change_pct": 0.95,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -224,16 +222,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49574.63,
-        "change": 600.84,
-        "change_pct": 1.23,
+        "price": 49877.36,
+        "change": 302.73,
+        "change_pct": 0.61,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/21 14:07:11",
-    "updated_at": 1797833231316,
+    "updated": "2026/12/22 00:00:34",
+    "updated_at": 1797868834484,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,20 +240,20 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "194.1",
-    "sell_price": "283.2",
+    "today_price": "192.5",
+    "sell_price": "280.9",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "carminatives",
-    "phonetic": null,
-    "translation": "[网络] 驱风药；通气泻药；消胀剂",
-    "definition": null,
+    "word": "dimmest",
+    "phonetic": "'dɪmɪst",
+    "translation": "a. 最迟钝的; 暗淡的( dim的最高级 ); 不光明的; 看不清的; （性质和特征上）不显著的",
+    "definition": "s. lacking in light; not bright or harsh\ns. lacking clarity or distinctness",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-21",
   "stale_sources": [],
   "schema_version": 1

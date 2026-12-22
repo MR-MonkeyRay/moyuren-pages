@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated": "2026/12/22 06:58:22",
-  "updated_at": 1797893902033,
+  "updated": "2026/12/22 11:49:40",
+  "updated_at": 1797911380768,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -173,31 +173,81 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "风筝的线你随时可以放开，只是别盼望我会回来。"
+    "text": "只要功夫深，铁杵磨成绣花针"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/22 06:58:26",
-    "updated_at": 1797893906022,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3607.21,
+        "change": -17.05,
+        "change_pct": -0.47,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10702.73,
+        "change": -130.3,
+        "change_pct": -1.2,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2320.79,
+        "change": -44.53,
+        "change_pct": -1.88,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22279.19,
+        "change": 64.39,
+        "change_pct": 0.29,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49799.83,
+        "change": 225.2,
+        "change_pct": 0.45,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/22 11:49:45",
+    "updated_at": 1797911385887,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": {
-    "today_price": "192.4",
-    "sell_price": "282.4",
+    "today_price": "191.6",
+    "sell_price": "281.9",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "phagocytize",
-    "phonetic": "'fæ^әjsaitaiz, -si-",
-    "translation": "vt.[生](吞噬细胞) 吞噬(异物或细菌)",
+    "word": "nudisms",
+    "phonetic": "'njuːdɪzəm",
+    "translation": "n. 裸体主义",
     "definition": null,
     "collins": null,
     "oxford": false,

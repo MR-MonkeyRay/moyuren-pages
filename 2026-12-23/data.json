@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-23",
+  "updated": "2026/12/23 02:10:47",
+  "updated_at": 1797963047130,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期三",
+  "lunar_date": "冬月十五",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "23",
+    "week_cn": "星期三",
+    "week_en": "Wed",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十五",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 3,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 13,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "安床",
+      "架马",
+      "祭祀",
+      "塑绘"
+    ],
+    "ji": [
+      "作灶",
+      "安门",
+      "造桥",
+      "开市"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 9,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 23,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 44,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 59,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 75,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 76,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 79,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 101,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 107,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 129,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "“汉语盘点 2026” 揭晓年度字词：国内字为 “智”、国内词为 “词元（Token）”",
+    "中央财办详解 “稳住房地产市场”：新模式相关制度政策文件已出齐，释放代际分居购房等需求潜力",
+    "今年最后一次 LPR 报价出炉：1 年期和 5 年期以上 LPR 已连续 19 个月保持不变",
+    "深圳安居房申购门槛放宽：社保 1 年、无房产交易记录年限缩短至 3 年，满足条件的 3 人家庭可申购三房",
+    "中消协等倡议：允许携宠进店须划设宠物专区，喂食不得用公用餐具",
+    "多所高校提醒学生合理使用奖助学金：禁止非理性追星等娱乐性消费",
+    "我国建立新药首发价格形成机制，新规将于明年 1 月 1 日起实施",
+    "DeepSeek 将首次向普通用户收费：默认免费，用户用完免费额度后，可自行开启付费功能",
+    "统计显示：我国消费品品种总量超 2.6 亿，2026 年新增 2465.3 万款",
+    "世界黄金协会：中国市场黄金 ETF 五个月来首次现月度流出",
+    "世界银行上调 2026 年中国经济增速预期：预计 2026 年中国经济增速有望达到 4.5%，较 7 月上调 0.1 个百分点",
+    "日本东京房价持续下跌：中心六区二手房挂牌价创 21 年最大跌幅，近 60% 房源出现降价",
+    "法国宣布：戴高乐机场明年 4 月 1 日起，向旅客征收额外税款，每人 1.07 欧元，用于还贷",
+    "美国一只 35 岁黑猩猩安装心脏起搏器，为全球首例，目前状态良好，预计能活到五六十岁",
+    "特朗普再次敦促美联储降息：利率降低 3 个百分点，可在未来十年内为美国带来 20 万亿美元收益"
+  ],
+  "news_meta": {
+    "date": "2026-12-22",
+    "updated": "2026-12-22T14:49:00+08:00",
+    "updated_at": 1797922172155
+  },
+  "fun_content": {
+    "type": "hitokoto",
+    "title": "💬 一言",
+    "text": "大家不是约好了吗？要一起，活到老爷爷、老奶奶的年纪。在那之前，不是要一直，一直在一起的吗？"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3603.06,
+        "change": -21.2,
+        "change_pct": -0.58,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10621.37,
+        "change": -211.66,
+        "change_pct": -1.95,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2284.84,
+        "change": -80.48,
+        "change_pct": -3.4,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22230.68,
+        "change": 15.88,
+        "change_pct": 0.07,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49675.04,
+        "change": -124.79,
+        "change_pct": -0.25,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/23 02:10:53",
+    "updated_at": 1797963053491,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "189.1",
+    "sell_price": "280.4",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "shutoffs",
+    "phonetic": null,
+    "translation": "n. 切断；截流管咀；遮断；阻塞物\n[网络] 关闭，停止；阀门；断路",
+    "definition": null,
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-22",
+  "stale_sources": [],
+  "schema_version": 1
+}

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026/12/22 19:15:56",
-  "updated_at": 1797938156284,
+  "date": "2026-12-23",
+  "updated": "2026/12/23 02:10:47",
+  "updated_at": 1797963047130,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,64 +14,57 @@
       }
     ]
   },
-  "weekday": "星期二",
-  "lunar_date": "冬月十四",
+  "weekday": "星期三",
+  "lunar_date": "冬月十五",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "22",
-    "week_cn": "星期二",
-    "week_en": "Tue",
+    "day": "23",
+    "week_cn": "星期三",
+    "week_en": "Wed",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十四",
+    "lunar_date": "冬月十五",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
     "festival_solar": null,
-    "festival_lunar": "冬至节",
+    "festival_lunar": null,
     "legal_holiday": null,
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 4,
+    "days_left": 3,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
-    "name": "冬至",
-    "name_en": "Winter Solstice",
-    "days_left": 0,
-    "date": "2026-12-22",
-    "is_today": true
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 13,
+    "date": "2027-01-05",
+    "is_today": false
   },
   "guide": {
     "yi": [
-      "破屋",
-      "坏垣",
-      "治病",
-      "馀事勿取"
+      "安床",
+      "架马",
+      "祭祀",
+      "塑绘"
     ],
     "ji": [
-      "移徙",
-      "入宅"
+      "作灶",
+      "安门",
+      "造桥",
+      "开市"
     ]
   },
   "holidays": [
-    {
-      "name": "冬至节",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "duration": 1,
-      "days_left": 0,
-      "is_legal_holiday": false,
-      "is_off_day": false
-    },
     {
       "name": "元旦",
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 10,
+      "days_left": 9,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -80,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 24,
+      "days_left": 23,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -89,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 45,
+      "days_left": 44,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -98,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 60,
+      "days_left": 59,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -107,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 76,
+      "days_left": 75,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -116,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 77,
+      "days_left": 76,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -125,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 80,
+      "days_left": 79,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -134,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 102,
+      "days_left": 101,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -143,9 +136,18 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 108,
+      "days_left": 107,
       "is_legal_holiday": false,
       "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 129,
+      "is_legal_holiday": true,
+      "is_off_day": true
     }
   ],
   "news_list": [
@@ -173,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "总觉得跟你在一起，不管多高的地方都可以到达。"
+    "text": "大家不是约好了吗？要一起，活到老爷爷、老奶奶的年纪。在那之前，不是要一直，一直在一起的吗？"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -222,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49799.83,
-        "change": 225.2,
-        "change_pct": 0.45,
-        "trend": "up",
+        "price": 49675.04,
+        "change": -124.79,
+        "change_pct": -0.25,
+        "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/22 19:16:00",
-    "updated_at": 1797938160376,
+    "updated": "2026/12/23 02:10:53",
+    "updated_at": 1797963053491,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -240,20 +242,20 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "190.7",
-    "sell_price": "281",
+    "today_price": "189.1",
+    "sell_price": "280.4",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "haying",
+    "word": "shutoffs",
     "phonetic": null,
-    "translation": "n. 割干草；堆干草",
-    "definition": "n. the harvesting of hay\nn. the season for cutting and drying and storing grass as fodder",
+    "translation": "n. 切断；截流管咀；遮断；阻塞物\n[网络] 关闭，停止；阀门；断路",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-22",
   "stale_sources": [],
   "schema_version": 1

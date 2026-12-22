@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated": "2026/12/23 02:10:47",
-  "updated_at": 1797963047130,
+  "updated": "2026/12/23 07:28:42",
+  "updated_at": 1797982122741,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "大家不是约好了吗？要一起，活到老爷爷、老奶奶的年纪。在那之前，不是要一直，一直在一起的吗？"
+    "text": "就算一次也好，我想在这颗星球上尽情奔跑。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -224,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49675.04,
-        "change": -124.79,
-        "change_pct": -0.25,
+        "price": 49781.23,
+        "change": -18.6,
+        "change_pct": -0.04,
         "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/23 02:10:53",
-    "updated_at": 1797963053491,
+    "updated": "2026/12/23 07:28:48",
+    "updated_at": 1797982128074,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,16 +242,16 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "189.1",
-    "sell_price": "280.4",
+    "today_price": "190.8",
+    "sell_price": "283.4",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "shutoffs",
-    "phonetic": null,
-    "translation": "n. 切断；截流管咀；遮断；阻塞物\n[网络] 关闭，停止；阀门；断路",
+    "word": "dockland",
+    "phonetic": "ˈdɒklænd",
+    "translation": "n. 港区, 港口住宅区",
     "definition": null,
-    "collins": null,
+    "collins": 1,
     "oxford": false,
     "tag": []
   },

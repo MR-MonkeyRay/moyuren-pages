@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-24",
+  "updated": "2026/12/24 02:07:40",
+  "updated_at": 1798049260333,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期四",
+  "lunar_date": "冬月十六",
+  "is_crazy_thursday": true,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "24",
+    "week_cn": "星期四",
+    "week_en": "Thu",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十六",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 2,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 12,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "嫁娶",
+      "祭祀",
+      "祈福",
+      "求嗣"
+    ],
+    "ji": [
+      "伐木",
+      "作梁",
+      "动土",
+      "安床"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 8,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 22,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 43,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 58,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 74,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 75,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 78,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 100,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 106,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 128,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "中央气象台：23 日至 26 日新一轮寒潮将影响我国大部，北方大部和江南东部将有强降温，局地降温或超 12℃",
+    "2027 年贺岁金银纪念币 12 月 25 日正式发行：一套共 2 枚，均为法定货币",
+    "今年我国快递业务量已突破 2000 亿件，超过 2025 年全年的业务量 1989.5 亿件，创历史新高",
+    "今年最后一次油价调价有望下调：预计 24 日 24 时 92 号汽油每升下调 0.26 元，多地有望重回 7 元区间",
+    "2027 年起，河南、安徽、山东延长职工医保最低缴费年限，男性 30 年、女性 25 年",
+    "市场监管总局：不合格学生文具和老年用品存在 “塑化剂” 超标等问题",
+    "税务总局：拟要求互联网财税软件企业报送涉税信息",
+    "成都市民下河捞鱼挖到古钱币，官方公告：为唐代铜钱，属于一般文物，请 31 日前主动上交",
+    "清华大学发布 2026 届毕业生就业数据：国内重点单位就业率超 80%，出境深造比例 6.0%，华为、字节、腾讯居签约前列",
+    "多所高校通知：开放国际学术资源访问通道，师生可以合规上谷歌学术、Gmail 等站点",
+    "美 “星舰” 第十六次试飞，尝试一塔双捕：助推器已成功捕获回收，二级飞船待返回冲击首次双捕获",
+    "OpenAI 推出新模型 GPT-Ada：可从零设计 CPU，目前仅限受邀企业和科研机构使用，暂不向普通用户开放",
+    "马斯克与 SpaceX 启动向美国儿童赠股，全部账户申领后捐赠总额或超 200 亿美元",
+    "印度首款自主设计制造量子芯片发布，集成 10 个量子比特，从设计到封装仅用半年，计划出口欧美量子系统",
+    "安理会向联大推荐联合国副秘书长波拉德为代理秘书长，中方：将全力支持"
+  ],
+  "news_meta": {
+    "date": "2026-12-23",
+    "updated": "2026-12-23T07:40:00+08:00",
+    "updated_at": 1797982846348
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼语录",
+    "text": "你在认真工作的时候，有人在摸鱼。你在加班的时候，有人在钓鱼。人生苦短，及时摸鱼。"
+  },
+  "kfc_content": "我是高中生侦探工藤新一。我刚在游乐场被打晕，被黑衣组织强迫灌下了 STARS-607，现在身体竟然变成了小孩子，目前我吃了灰原哀开发的解药试作品都起不到作用，现在听说肯德基疯狂星期四的蛋挞和甜筒有特殊作用，希望你能够帮我一忙",
+  "kfc_content_full": {
+    "title": "CRAZY THURSDAY",
+    "sub_title": "V我50",
+    "content": "我是高中生侦探工藤新一。我刚在游乐场被打晕，被黑衣组织强迫灌下了 STARS-607，现在身体竟然变成了小孩子，目前我吃了灰原哀开发的解药试作品都起不到作用，现在听说肯德基疯狂星期四的蛋挞和甜筒有特殊作用，希望你能够帮我一忙"
+  },
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3578.63,
+        "change": -24.43,
+        "change_pct": -0.68,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10437.29,
+        "change": -184.08,
+        "change_pct": -1.73,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2227.33,
+        "change": -57.51,
+        "change_pct": -2.52,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22593.49,
+        "change": 362.81,
+        "change_pct": 1.63,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49912.48,
+        "change": 131.25,
+        "change_pct": 0.26,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/24 02:07:45",
+    "updated_at": 1798049265455,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": {
+    "today_price": "192.6",
+    "sell_price": "279.8",
+    "unit": "元/克"
+  },
+  "daily_english": {
+    "word": "forestage",
+    "phonetic": "'fɔ:,steidʒ",
+    "translation": "n. 舞台幕布以前的部分",
+    "definition": "n the part of a modern theater stage between the curtain and the orchestra (i.e., in front of the curtain)",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-23",
+  "stale_sources": [],
+  "schema_version": 1
+}

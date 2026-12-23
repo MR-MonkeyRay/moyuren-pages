@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated": "2026/12/23 11:36:51",
-  "updated_at": 1797997011542,
+  "updated": "2026/12/23 19:19:17",
+  "updated_at": 1798024757863,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "hitokoto",
     "title": "💬 一言",
-    "text": "我不知道流星能飞多久，值不值得追求；我不知道樱花能开多久，值不值得等候。"
+    "text": "智者把放下当前进，愚者把放下当绝望。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3591.56,
-        "change": -11.5,
-        "change_pct": -0.32,
+        "price": 3578.63,
+        "change": -24.43,
+        "change_pct": -0.68,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -194,9 +194,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10546.35,
-        "change": -75.02,
-        "change_pct": -0.71,
+        "price": 10437.29,
+        "change": -184.08,
+        "change_pct": -1.73,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +204,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2260.64,
-        "change": -24.2,
-        "change_pct": -1.06,
+        "price": 2227.33,
+        "change": -57.51,
+        "change_pct": -2.52,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -214,9 +214,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22700.45,
-        "change": 469.77,
-        "change_pct": 2.11,
+        "price": 22593.49,
+        "change": 362.81,
+        "change_pct": 1.63,
         "trend": "up",
         "market": "HK",
         "is_trading_day": true
@@ -232,8 +232,8 @@
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/23 11:36:55",
-    "updated_at": 1797997015360,
+    "updated": "2026/12/23 19:19:23",
+    "updated_at": 1798024763684,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -242,15 +242,15 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "189.6",
-    "sell_price": "281.7",
+    "today_price": "191.8",
+    "sell_price": "279.8",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "underworked",
-    "phonetic": null,
-    "translation": "v. 次要工作, 秘密工作, 下层结构( underwork的过去式 )",
-    "definition": "imp. & p. p. of Underwork",
+    "word": "connivances",
+    "phonetic": "kə'naɪv(ə)ns",
+    "translation": "n. 纵容；默许；假装不见",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

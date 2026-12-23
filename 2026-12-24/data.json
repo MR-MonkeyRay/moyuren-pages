@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "updated": "2026/12/24 02:07:40",
-  "updated_at": 1798049260333,
+  "updated": "2026/12/24 07:26:17",
+  "updated_at": 1798068377039,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -177,11 +177,11 @@
     "title": "🐟 摸鱼语录",
     "text": "你在认真工作的时候，有人在摸鱼。你在加班的时候，有人在钓鱼。人生苦短，及时摸鱼。"
   },
-  "kfc_content": "我是高中生侦探工藤新一。我刚在游乐场被打晕，被黑衣组织强迫灌下了 STARS-607，现在身体竟然变成了小孩子，目前我吃了灰原哀开发的解药试作品都起不到作用，现在听说肯德基疯狂星期四的蛋挞和甜筒有特殊作用，希望你能够帮我一忙",
+  "kfc_content": "个人的副﻿业，‌大佬们可﻿以支﻿持一﻿下\n𝟭.𝗣𝘆𝘁𝗵𝗼𝗻脚本﻿    𝟮𝟬元 /‌𝟭𝟬𝟬行\n𝟮.𝗝𝗮𝘃𝗮/𝗣𝗛𝗣程序   𝟱𝟬𝟬﻿元起﻿/ 个 ﻿复杂度面‌议\n‍𝟯.‍网站﻿及𝗔𝗣𝗣开发  𝟮𝟬𝟬𝟬﻿元起‌/ 个  复杂度面议\n𝟰. 商‌业短﻿片剪辑 ﻿    𝟭𝟬𝟬𝟬元起‌/ 支  ‍复杂‍度面议\n𝟱.𝗔𝗘/𝗖𝟰𝗗特制效作  𝟱𝟬𝟬元起 / 秒 复杂度面议\n𝟲.𝗞𝗙𝗖代吃    𝟱𝟬‍元起﻿/ 次  每天都可接\n目前只‌接𝟲‍，其他的还在学",
   "kfc_content_full": {
     "title": "CRAZY THURSDAY",
     "sub_title": "V我50",
-    "content": "我是高中生侦探工藤新一。我刚在游乐场被打晕，被黑衣组织强迫灌下了 STARS-607，现在身体竟然变成了小孩子，目前我吃了灰原哀开发的解药试作品都起不到作用，现在听说肯德基疯狂星期四的蛋挞和甜筒有特殊作用，希望你能够帮我一忙"
+    "content": "个人的副﻿业，‌大佬们可﻿以支﻿持一﻿下\n𝟭.𝗣𝘆𝘁𝗵𝗼𝗻脚本﻿    𝟮𝟬元 /‌𝟭𝟬𝟬行\n𝟮.𝗝𝗮𝘃𝗮/𝗣𝗛𝗣程序   𝟱𝟬𝟬﻿元起﻿/ 个 ﻿复杂度面‌议\n‍𝟯.‍网站﻿及𝗔𝗣𝗣开发  𝟮𝟬𝟬𝟬﻿元起‌/ 个  复杂度面议\n𝟰. 商‌业短﻿片剪辑 ﻿    𝟭𝟬𝟬𝟬元起‌/ 支  ‍复杂‍度面议\n𝟱.𝗔𝗘/𝗖𝟰𝗗特制效作  𝟱𝟬𝟬元起 / 秒 复杂度面议\n𝟲.𝗞𝗙𝗖代吃    𝟱𝟬‍元起﻿/ 次  每天都可接\n目前只‌接𝟲‍，其他的还在学"
   },
   "stock_indices": {
     "items": [
@@ -228,16 +228,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49912.48,
-        "change": 131.25,
-        "change_pct": 0.26,
+        "price": 50106.46,
+        "change": 325.23,
+        "change_pct": 0.65,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/24 02:07:45",
-    "updated_at": 1798049265455,
+    "updated": "2026/12/24 07:26:23",
+    "updated_at": 1798068383131,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -246,15 +246,15 @@
     "is_stale": false
   },
   "gold_price": {
-    "today_price": "192.6",
-    "sell_price": "279.8",
+    "today_price": "194.7",
+    "sell_price": "289.7",
     "unit": "元/克"
   },
   "daily_english": {
-    "word": "forestage",
-    "phonetic": "'fɔ:,steidʒ",
-    "translation": "n. 舞台幕布以前的部分",
-    "definition": "n the part of a modern theater stage between the curtain and the orchestra (i.e., in front of the curtain)",
+    "word": "heterogamy",
+    "phonetic": ",hetә'rɔ^әmi",
+    "translation": "n. [生]配子异型,异配生殖,世代交替",
+    "definition": "n. The process of fertilization in plants by an indirect\n   or circuitous method; -- opposed to orthogamy.",
     "collins": null,
     "oxford": false,
     "tag": []

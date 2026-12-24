@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
-  "updated": "2026/12/24 19:18:46",
-  "updated_at": 1798111126055,
+  "date": "2026-12-25",
+  "updated": "2026/12/25 01:54:09",
+  "updated_at": 1798134849717,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期四",
-  "lunar_date": "冬月十六",
-  "is_crazy_thursday": true,
+  "weekday": "星期五",
+  "lunar_date": "冬月十七",
+  "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "24",
-    "week_cn": "星期四",
-    "week_en": "Thu",
+    "day": "25",
+    "week_cn": "星期五",
+    "week_en": "Fri",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十六",
+    "lunar_date": "冬月十七",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 2,
+    "days_left": 1,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 12,
+    "days_left": 11,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "嫁娶",
       "祭祀",
-      "祈福",
-      "求嗣"
+      "沐浴",
+      "理发",
+      "纳财"
     ],
     "ji": [
-      "伐木",
-      "作梁",
-      "动土",
-      "安床"
+      "会亲友",
+      "安葬",
+      "入宅",
+      "移徙"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 8,
+      "days_left": 7,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 22,
+      "days_left": 21,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 43,
+      "days_left": 42,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 58,
+      "days_left": 57,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 74,
+      "days_left": 73,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 75,
+      "days_left": 74,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 78,
+      "days_left": 77,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 100,
+      "days_left": 99,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 106,
+      "days_left": 105,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 128,
+      "days_left": 127,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -175,7 +175,7 @@
   "fun_content": {
     "type": "duanzi",
     "title": "😂 搞笑段子",
-    "text": "猛的一看你不怎么样，仔细一看，还不如猛的一看。"
+    "text": "虽然你搬砖的样子很累，但是，你充钱的样子真的很帅。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -219,39 +219,39 @@
         "change_pct": 0.46,
         "trend": "up",
         "market": "HK",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 50106.46,
-        "change": 325.23,
-        "change_pct": 0.65,
+        "price": 50491.53,
+        "change": 385.07,
+        "change_pct": 0.77,
         "trend": "up",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/24 19:18:47",
-    "updated_at": 1798111127105,
+    "updated": "2026/12/25 01:54:13",
+    "updated_at": 1798134853129,
     "trading_day": {
       "A": true,
-      "HK": true,
+      "HK": false,
       "US": true
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "peddlers",
-    "phonetic": "'pedləz",
-    "translation": "n. <主新闻>不法商贩, （尤指）毒贩( peddler的复数形式 )",
-    "definition": "n. someone who travels about selling his wares (as on the streets or at carnivals)\nn. an unlicensed dealer in illegal drugs",
+    "word": "transmutations",
+    "phonetic": null,
+    "translation": "(transmutation 的复数) n. 变形, 变化, 演变\n[医] 蜕变, 嬗变, 衍变",
+    "definition": "plural of transmutation\nn. an act that changes the form or character or substance of something",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-24",
   "stale_sources": [],
   "schema_version": 1

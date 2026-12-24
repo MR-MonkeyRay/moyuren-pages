@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-25",
+  "updated": "2026/12/25 01:54:09",
+  "updated_at": 1798134849717,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期五",
+  "lunar_date": "冬月十七",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "25",
+    "week_cn": "星期五",
+    "week_en": "Fri",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十七",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 1,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 11,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "沐浴",
+      "理发",
+      "纳财"
+    ],
+    "ji": [
+      "会亲友",
+      "安葬",
+      "入宅",
+      "移徙"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 7,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 21,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 42,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 57,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 73,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 74,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 77,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 99,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 105,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 127,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "CNNIC 报告：我国网民规模达 11.34 亿人，互联网普及率达 80.7%；生成式人工智能用户规模达 7.11 亿人，普及率达 50.6%",
+    "我国微短剧用户规模达 7.7 亿人，较 2025 年 12 月增长 1.06 亿人，微短剧成为用户规模增长最快的应用",
+    "商务部：2026 年消费品以旧换新累计带动相关商品销售额超 2.4 万亿元，惠及超 3 亿人次",
+    "商务部：新能源乘用车渗透率连续八个月突破 60%，其中 11 月份达 72.6%，创历史新高",
+    "汽车强制性国家标准明确：挡位、转向灯、刮水器等关键功能必须保留实体操纵件、与车载大屏解绑",
+    "八部门发文：支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
+    "上海推出 Token 补贴：每月为相关企业提供最高 5000 元基础额度，累计最高 5 万元",
+    "中国数学家王虹再获国际大奖：拿下 2027 年度露丝・利特尔・萨特数学奖，近半年获得 4 个国际奖项",
+    "WTT 世界乒联：孙颖莎连续 5 年登顶女单年终世界第一，松岛辉空首登男子单打年终世界第一",
+    "四川资阳一名八年级学生课堂吃馒头被停课一个月，官方通报：不合规，学校已道歉",
+    "日本人均名义 GDP36414 美元，在经合组织 38 国中排第 23 位，在 G7 国家中连续四年垫底",
+    "马斯克称 Neuralink 研发的视觉脑机接口已准备好首次人体植入，已在猴子身上研究了 5 年",
+    "AI 智能体给哲学家发 “求职信”，提议用工作换取 25 美元劳动报酬，评估机构称 AI 已无法全面监控",
+    "韩国公布公共机构迁移计划：174 家机构将迁出首尔，预计约 3.5 万从业人员随迁",
+    "美巴达成互惠签证协议：美方恢复巴驻美大使签证，巴方核准美候任大使"
+  ],
+  "news_meta": {
+    "date": "2026-12-24",
+    "updated": "2026-12-24T08:25:00+08:00",
+    "updated_at": 1798071931551
+  },
+  "fun_content": {
+    "type": "duanzi",
+    "title": "😂 搞笑段子",
+    "text": "虽然你搬砖的样子很累，但是，你充钱的样子真的很帅。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3583.72,
+        "change": 5.09,
+        "change_pct": 0.14,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10478.06,
+        "change": 40.77,
+        "change_pct": 0.39,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2238.04,
+        "change": 10.71,
+        "change_pct": 0.48,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50491.53,
+        "change": 385.07,
+        "change_pct": 0.77,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/25 01:54:13",
+    "updated_at": 1798134853129,
+    "trading_day": {
+      "A": true,
+      "HK": false,
+      "US": true
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "transmutations",
+    "phonetic": null,
+    "translation": "(transmutation 的复数) n. 变形, 变化, 演变\n[医] 蜕变, 嬗变, 衍变",
+    "definition": "plural of transmutation\nn. an act that changes the form or character or substance of something",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-24",
+  "stale_sources": [],
+  "schema_version": 1
+}

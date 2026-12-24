@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "updated": "2026/12/24 11:38:46",
-  "updated_at": 1798083526632,
+  "updated": "2026/12/24 19:18:46",
+  "updated_at": 1798111126055,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -173,38 +173,80 @@
     "updated_at": 1798071931551
   },
   "fun_content": {
-    "type": "moyu_quote",
-    "title": "🐟 摸鱼语录",
-    "text": "你在认真工作的时候，有人在摸鱼。你在加班的时候，有人在钓鱼。人生苦短，及时摸鱼。"
+    "type": "duanzi",
+    "title": "😂 搞笑段子",
+    "text": "猛的一看你不怎么样，仔细一看，还不如猛的一看。"
   },
-  "kfc_content": "也不知道大家是都过上好日子了还是江郎才尽了，这个点了还不开始发疯狂星期四段子",
-  "kfc_content_full": {
-    "title": "CRAZY THURSDAY",
-    "sub_title": "V我50",
-    "content": "也不知道大家是都过上好日子了还是江郎才尽了，这个点了还不开始发疯狂星期四段子"
-  },
+  "kfc_content": null,
+  "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/24 11:38:54",
-    "updated_at": 1798083534103,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3583.72,
+        "change": 5.09,
+        "change_pct": 0.14,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10478.06,
+        "change": 40.77,
+        "change_pct": 0.39,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2238.04,
+        "change": 10.71,
+        "change_pct": 0.48,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50106.46,
+        "change": 325.23,
+        "change_pct": 0.65,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/24 19:18:47",
+    "updated_at": 1798111127105,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
-  "gold_price": {
-    "today_price": "196",
-    "sell_price": "287",
-    "unit": "元/克"
-  },
+  "gold_price": null,
   "daily_english": {
-    "word": "impearl",
-    "phonetic": "im'pә:l",
-    "translation": "vt. 使成珍珠, 用珍珠装饰",
-    "definition": "v. t. To form into pearls, or into that which resembles\n   pearls.",
+    "word": "peddlers",
+    "phonetic": "'pedləz",
+    "translation": "n. <主新闻>不法商贩, （尤指）毒贩( peddler的复数形式 )",
+    "definition": "n. someone who travels about selling his wares (as on the streets or at carnivals)\nn. an unlicensed dealer in illegal drugs",
     "collins": null,
     "oxford": false,
     "tag": []

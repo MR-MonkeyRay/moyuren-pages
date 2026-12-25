@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
-  "updated": "2026/12/25 06:41:09",
-  "updated_at": 1798152069857,
+  "updated": "2026/12/25 10:57:28",
+  "updated_at": 1798167448142,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -175,28 +175,78 @@
   "fun_content": {
     "type": "duanzi",
     "title": "😂 搞笑段子",
-    "text": "去看精神科时医生说，你没啥抑郁症，你是真的惨。"
+    "text": "别人都是为怎么挣钱而发愁，我却是为怎么花钱而发愁，二十块怎么能花到下月十号？"
   },
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/25 06:41:10",
-    "updated_at": 1798152070947,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3571.1,
+        "change": -12.62,
+        "change_pct": -0.35,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10362.99,
+        "change": -115.07,
+        "change_pct": -1.1,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2207.39,
+        "change": -30.65,
+        "change_pct": -1.37,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50539.15,
+        "change": 432.69,
+        "change_pct": 0.86,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/25 10:57:31",
+    "updated_at": 1798167451810,
     "trading_day": {
       "A": true,
       "HK": false,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "decking",
-    "phonetic": "'dekiŋ",
-    "translation": "n. 装饰, 桥面板, 盖板",
-    "definition": "v be beautiful to look at\nv decorate",
+    "word": "offprinting",
+    "phonetic": null,
+    "translation": "n. 翻印；选刊\n[网络] 单行本；抽印；抽印本",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

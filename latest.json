@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
-  "updated": "2026/12/25 10:57:28",
-  "updated_at": 1798167448142,
+  "updated": "2026/12/25 18:13:11",
+  "updated_at": 1798193591785,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -173,9 +173,9 @@
     "updated_at": 1798147834070
   },
   "fun_content": {
-    "type": "duanzi",
-    "title": "😂 搞笑段子",
-    "text": "别人都是为怎么挣钱而发愁，我却是为怎么花钱而发愁，二十块怎么能花到下月十号？"
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
   },
   "kfc_content": null,
   "kfc_content_full": null,
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3571.1,
-        "change": -12.62,
-        "change_pct": -0.35,
+        "price": 3557.74,
+        "change": -25.98,
+        "change_pct": -0.72,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -194,9 +194,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10362.99,
-        "change": -115.07,
-        "change_pct": -1.1,
+        "price": 10310.05,
+        "change": -168.01,
+        "change_pct": -1.6,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +204,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2207.39,
-        "change": -30.65,
-        "change_pct": -1.37,
+        "price": 2189.33,
+        "change": -48.71,
+        "change_pct": -2.18,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -229,23 +229,23 @@
         "change_pct": 0.86,
         "trend": "up",
         "market": "US",
-        "is_trading_day": true
+        "is_trading_day": false
       }
     ],
-    "updated": "2026/12/25 10:57:31",
-    "updated_at": 1798167451810,
+    "updated": "2026/12/25 18:13:14",
+    "updated_at": 1798193594887,
     "trading_day": {
       "A": true,
       "HK": false,
-      "US": true
+      "US": false
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "offprinting",
+    "word": "peerie",
     "phonetic": null,
-    "translation": "n. 翻印；选刊\n[网络] 单行本；抽印；抽印本",
+    "translation": "[网络] 同侪",
     "definition": null,
     "collins": null,
     "oxford": false,

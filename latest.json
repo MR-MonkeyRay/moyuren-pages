@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026/12/25 18:13:11",
-  "updated_at": 1798193591785,
+  "date": "2026-12-26",
+  "updated": "2026/12/26 01:20:42",
+  "updated_at": 1798219242893,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期五",
-  "lunar_date": "冬月十七",
+  "weekday": "星期六",
+  "lunar_date": "冬月十八",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "25",
-    "week_cn": "星期五",
-    "week_en": "Fri",
+    "day": "26",
+    "week_cn": "星期六",
+    "week_en": "Sat",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十七",
+    "lunar_date": "冬月十八",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -33,29 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 1,
-    "is_weekend": false
+    "days_left": 0,
+    "is_weekend": true
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 11,
+    "days_left": 10,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
+      "纳采",
+      "订盟",
       "祭祀",
-      "沐浴",
-      "理发",
-      "纳财"
+      "祈福"
     ],
     "ji": [
-      "会亲友",
-      "安葬",
-      "入宅",
-      "移徙"
+      "嫁娶",
+      "开市",
+      "出火",
+      "进人口"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 7,
+      "days_left": 6,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 21,
+      "days_left": 20,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 42,
+      "days_left": 41,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 57,
+      "days_left": 56,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 73,
+      "days_left": 72,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 74,
+      "days_left": 73,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 77,
+      "days_left": 76,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 99,
+      "days_left": 98,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 105,
+      "days_left": 104,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 127,
+      "days_left": 126,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -189,7 +189,7 @@
         "change_pct": -0.72,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "399001",
@@ -199,7 +199,7 @@
         "change_pct": -1.6,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "399006",
@@ -209,7 +209,7 @@
         "change_pct": -2.18,
         "trend": "down",
         "market": "A",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "HSI",
@@ -232,10 +232,10 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/25 18:13:14",
-    "updated_at": 1798193594887,
+    "updated": "2026/12/26 01:20:47",
+    "updated_at": 1798219247131,
     "trading_day": {
-      "A": true,
+      "A": false,
       "HK": false,
       "US": false
     },
@@ -243,15 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "peerie",
-    "phonetic": null,
-    "translation": "[网络] 同侪",
-    "definition": null,
+    "word": "pouter",
+    "phonetic": "'pautә",
+    "translation": "n. 撅嘴生气的人, 球胸鸽",
+    "definition": "n someone with a habitually sullen or gloomy expression\nn one of a breed of pigeon that enlarge their crop until their breast is puffed out",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-25",
   "stale_sources": [],
   "schema_version": 1

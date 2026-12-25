@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-26",
+  "updated": "2026/12/26 01:20:42",
+  "updated_at": 1798219242893,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期六",
+  "lunar_date": "冬月十八",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "26",
+    "week_cn": "星期六",
+    "week_en": "Sat",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十八",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 10,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "纳采",
+      "订盟",
+      "祭祀",
+      "祈福"
+    ],
+    "ji": [
+      "嫁娶",
+      "开市",
+      "出火",
+      "进人口"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 6,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 20,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 41,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 56,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 72,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 73,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 76,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 98,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 104,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 126,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "国内机票价格大跳水：有航班 930 元跌至 125 元，多地低至 0.7 折",
+    "泉州、西安、开封、徐州多地明确，跨年夜不组织官方庆祝活动",
+    "多地有奖征集涉烟花爆竹线索，张家界永定区最高奖 10 万元",
+    "中疾控：全国流感活动整体上升趋缓，北方省份流感病毒检测阳性率下降",
+    "卫健委：今年育儿补贴已发放超过 2900 万人，明年 1 月 4 日开启新一年度申请",
+    "医保局：2027 年 1 月 1 日后回输 CAR-T 即可报销，符合条件患者自付费用有望降至 10 万元以内",
+    "2027 年度我国载人航天飞行任务清单：将组织实施嫦娥七号、揽月一号等八次飞行任务",
+    "本科高薪专业 10 年榜：本科毕业半年月薪 6435 元，信息安全连霸 9 年首次让位，微电子以 7814 元登顶第一",
+    "中国小学生数量前十省份出炉：6 个省份超 500 万人，广东是唯一超 1000 万人的省份，连续 7 年位居第一",
+    "香港拟把 “抓娃娃机” 列入博彩规管：可能令人成瘾，经营须申领有奖娱乐游戏牌照",
+    "乌拉圭将于 2027 年 1 月 1 日起对中国公民免签，最长停留期限为 90 天，并可申请延长 90 天",
+    "韩国今年前 11 个月接待外国游客 2115 万人次，同比增长 21.4%，已超过 2025 年全年",
+    "印度展示该国最大盾构机，直径 15.62 米，核心部件来自德国",
+    "特朗普 “金卡” 移民计划遇冷：一共收到 88 份申请，仅 3 份获批，定价已从 500 万降价到 100 万美元",
+    "俄乌圣诞节停火已生效，将持续 48 小时；欧盟及欧洲多国呼吁延长停火时间"
+  ],
+  "news_meta": {
+    "date": "2026-12-25",
+    "updated": "2026-12-25T05:30:00+08:00",
+    "updated_at": 1798147834070
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3557.74,
+        "change": -25.98,
+        "change_pct": -0.72,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10310.05,
+        "change": -168.01,
+        "change_pct": -1.6,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2189.33,
+        "change": -48.71,
+        "change_pct": -2.18,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50539.15,
+        "change": 432.69,
+        "change_pct": 0.86,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/26 01:20:47",
+    "updated_at": 1798219247131,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "pouter",
+    "phonetic": "'pautә",
+    "translation": "n. 撅嘴生气的人, 球胸鸽",
+    "definition": "n someone with a habitually sullen or gloomy expression\nn one of a breed of pigeon that enlarge their crop until their breast is puffed out",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-25",
+  "stale_sources": [],
+  "schema_version": 1
+}

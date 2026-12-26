@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "updated": "2026/12/27 04:18:03",
-  "updated_at": 1798316283123,
+  "updated": "2026/12/27 07:56:05",
+  "updated_at": 1798329365004,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/27 04:18:07",
-    "updated_at": 1798316287446,
+    "updated": "2026/12/27 07:56:08",
+    "updated_at": 1798329368984,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "wadeable",
-    "phonetic": "'weidәbl",
-    "translation": "a. 可涉水过的",
-    "definition": null,
+    "word": "sundews",
+    "phonetic": null,
+    "translation": "(sundew 的复数) n. 茅膏菜\n[医] 茅膏菜[属植物]",
+    "definition": "plural of sundew\nn. any of various bog plants of the genus Drosera having leaves covered with sticky hairs that trap and digest insects; cosmopolitan in distribution",
     "collins": null,
     "oxford": false,
     "tag": []

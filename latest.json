@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "updated": "2026/12/26 10:34:02",
-  "updated_at": 1798252442374,
+  "updated": "2026/12/26 17:38:52",
+  "updated_at": 1798277932870,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/26 10:34:06",
-    "updated_at": 1798252446308,
+    "updated": "2026/12/26 17:38:55",
+    "updated_at": 1798277935975,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "undomesticated",
-    "phonetic": "'ʌndә'mestikeitid",
-    "translation": "a. 未驯服的, 不适应家庭生活的, 不喜欢家庭的, 不善于做家务的, 不爱做家务的",
-    "definition": "s. not domesticated\ns. unaccustomed to home life",
+    "word": "sharker",
+    "phonetic": "'ʃɑ:kər",
+    "translation": " 骗子",
+    "definition": "n. One who lives by sharking.",
     "collins": null,
     "oxford": false,
     "tag": []

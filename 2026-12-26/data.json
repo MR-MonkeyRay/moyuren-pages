@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "updated": "2026/12/26 06:07:12",
-  "updated_at": 1798236432473,
+  "updated": "2026/12/26 10:34:02",
+  "updated_at": 1798252442374,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/26 06:07:15",
-    "updated_at": 1798236435232,
+    "updated": "2026/12/26 10:34:06",
+    "updated_at": 1798252446308,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "luteinize",
-    "phonetic": "'lu:ti:inaiz",
-    "translation": "v. 使成为黄体部份",
-    "definition": null,
+    "word": "undomesticated",
+    "phonetic": "'ʌndә'mestikeitid",
+    "translation": "a. 未驯服的, 不适应家庭生活的, 不喜欢家庭的, 不善于做家务的, 不爱做家务的",
+    "definition": "s. not domesticated\ns. unaccustomed to home life",
     "collins": null,
     "oxford": false,
     "tag": []

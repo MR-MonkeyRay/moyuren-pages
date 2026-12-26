@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "updated": "2026/12/27 00:10:25",
-  "updated_at": 1798301425002,
+  "updated": "2026/12/27 04:18:03",
+  "updated_at": 1798316283123,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/27 00:10:32",
-    "updated_at": 1798301432249,
+    "updated": "2026/12/27 04:18:07",
+    "updated_at": 1798316287446,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,9 +243,9 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "tanklike",
-    "phonetic": null,
-    "translation": "[网络] 坦克式",
+    "word": "wadeable",
+    "phonetic": "'weidәbl",
+    "translation": "a. 可涉水过的",
     "definition": null,
     "collins": null,
     "oxford": false,

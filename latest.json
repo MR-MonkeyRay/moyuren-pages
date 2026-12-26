@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "updated": "2026/12/26 17:38:52",
-  "updated_at": 1798277932870,
+  "date": "2026-12-27",
+  "updated": "2026/12/27 00:10:25",
+  "updated_at": 1798301425002,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期六",
-  "lunar_date": "冬月十八",
+  "weekday": "星期日",
+  "lunar_date": "冬月十九",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "26",
-    "week_cn": "星期六",
-    "week_en": "Sat",
+    "day": "27",
+    "week_cn": "星期日",
+    "week_en": "Sun",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十八",
+    "lunar_date": "冬月十九",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -40,22 +40,22 @@
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 10,
+    "days_left": 9,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "纳采",
-      "订盟",
-      "祭祀",
-      "祈福"
+      "入宅",
+      "移徙",
+      "出行",
+      "进人口"
     ],
     "ji": [
       "嫁娶",
       "开市",
-      "出火",
-      "进人口"
+      "安床",
+      "栽种"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 6,
+      "days_left": 5,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 20,
+      "days_left": 19,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 41,
+      "days_left": 40,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 56,
+      "days_left": 55,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 72,
+      "days_left": 71,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 73,
+      "days_left": 72,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 76,
+      "days_left": 75,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 98,
+      "days_left": 97,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 104,
+      "days_left": 103,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 126,
+      "days_left": 125,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/26 17:38:55",
-    "updated_at": 1798277935975,
+    "updated": "2026/12/27 00:10:32",
+    "updated_at": 1798301432249,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,15 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "sharker",
-    "phonetic": "'ʃɑ:kər",
-    "translation": " 骗子",
-    "definition": "n. One who lives by sharking.",
+    "word": "tanklike",
+    "phonetic": null,
+    "translation": "[网络] 坦克式",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-26",
   "stale_sources": [],
   "schema_version": 1

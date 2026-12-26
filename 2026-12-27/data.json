@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-27",
+  "updated": "2026/12/27 00:10:25",
+  "updated_at": 1798301425002,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期日",
+  "lunar_date": "冬月十九",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "27",
+    "week_cn": "星期日",
+    "week_en": "Sun",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月十九",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 9,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "入宅",
+      "移徙",
+      "出行",
+      "进人口"
+    ],
+    "ji": [
+      "嫁娶",
+      "开市",
+      "安床",
+      "栽种"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 5,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 19,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 40,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 55,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 71,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 72,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 75,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 97,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 103,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 125,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "《2026 中国制造强国发展指数报告》发布，我国制造强国发展指数稳居全球第三",
+    "央行上海总部：11 月份长三角地区人民币存款增加 2467 亿元，同比多增 76 亿元",
+    "商务部：1-11 月全国吸收外资 6616.3 亿元人民币，同比下降 4.6%",
+    "住建部：明年要努力稳住房地产市场，“一项目一策” 推动库存处置",
+    "全国最能生娃省份排名来了：广东出生人口 100.3 万，连续 8 年居全国第一；河南、山东分列二三位",
+    "广东：到 2030 年新增普通高中学位 100 万个，普通高中占高中阶段录取比例达到 70% 以上",
+    "京东 2026 年终奖公布：20 薪如期落地，最高 12 倍月薪年终奖，采销员工全年平均 26 薪上不封顶",
+    "上海出租车 “一车双价” 落地：路边扬招打表计费，线上下单按网约车平台规则",
+    "北京：持普通小客车指标市民，可不限次数切换购置燃油车或新能源车",
+    "北京移动：12 月 24 日起，将陆续为用户关闭境外来电和短信接收功能，可按需重新开通",
+    "DeepSeek 搜索 API 上线图片搜索：支持以文搜图和以图搜图，计费标准与文本搜索一致",
+    "马斯克称明年数字超级智能或在几乎所有方面超越人类；此前预测未来 5 至 10 年有望迎来 “全民史诗级收入”",
+    "日本黄瓜价格涨至有统计以来最高值，有超市卖到 16 元一根",
+    "美国 58 岁女子移植猪肾超一年：可以开车做饭，仍容易疲劳、气喘，需服用免疫抑制药物",
+    "美国多地遭受冬季风暴，全美超 24 万用户断电，数千架次航班延误"
+  ],
+  "news_meta": {
+    "date": "2026-12-26",
+    "updated": "2026-12-26T05:30:00+08:00",
+    "updated_at": 1798234232052
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3557.74,
+        "change": -25.98,
+        "change_pct": -0.72,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10310.05,
+        "change": -168.01,
+        "change_pct": -1.6,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2189.33,
+        "change": -48.71,
+        "change_pct": -2.18,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50539.15,
+        "change": 432.69,
+        "change_pct": 0.86,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/27 00:10:32",
+    "updated_at": 1798301432249,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "tanklike",
+    "phonetic": null,
+    "translation": "[网络] 坦克式",
+    "definition": null,
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-26",
+  "stale_sources": [],
+  "schema_version": 1
+}

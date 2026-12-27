@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "updated": "2026/12/27 13:26:28",
-  "updated_at": 1798349188096,
+  "updated": "2026/12/27 19:59:42",
+  "updated_at": 1798372782793,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/27 13:26:32",
-    "updated_at": 1798349192391,
+    "updated": "2026/12/27 19:59:46",
+    "updated_at": 1798372786388,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "redshanks",
+    "word": "leggier",
     "phonetic": null,
-    "translation": "(redshank 的复数) n. 红脚鹬",
-    "definition": "plural of redshank\nn. a common Old World wading bird with long red legs",
+    "translation": "a. 长腿的；茎长的；腿细长的 (leggy的变形)",
+    "definition": "s. (of plants) having tall spindly stems\ns. having long legs",
     "collins": null,
     "oxford": false,
     "tag": []

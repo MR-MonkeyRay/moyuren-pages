@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-28",
+  "updated": "2026/12/28 01:59:30",
+  "updated_at": 1798394370366,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期一",
+  "lunar_date": "冬月二十",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2026.12",
+    "day": "28",
+    "week_cn": "星期一",
+    "week_en": "Mon",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月二十",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": null,
+    "is_holiday": false
+  },
+  "weekend": {
+    "days_left": 5,
+    "is_weekend": false
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 8,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "造畜稠",
+      "教牛马"
+    ],
+    "ji": [
+      "入宅",
+      "移徙",
+      "分居",
+      "作灶"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 4,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 18,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 39,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 54,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 70,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 71,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 74,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 96,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 102,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 124,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "2027 年日历和 2021 年一模一样：所有日期对应的星期排布完全一致，专家称下一次重合要等到 2038 年",
+    "12 月 28 日夜空将迎 “木星合月”：27 日夜间至 28 日清晨，无需任何设备，抬头就能欣赏到",
+    "2027 年 1 月 1 日起部分车型车船税优惠政策调整：取消对节能汽车减半征收车船税政策",
+    "“国之瑰宝” 子弹库帛书第一卷回归祖国，流失海外 80 载，至此子弹库帛书三卷全部回归",
+    "我国又发现一座大型金矿：新疆腾龙岭矿区探明 27.4 吨金矿资源",
+    "“个人所得税” App 更名为 “个人税费” App：iOS、安卓、鸿蒙版已同步更新",
+    "上海出租车司机考证爆满，交管：7 天安排 277 场考试，近 7000 人参考",
+    "茅台 2027 年加码代售制：采取赛马机制，渠道商佣金最高 8%",
+    "我国日均词元调用量超 1200 万亿，近半年时间增长了一倍多",
+    "2026 年我国人形机器人产量再创新高，人形机器人出货量占到全球九成以上",
+    "日本智库实探深圳机器人产业链，一小时车程内配套齐全，有时当天就能拿到样品",
+    "韩国 28 家出版社收到疑似 AI 训练 “焚书” 大单，22 家完成供货",
+    "韩国全面排查 AI 作弊，近 9000 名考生进入核查名单",
+    "高盛：消费电子涨价潮将延续至明年，预测电脑涨 10%、智能手机涨 5%",
+    "瑞典科学家发现针对幽门螺杆菌的天然抗体，候选疫苗在小鼠实验中成功预防胃癌"
+  ],
+  "news_meta": {
+    "date": "2026-12-27",
+    "updated": "2026-12-27T10:30:00+08:00",
+    "updated_at": 1798338618744
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3557.74,
+        "change": -25.98,
+        "change_pct": -0.72,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10310.05,
+        "change": -168.01,
+        "change_pct": -1.6,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2189.33,
+        "change": -48.71,
+        "change_pct": -2.18,
+        "trend": "down",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50539.15,
+        "change": 432.69,
+        "change_pct": 0.86,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2026/12/28 01:59:36",
+    "updated_at": 1798394376332,
+    "trading_day": {
+      "A": true,
+      "HK": true,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "impregned",
+    "phonetic": null,
+    "translation": "[网络] 浸渍",
+    "definition": null,
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2026-12-27",
+  "stale_sources": [],
+  "schema_version": 1
+}

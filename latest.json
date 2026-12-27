@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "updated": "2026/12/27 19:59:42",
-  "updated_at": 1798372782793,
+  "date": "2026-12-28",
+  "updated": "2026/12/28 01:59:30",
+  "updated_at": 1798394370366,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期日",
-  "lunar_date": "冬月十九",
+  "weekday": "星期一",
+  "lunar_date": "冬月二十",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "27",
-    "week_cn": "星期日",
-    "week_en": "Sun",
+    "day": "28",
+    "week_cn": "星期一",
+    "week_en": "Mon",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月十九",
+    "lunar_date": "冬月二十",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -33,29 +33,27 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 0,
-    "is_weekend": true
+    "days_left": 5,
+    "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 9,
+    "days_left": 8,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "入宅",
-      "移徙",
-      "出行",
-      "进人口"
+      "造畜稠",
+      "教牛马"
     ],
     "ji": [
-      "嫁娶",
-      "开市",
-      "安床",
-      "栽种"
+      "入宅",
+      "移徙",
+      "分居",
+      "作灶"
     ]
   },
   "holidays": [
@@ -64,7 +62,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 5,
+      "days_left": 4,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +71,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 19,
+      "days_left": 18,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +80,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 40,
+      "days_left": 39,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +89,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 55,
+      "days_left": 54,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +98,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 71,
+      "days_left": 70,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +107,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 72,
+      "days_left": 71,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +116,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 75,
+      "days_left": 74,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +125,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 97,
+      "days_left": 96,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +134,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 103,
+      "days_left": 102,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +143,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 125,
+      "days_left": 124,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -189,7 +187,7 @@
         "change_pct": -0.72,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "399001",
@@ -199,7 +197,7 @@
         "change_pct": -1.6,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "399006",
@@ -209,7 +207,7 @@
         "change_pct": -2.18,
         "trend": "down",
         "market": "A",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "HSI",
@@ -219,7 +217,7 @@
         "change_pct": 0.46,
         "trend": "up",
         "market": "HK",
-        "is_trading_day": false
+        "is_trading_day": true
       },
       {
         "code": "DJIA",
@@ -232,26 +230,26 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/27 19:59:46",
-    "updated_at": 1798372786388,
+    "updated": "2026/12/28 01:59:36",
+    "updated_at": 1798394376332,
     "trading_day": {
-      "A": false,
-      "HK": false,
+      "A": true,
+      "HK": true,
       "US": false
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "leggier",
+    "word": "impregned",
     "phonetic": null,
-    "translation": "a. 长腿的；茎长的；腿细长的 (leggy的变形)",
-    "definition": "s. (of plants) having tall spindly stems\ns. having long legs",
+    "translation": "[网络] 浸渍",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-27",
   "stale_sources": [],
   "schema_version": 1

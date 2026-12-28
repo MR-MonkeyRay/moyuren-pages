@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "updated": "2026/12/28 06:06:36",
-  "updated_at": 1798409196269,
+  "updated": "2026/12/28 10:19:07",
+  "updated_at": 1798424347067,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -182,9 +182,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3557.74,
-        "change": -25.98,
-        "change_pct": -0.72,
+        "price": 3556.43,
+        "change": -1.31,
+        "change_pct": -0.04,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -192,9 +192,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10310.05,
-        "change": -168.01,
-        "change_pct": -1.6,
+        "price": 10288.96,
+        "change": -21.09,
+        "change_pct": -0.2,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -202,20 +202,20 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2189.33,
-        "change": -48.71,
-        "change_pct": -2.18,
-        "trend": "down",
+        "price": 2194.39,
+        "change": 5.06,
+        "change_pct": 0.23,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22697.41,
-        "change": 103.92,
-        "change_pct": 0.46,
-        "trend": "up",
+        "price": 22508.76,
+        "change": -188.65,
+        "change_pct": -0.83,
+        "trend": "down",
         "market": "HK",
         "is_trading_day": true
       },
@@ -230,8 +230,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2026/12/28 06:06:39",
-    "updated_at": 1798409199340,
+    "updated": "2026/12/28 10:19:09",
+    "updated_at": 1798424349174,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -241,9 +241,9 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "phallicisms",
-    "phonetic": "'fælɪsɪzəm",
-    "translation": "n. 男性生殖器崇拜；阳物崇拜",
+    "word": "quietisms",
+    "phonetic": null,
+    "translation": "[网络] 安静的",
     "definition": null,
     "collins": null,
     "oxford": false,

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "updated": "2026/12/28 10:19:07",
-  "updated_at": 1798424347067,
+  "updated": "2026/12/28 18:13:33",
+  "updated_at": 1798452813431,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -182,9 +182,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3556.43,
-        "change": -1.31,
-        "change_pct": -0.04,
+        "price": 3553.67,
+        "change": -4.07,
+        "change_pct": -0.11,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -192,9 +192,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10288.96,
-        "change": -21.09,
-        "change_pct": -0.2,
+        "price": 10274.88,
+        "change": -35.17,
+        "change_pct": -0.34,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -202,8 +202,8 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2194.39,
-        "change": 5.06,
+        "price": 2194.4,
+        "change": 5.07,
         "change_pct": 0.23,
         "trend": "up",
         "market": "A",
@@ -212,9 +212,9 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22508.76,
-        "change": -188.65,
-        "change_pct": -0.83,
+        "price": 22383.55,
+        "change": -313.86,
+        "change_pct": -1.38,
         "trend": "down",
         "market": "HK",
         "is_trading_day": true
@@ -227,23 +227,23 @@
         "change_pct": 0.86,
         "trend": "up",
         "market": "US",
-        "is_trading_day": false
+        "is_trading_day": true
       }
     ],
-    "updated": "2026/12/28 10:19:09",
-    "updated_at": 1798424349174,
+    "updated": "2026/12/28 18:13:37",
+    "updated_at": 1798452817034,
     "trading_day": {
       "A": true,
       "HK": true,
-      "US": false
+      "US": true
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "quietisms",
+    "word": "bewinged",
     "phonetic": null,
-    "translation": "[网络] 安静的",
+    "translation": "[网络] 摇摆",
     "definition": null,
     "collins": null,
     "oxford": false,

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "updated": "2026/12/28 18:13:33",
-  "updated_at": 1798452813431,
+  "date": "2026-12-29",
+  "updated": "2026/12/29 05:03:07",
+  "updated_at": 1798491787396,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期一",
-  "lunar_date": "冬月二十",
+  "weekday": "星期二",
+  "lunar_date": "冬月廿一",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "28",
-    "week_cn": "星期一",
-    "week_en": "Mon",
+    "day": "29",
+    "week_cn": "星期二",
+    "week_en": "Tue",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月二十",
+    "lunar_date": "冬月廿一",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -33,27 +33,29 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 5,
+    "days_left": 4,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 8,
+    "days_left": 7,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "造畜稠",
-      "教牛马"
+      "订盟",
+      "纳采",
+      "造车器",
+      "祭祀"
     ],
     "ji": [
-      "入宅",
-      "移徙",
-      "分居",
-      "作灶"
+      "破土",
+      "安葬",
+      "行丧",
+      "开生坟"
     ]
   },
   "holidays": [
@@ -62,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 4,
+      "days_left": 3,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -71,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 18,
+      "days_left": 17,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -80,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 39,
+      "days_left": 38,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -89,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 54,
+      "days_left": 53,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -98,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 70,
+      "days_left": 69,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -107,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 71,
+      "days_left": 70,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -116,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 74,
+      "days_left": 73,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -125,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 96,
+      "days_left": 95,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -134,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 102,
+      "days_left": 101,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -143,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 124,
+      "days_left": 123,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -222,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 50539.15,
-        "change": 432.69,
-        "change_pct": 0.86,
-        "trend": "up",
+        "price": 50482.13,
+        "change": -57.02,
+        "change_pct": -0.11,
+        "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/28 18:13:37",
-    "updated_at": 1798452817034,
+    "updated": "2026/12/29 05:03:12",
+    "updated_at": 1798491792730,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -241,15 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "bewinged",
-    "phonetic": null,
-    "translation": "[网络] 摇摆",
-    "definition": null,
+    "word": "antecedes",
+    "phonetic": "ˌæntiˈsi:dz",
+    "translation": "v. 先前, 先行( antecede的第三人称单数 )",
+    "definition": "v be earlier in time; go back further",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-28",
   "stale_sources": [],
   "schema_version": 1

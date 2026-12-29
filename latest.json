@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "updated": "2026/12/29 11:56:22",
-  "updated_at": 1798516582944,
+  "updated": "2026/12/29 20:16:32",
+  "updated_at": 1798546592302,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -180,73 +180,23 @@
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [
-      {
-        "code": "000001",
-        "name": "上证指数",
-        "price": 3562.14,
-        "change": 8.47,
-        "change_pct": 0.24,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399001",
-        "name": "深证成指",
-        "price": 10346.06,
-        "change": 71.18,
-        "change_pct": 0.69,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "399006",
-        "name": "创业板指",
-        "price": 2216.87,
-        "change": 22.47,
-        "change_pct": 1.02,
-        "trend": "up",
-        "market": "A",
-        "is_trading_day": true
-      },
-      {
-        "code": "HSI",
-        "name": "恒生指数",
-        "price": 22600.68,
-        "change": 217.13,
-        "change_pct": 0.97,
-        "trend": "up",
-        "market": "HK",
-        "is_trading_day": true
-      },
-      {
-        "code": "DJIA",
-        "name": "道琼斯",
-        "price": 50481.92,
-        "change": -57.23,
-        "change_pct": -0.11,
-        "trend": "down",
-        "market": "US",
-        "is_trading_day": true
-      }
-    ],
-    "updated": "2026/12/29 11:56:27",
-    "updated_at": 1798516587858,
+    "items": [],
+    "updated": "2026/12/29 20:16:34",
+    "updated_at": 1798546594382,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": false
+    "is_stale": true,
+    "is_data_missing": true
   },
   "gold_price": null,
   "daily_english": {
-    "word": "reunify",
-    "phonetic": "ri:'ju:nifai",
-    "translation": "vt. 使重新统一",
-    "definition": "v. unify again, as of a country",
+    "word": "igloos",
+    "phonetic": "ˈɪglu:z",
+    "translation": "n. 雪块砌成的圆顶小屋( igloo的复数形式 )",
+    "definition": "n. an Eskimo hut; usually built of blocks (of sod or snow) in the shape of a dome",
     "collins": null,
     "oxford": false,
     "tag": []

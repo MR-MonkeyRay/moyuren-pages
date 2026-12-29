@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026/12/29 20:16:32",
-  "updated_at": 1798546592302,
+  "date": "2026-12-30",
+  "updated": "2026/12/30 04:21:34",
+  "updated_at": 1798575694751,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期二",
-  "lunar_date": "冬月廿一",
+  "weekday": "星期三",
+  "lunar_date": "冬月廿二",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2026.12",
-    "day": "29",
-    "week_cn": "星期二",
-    "week_en": "Tue",
+    "day": "30",
+    "week_cn": "星期三",
+    "week_en": "Wed",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月廿一",
+    "lunar_date": "冬月廿二",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -33,14 +33,14 @@
     "is_holiday": false
   },
   "weekend": {
-    "days_left": 4,
+    "days_left": 3,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 7,
+    "days_left": 6,
     "date": "2027-01-05",
     "is_today": false
   },
@@ -48,14 +48,14 @@
     "yi": [
       "订盟",
       "纳采",
-      "造车器",
-      "祭祀"
+      "会亲友",
+      "安机械"
     ],
     "ji": [
-      "破土",
-      "安葬",
-      "行丧",
-      "开生坟"
+      "祈福",
+      "出火",
+      "嫁娶",
+      "入宅"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 3,
+      "days_left": 2,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 17,
+      "days_left": 16,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 38,
+      "days_left": 37,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 53,
+      "days_left": 52,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 69,
+      "days_left": 68,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 70,
+      "days_left": 69,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 73,
+      "days_left": 72,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 95,
+      "days_left": 94,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 101,
+      "days_left": 100,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 123,
+      "days_left": 122,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -180,28 +180,80 @@
   "kfc_content": null,
   "kfc_content_full": null,
   "stock_indices": {
-    "items": [],
-    "updated": "2026/12/29 20:16:34",
-    "updated_at": 1798546594382,
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3562.5,
+        "change": 8.83,
+        "change_pct": 0.25,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10317.81,
+        "change": 42.93,
+        "change_pct": 0.42,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2199.48,
+        "change": 5.08,
+        "change_pct": 0.23,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": true
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22496.09,
+        "change": 112.54,
+        "change_pct": 0.5,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": true
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 50485.71,
+        "change": 3.79,
+        "change_pct": 0.01,
+        "trend": "up",
+        "market": "US",
+        "is_trading_day": true
+      }
+    ],
+    "updated": "2026/12/30 04:21:38",
+    "updated_at": 1798575698266,
     "trading_day": {
       "A": true,
       "HK": true,
       "US": true
     },
-    "is_stale": true,
-    "is_data_missing": true
+    "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "igloos",
-    "phonetic": "ˈɪglu:z",
-    "translation": "n. 雪块砌成的圆顶小屋( igloo的复数形式 )",
-    "definition": "n. an Eskimo hut; usually built of blocks (of sod or snow) in the shape of a dome",
+    "word": "prognostic",
+    "phonetic": "prɒg'nɒstik",
+    "translation": "a. 预兆的, 预后的\nn. 先兆, 预测",
+    "definition": "n a sign of something about to happen\ns of or relating to prediction; having value for making predictions",
     "collins": null,
     "oxford": false,
-    "tag": []
+    "tag": [
+      "toefl"
+    ]
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-29",
   "stale_sources": [],
   "schema_version": 1

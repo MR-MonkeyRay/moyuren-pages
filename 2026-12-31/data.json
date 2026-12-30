@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated": "2026/12/31 00:55:00",
-  "updated_at": 1798649700523,
+  "updated": "2026/12/31 06:43:00",
+  "updated_at": 1798670580026,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -224,16 +224,16 @@
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 50111.09,
-        "change": -344.85,
-        "change_pct": -0.68,
+        "price": 49962.51,
+        "change": -493.43,
+        "change_pct": -0.98,
         "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/31 00:55:05",
-    "updated_at": 1798649705716,
+    "updated": "2026/12/31 06:43:04",
+    "updated_at": 1798670584972,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -243,17 +243,13 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "layoff",
-    "phonetic": "'leiɒf",
-    "translation": "n. 临时解雇, 操作停止, 活动停止期间",
-    "definition": "n. the act of laying off an employee or a work force",
-    "collins": 1,
+    "word": "undercarriages",
+    "phonetic": "ˈʌndəˌkæridʒz",
+    "translation": "n. （飞机的）起落架, 车盘, 着陆装置( undercarriage的复数形式 )",
+    "definition": "n. framework that serves as a support for the body of a vehicle",
+    "collins": null,
     "oxford": false,
-    "tag": [
-      "cet6",
-      "ky",
-      "ielts"
-    ]
+    "tag": []
   },
   "is_stale": true,
   "source_date": "2026-12-30",

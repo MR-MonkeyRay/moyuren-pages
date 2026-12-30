@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "updated": "2026/12/30 09:29:54",
-  "updated_at": 1798594194165,
+  "updated": "2026/12/30 16:32:28",
+  "updated_at": 1798619548358,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -184,29 +184,29 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3553.1,
-        "change": -9.4,
-        "change_pct": -0.26,
-        "trend": "down",
+        "price": 3583.57,
+        "change": 21.07,
+        "change_pct": 0.59,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10274.22,
-        "change": -43.59,
-        "change_pct": -0.42,
-        "trend": "down",
+        "price": 10324.18,
+        "change": 6.37,
+        "change_pct": 0.06,
+        "trend": "up",
         "market": "A",
         "is_trading_day": true
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2190.06,
-        "change": -9.42,
-        "change_pct": -0.43,
+        "price": 2195.34,
+        "change": -4.14,
+        "change_pct": -0.19,
         "trend": "down",
         "market": "A",
         "is_trading_day": true
@@ -214,10 +214,10 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22425.24,
-        "change": -70.85,
-        "change_pct": -0.31,
-        "trend": "down",
+        "price": 22723.81,
+        "change": 227.72,
+        "change_pct": 1.01,
+        "trend": "up",
         "market": "HK",
         "is_trading_day": true
       },
@@ -232,8 +232,8 @@
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/30 09:29:57",
-    "updated_at": 1798594197366,
+    "updated": "2026/12/30 16:32:31",
+    "updated_at": 1798619551847,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "wheelless",
+    "word": "peags",
     "phonetic": null,
-    "translation": "a. 无轮的",
-    "definition": "a. having no wheels or having no wheeled vehicles",
+    "translation": "[网络] 后市盈率；聚己二酸乙二醇酯\n(peag 的复数)",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

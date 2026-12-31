@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026/12/31 20:03:39",
-  "updated_at": 1798718619095,
+  "date": "2027-01-01",
+  "updated": "2027/01/01 04:06:43",
+  "updated_at": 1798747603237,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,48 +14,48 @@
       }
     ]
   },
-  "weekday": "星期四",
-  "lunar_date": "冬月廿三",
-  "is_crazy_thursday": true,
+  "weekday": "星期五",
+  "lunar_date": "冬月廿四",
+  "is_crazy_thursday": false,
   "date_info": {
-    "year_month": "2026.12",
-    "day": "31",
-    "week_cn": "星期四",
-    "week_en": "Thu",
+    "year_month": "2027.01",
+    "day": "1",
+    "week_cn": "星期五",
+    "week_en": "Fri",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月廿三",
+    "lunar_date": "冬月廿四",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
-    "festival_solar": null,
+    "festival_solar": "元旦",
     "festival_lunar": null,
-    "legal_holiday": null,
-    "is_holiday": false
+    "legal_holiday": "元旦",
+    "is_holiday": true
   },
   "weekend": {
-    "days_left": 2,
+    "days_left": 1,
     "is_weekend": false
   },
   "payday": null,
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 5,
+    "days_left": 4,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
+      "嫁娶",
+      "冠笄",
       "祭祀",
-      "平治道涂",
-      "修坟",
-      "除服"
+      "祈福"
     ],
     "ji": [
-      "移徙",
-      "入宅",
-      "嫁娶",
-      "掘井"
+      "开市",
+      "纳采",
+      "订盟",
+      "作灶"
     ]
   },
   "holidays": [
@@ -64,7 +64,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "duration": 3,
-      "days_left": 1,
+      "days_left": 0,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 15,
+      "days_left": 14,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 36,
+      "days_left": 35,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 51,
+      "days_left": 50,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 67,
+      "days_left": 66,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 68,
+      "days_left": 67,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 71,
+      "days_left": 70,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 93,
+      "days_left": 92,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 99,
+      "days_left": 98,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,7 +145,7 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 121,
+      "days_left": 120,
       "is_legal_holiday": true,
       "is_off_day": true
     }
@@ -219,39 +219,39 @@
         "change_pct": 0.22,
         "trend": "up",
         "market": "HK",
-        "is_trading_day": true
+        "is_trading_day": false
       },
       {
         "code": "DJIA",
         "name": "道琼斯",
-        "price": 49962.51,
-        "change": -493.43,
-        "change_pct": -0.98,
+        "price": 49452.49,
+        "change": -510.02,
+        "change_pct": -1.02,
         "trend": "down",
         "market": "US",
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/31 20:03:42",
-    "updated_at": 1798718622394,
+    "updated": "2027/01/01 04:06:46",
+    "updated_at": 1798747606909,
     "trading_day": {
       "A": true,
-      "HK": true,
+      "HK": false,
       "US": true
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "merls",
-    "phonetic": null,
-    "translation": "[网络] 梅尔斯",
-    "definition": null,
+    "word": "eucharis",
+    "phonetic": "'ju:kәris",
+    "translation": "n. 油加律属植物",
+    "definition": "n. A genus of South American amaryllidaceous plants with\n   large and beautiful white blossoms.",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2026-12-31",
   "stale_sources": [],
   "schema_version": 1

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated": "2026/12/31 11:32:17",
-  "updated_at": 1798687937334,
+  "updated": "2026/12/31 20:03:39",
+  "updated_at": 1798718619095,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -184,9 +184,9 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3589.09,
-        "change": 5.52,
-        "change_pct": 0.15,
+        "price": 3610.97,
+        "change": 27.4,
+        "change_pct": 0.76,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -194,9 +194,9 @@
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10423.7,
-        "change": 99.52,
-        "change_pct": 0.96,
+        "price": 10497.77,
+        "change": 173.59,
+        "change_pct": 1.68,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -204,9 +204,9 @@
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2205.6,
-        "change": 10.26,
-        "change_pct": 0.47,
+        "price": 2227.2,
+        "change": 31.86,
+        "change_pct": 1.45,
         "trend": "up",
         "market": "A",
         "is_trading_day": true
@@ -214,10 +214,10 @@
       {
         "code": "HSI",
         "name": "恒生指数",
-        "price": 22679.22,
-        "change": -44.59,
-        "change_pct": -0.2,
-        "trend": "down",
+        "price": 22773.48,
+        "change": 49.67,
+        "change_pct": 0.22,
+        "trend": "up",
         "market": "HK",
         "is_trading_day": true
       },
@@ -232,8 +232,8 @@
         "is_trading_day": true
       }
     ],
-    "updated": "2026/12/31 11:32:21",
-    "updated_at": 1798687941039,
+    "updated": "2026/12/31 20:03:42",
+    "updated_at": 1798718622394,
     "trading_day": {
       "A": true,
       "HK": true,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "gesneria",
-    "phonetic": "^es'niәriә",
-    "translation": "a. [植]苦苣苔科的",
-    "definition": "n any plant of the genus Gesneria",
+    "word": "merls",
+    "phonetic": null,
+    "translation": "[网络] 梅尔斯",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

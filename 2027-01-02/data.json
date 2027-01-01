@@ -1,0 +1,258 @@
+{
+  "date": "2027-01-02",
+  "updated": "2027/01/02 02:01:53",
+  "updated_at": 1798826513324,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期六",
+  "lunar_date": "冬月廿五",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2027.01",
+    "day": "2",
+    "week_cn": "星期六",
+    "week_en": "Sat",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月廿五",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": "元旦",
+    "is_holiday": true
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 3,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "嫁娶",
+      "订盟",
+      "纳采",
+      "祭祀"
+    ],
+    "ji": [
+      "出行",
+      "掘井",
+      "破土",
+      "行丧"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 0,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 13,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 34,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 49,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 65,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 66,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 69,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 91,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 97,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 119,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "2027 年 “新年甲骨文字” 揭晓：“兴” 字脱颖而出，成为 2027 年 “新年甲骨文字”",
+    "中央气象台发布寒潮黄色预警：中东部大部气温普遍下降 6～8℃，局地降温 16℃ 以上",
+    "2027 年 1 月 1 日起一批国家标准将实施：含儿童手表、汽车门把手、汽车辅助驾驶等",
+    "国内航线燃油附加费迎新年首降：1 月 5 日起，800 公里以下航线降 30 元，800 公里以上航线降 60 元",
+    "手机退出国补，多家手机厂商对中高端机型调价，降价幅度部分达千元",
+    "2027 深圳消费补贴 1 月 1 日开启：无人机、黄金珠宝等纳入补贴，最高补贴 500 元",
+    "深圳公积金新规：装修最高提取 25 万元，交物业费每月最高提取 550 元，自 1 月 11 日起施行",
+    "统计局：12 月份制造业 PMI 为 49.5%，比上月上升 0.1 个百分点，制造业景气水平略有回升",
+    "2026 年 A 股收官：沪指全年跌 9.02%、创业板指跌 30.47%，全市场有 958 股上涨，九州一轨涨 259.87% 成最牛股",
+    "2026 国际金价累计跌约 18%，创 13 年最大年度跌幅；国内品牌金饰较高点每克回落约 600 元",
+    "2026 年人民币对美元即期汇率升值超 4.5%，中间价升值超 4.6%",
+    "报告：法国连续第二年成为全球最悲观国家，秘鲁则高居全球乐观榜榜首",
+    "德机构预测报告：2026 年年底全球人口达到 83.4 亿，欧盟的人口下降率为 0.3%",
+    "美机构预测 2026 年加密货币被盗金额达 90 亿美元，超去年三倍多，创历史新高",
+    "美国正式退出联合国教科文组织，系美国历史上第三次退出"
+  ],
+  "news_meta": {
+    "date": "2027-01-01",
+    "updated": "2027-01-01T05:30:00+08:00",
+    "updated_at": 1798752634111
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3610.97,
+        "change": 27.4,
+        "change_pct": 0.76,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10497.77,
+        "change": 173.59,
+        "change_pct": 1.68,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2227.2,
+        "change": 31.86,
+        "change_pct": 1.45,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22773.48,
+        "change": 49.67,
+        "change_pct": 0.22,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49520.78,
+        "change": -441.73,
+        "change_pct": -0.88,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2027/01/02 02:01:56",
+    "updated_at": 1798826516688,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "misdemeanors",
+    "phonetic": "mɪsdɪ'mi:nəz",
+    "translation": "n. 轻罪",
+    "definition": "n. a crime less serious than a felony",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2027-01-01",
+  "stale_sources": [],
+  "schema_version": 1
+}

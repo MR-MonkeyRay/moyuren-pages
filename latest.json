@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "updated": "2027/01/01 09:33:45",
-  "updated_at": 1798767225893,
+  "updated": "2027/01/01 17:33:39",
+  "updated_at": 1798796019304,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -229,24 +229,24 @@
         "change_pct": -0.88,
         "trend": "down",
         "market": "US",
-        "is_trading_day": true
+        "is_trading_day": false
       }
     ],
-    "updated": "2027/01/01 09:33:47",
-    "updated_at": 1798767227392,
+    "updated": "2027/01/01 17:33:42",
+    "updated_at": 1798796022280,
     "trading_day": {
       "A": true,
       "HK": false,
-      "US": true
+      "US": false
     },
     "is_stale": false
   },
   "gold_price": null,
   "daily_english": {
-    "word": "linguae",
-    "phonetic": "'lɪŋɡjʊə",
-    "translation": "n. 舌( lingua的名词复数 ); [医]（单lingua）舌",
-    "definition": "pl.  of Lingua",
+    "word": "theophanies",
+    "phonetic": null,
+    "translation": "n. 神的出现( theophany的名词复数 )",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

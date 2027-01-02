@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "updated": "2027/01/02 13:54:16",
-  "updated_at": 1798869256354,
+  "updated": "2027/01/02 21:24:27",
+  "updated_at": 1798896267510,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2027/01/02 13:54:19",
-    "updated_at": 1798869259188,
+    "updated": "2027/01/02 21:24:28",
+    "updated_at": 1798896268909,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "sedations",
-    "phonetic": null,
-    "translation": "[网络] 镇静",
-    "definition": null,
+    "word": "firebrick",
+    "phonetic": "'faiәbrik",
+    "translation": "n. 耐火砖",
+    "definition": "n. brick made of fire clay; used for lining e.g. furnaces and chimneys",
     "collins": null,
     "oxford": false,
     "tag": []

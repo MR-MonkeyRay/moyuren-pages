@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "updated": "2027/01/02 07:59:57",
-  "updated_at": 1798847997399,
+  "updated": "2027/01/02 13:54:16",
+  "updated_at": 1798869256354,
   "images": {
     "moyuren": "moyuren.jpg"
   },
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2027/01/02 08:00:02",
-    "updated_at": 1798848002686,
+    "updated": "2027/01/02 13:54:19",
+    "updated_at": 1798869259188,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,10 +243,10 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "hornets",
-    "phonetic": "'hɔ:nɪts",
-    "translation": "n. 大黄蜂( hornet的复数形式 ); 马蜂; 马蜂窝; 一大堆麻烦",
-    "definition": "n. large stinging paper wasp",
+    "word": "sedations",
+    "phonetic": null,
+    "translation": "[网络] 镇静",
+    "definition": null,
     "collins": null,
     "oxford": false,
     "tag": []

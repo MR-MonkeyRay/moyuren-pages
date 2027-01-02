@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-02",
-  "updated": "2027/01/02 21:24:27",
-  "updated_at": 1798896267510,
+  "date": "2027-01-03",
+  "updated": "2027/01/03 03:03:04",
+  "updated_at": 1798916584018,
   "images": {
     "moyuren": "latest.jpg"
   },
@@ -14,16 +14,16 @@
       }
     ]
   },
-  "weekday": "星期六",
-  "lunar_date": "冬月廿五",
+  "weekday": "星期日",
+  "lunar_date": "冬月廿六",
   "is_crazy_thursday": false,
   "date_info": {
     "year_month": "2027.01",
-    "day": "2",
-    "week_cn": "星期六",
-    "week_en": "Sat",
+    "day": "3",
+    "week_cn": "星期日",
+    "week_en": "Sun",
     "lunar_year": "丙午年",
-    "lunar_date": "冬月廿五",
+    "lunar_date": "冬月廿六",
     "zodiac": "马",
     "constellation": "摩羯座",
     "moon_phase": "残月",
@@ -40,22 +40,22 @@
   "solar_term": {
     "name": "小寒",
     "name_en": "Minor Cold",
-    "days_left": 3,
+    "days_left": 2,
     "date": "2027-01-05",
     "is_today": false
   },
   "guide": {
     "yi": [
-      "嫁娶",
-      "订盟",
-      "纳采",
-      "祭祀"
+      "祭祀",
+      "沐浴",
+      "破屋",
+      "坏垣"
     ],
     "ji": [
-      "出行",
-      "掘井",
-      "破土",
-      "行丧"
+      "嫁娶",
+      "移徙",
+      "入宅",
+      "探病"
     ]
   },
   "holidays": [
@@ -73,7 +73,7 @@
       "start_date": "2027-01-15",
       "end_date": "2027-01-15",
       "duration": 1,
-      "days_left": 13,
+      "days_left": 12,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -82,7 +82,7 @@
       "start_date": "2027-02-05",
       "end_date": "2027-02-13",
       "duration": 9,
-      "days_left": 34,
+      "days_left": 33,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -91,7 +91,7 @@
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "duration": 1,
-      "days_left": 49,
+      "days_left": 48,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -100,7 +100,7 @@
       "start_date": "2027-03-08",
       "end_date": "2027-03-08",
       "duration": 1,
-      "days_left": 65,
+      "days_left": 64,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -109,7 +109,7 @@
       "start_date": "2027-03-09",
       "end_date": "2027-03-09",
       "duration": 1,
-      "days_left": 66,
+      "days_left": 65,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -118,7 +118,7 @@
       "start_date": "2027-03-12",
       "end_date": "2027-03-12",
       "duration": 1,
-      "days_left": 69,
+      "days_left": 68,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -127,7 +127,7 @@
       "start_date": "2027-04-03",
       "end_date": "2027-04-05",
       "duration": 3,
-      "days_left": 91,
+      "days_left": 90,
       "is_legal_holiday": true,
       "is_off_day": true
     },
@@ -136,7 +136,7 @@
       "start_date": "2027-04-09",
       "end_date": "2027-04-09",
       "duration": 1,
-      "days_left": 97,
+      "days_left": 96,
       "is_legal_holiday": false,
       "is_off_day": false
     },
@@ -145,32 +145,32 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-05",
       "duration": 5,
-      "days_left": 119,
+      "days_left": 118,
       "is_legal_holiday": true,
       "is_off_day": true
     }
   ],
   "news_list": [
-    "中秋假日期间全国大部地区气象条件较为适宜，9 月底前华西至黄淮江淮有持续降雨",
-    "全国铁路中秋国庆假期预计发送旅客 2.84 亿人次，日均计划开行旅客列车约 1.3 万列",
-    "央行：9 月 28 日至 10 月 8 日开展隔夜逆回购操作，每日不超过 10000 亿元，呵护跨节资金需求",
-    "三部门：2025 年中国对外直接投资流量 2135.8 亿美元，比上年增长 11.1%",
-    "我国接受过高等教育的人口达 2.7 亿；“双一流” 高校本科未来四年扩招 7.6 万人",
-    "教育部：对标科技发展、国家战略急需优化高校学科专业设置",
-    "苹果出手限制 “摇一摇” 广告：可自主关闭权限，仅国区开放，网友：这波确实苹果良心",
-    "亚运会第 4 日奖牌榜：中国单日狂揽 16 金碾压日韩，累计 48 金 20 银 10 铜一骑绝尘",
-    "2026《财富》中国 40 位 40 岁以下商界精英榜公布：36 岁宇树科技王兴兴、33 岁月之暗面杨植麟、39 岁张雪机车张雪等入选",
-    "经合组织将 2026 年全球经济增速预期由 6 月份估算的 2.8% 上调至 2.9%",
-    "马斯克预测未来世界：20 年后可能有 1000 亿台人形机器人，未来全民高收入",
-    "韩国 7 月出生人口超 2.4 万人，创 2019 年以来同月新高",
-    "特朗普下令要求美国所有官方文件，把人工智能改为 “超级智能”，称人工智能这一叫法低估它了",
-    "美国能源部耗资 2.15 亿美元资助一项竞赛，力图在 2028 年前建成量子计算机",
-    "特朗普在联大发言，预测美伊或在 11 月美国国会中期选举后达成协议"
+    "交通运输部：元旦假期首日全社会跨区域人员流动量预计超 2.05 亿人次，环比增长 1.9%",
+    "多家车企 2026 年销量出炉：比亚迪以 460.58 万辆蝉联冠军，零跑超 100 万辆成新势力销冠",
+    "中指研究院：2026 年我国百城新房价格全年累计涨 1.69%，二手房价全年累计跌 6.12%",
+    "2026 年全国电影票房 341.1 亿元：均票价连续 3 年下降至 39.25 元，近三成观众独自观影",
+    "安徽卫视跨年晚会主持人、演员、观众都是 AI 引热议，网友称：像看了部 AI 短剧",
+    "多部门会商研判：1 月份北方部分地区雪灾风险高，南方多地低温雨雪冰冻风险较高",
+    "2027 首个 “生娃红包”：无痛分娩全国报销，生育保险扩围",
+    "北交所打新规则公开征求意见：网上申购需 1 万元市值，中签后再缴款",
+    "我国最高薪本科专业易主：微电子科学与工程以 7814 元平均月收入首次位居薪资榜首",
+    "国足新一期集训名单出炉：平均年龄降至 25.67 岁，较上次下降近 5 岁，00 后球员占比近七成",
+    "韩国给新婚夫妻发现金：2027 年新登记结婚的夫妻能领 100 万韩元补贴",
+    "英国 “世代禁烟令” 正式生效，2009 年及以后出生者终身不得购买烟草制品",
+    "英国家庭能源价格上限上调 26%，用电和用气年化费用上限上调至 2166 英镑，约 2000 万户家庭受影响",
+    "特斯拉第三代人形机器人亮相：能踢球、搬沙发，全程自主运行无人工远程操控",
+    "美国批准的第二个大规模太空数据中心项目，计划于 2040 年底前完成全部卫星部署"
   ],
   "news_meta": {
     "date": "2027-01-02",
-    "updated": "2027-01-02T05:30:00+08:00",
-    "updated_at": 1798839028523
+    "updated": "2027-01-02T10:10:00+08:00",
+    "updated_at": 1798855857377
   },
   "fun_content": {
     "type": "moyu_quote",
@@ -232,8 +232,8 @@
         "is_trading_day": false
       }
     ],
-    "updated": "2027/01/02 21:24:28",
-    "updated_at": 1798896268909,
+    "updated": "2027/01/03 03:03:08",
+    "updated_at": 1798916588041,
     "trading_day": {
       "A": false,
       "HK": false,
@@ -243,15 +243,15 @@
   },
   "gold_price": null,
   "daily_english": {
-    "word": "firebrick",
-    "phonetic": "'faiәbrik",
-    "translation": "n. 耐火砖",
-    "definition": "n. brick made of fire clay; used for lining e.g. furnaces and chimneys",
+    "word": "seedman",
+    "phonetic": "'si:dmәn",
+    "translation": "n. 播种者, 卖种子的店铺",
+    "definition": "n a dealer in seeds",
     "collins": null,
     "oxford": false,
     "tag": []
   },
-  "is_stale": false,
+  "is_stale": true,
   "source_date": "2027-01-02",
   "stale_sources": [],
   "schema_version": 1

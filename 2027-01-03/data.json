@@ -1,0 +1,258 @@
+{
+  "date": "2027-01-03",
+  "updated": "2027/01/03 03:03:04",
+  "updated_at": 1798916584018,
+  "images": {
+    "moyuren": "moyuren.jpg"
+  },
+  "image_variants": {
+    "moyuren": [
+      {
+        "filename": "moyuren.jpg",
+        "format": "jpeg",
+        "width": 2382
+      }
+    ]
+  },
+  "weekday": "星期日",
+  "lunar_date": "冬月廿六",
+  "is_crazy_thursday": false,
+  "date_info": {
+    "year_month": "2027.01",
+    "day": "3",
+    "week_cn": "星期日",
+    "week_en": "Sun",
+    "lunar_year": "丙午年",
+    "lunar_date": "冬月廿六",
+    "zodiac": "马",
+    "constellation": "摩羯座",
+    "moon_phase": "残月",
+    "festival_solar": null,
+    "festival_lunar": null,
+    "legal_holiday": "元旦",
+    "is_holiday": true
+  },
+  "weekend": {
+    "days_left": 0,
+    "is_weekend": true
+  },
+  "payday": null,
+  "solar_term": {
+    "name": "小寒",
+    "name_en": "Minor Cold",
+    "days_left": 2,
+    "date": "2027-01-05",
+    "is_today": false
+  },
+  "guide": {
+    "yi": [
+      "祭祀",
+      "沐浴",
+      "破屋",
+      "坏垣"
+    ],
+    "ji": [
+      "嫁娶",
+      "移徙",
+      "入宅",
+      "探病"
+    ]
+  },
+  "holidays": [
+    {
+      "name": "元旦",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "duration": 3,
+      "days_left": 0,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "腊八节",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "duration": 1,
+      "days_left": 12,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "春节 · 除夕",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-13",
+      "duration": 9,
+      "days_left": 33,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "元宵节",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "duration": 1,
+      "days_left": 48,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "妇女节",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
+      "duration": 1,
+      "days_left": 64,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "龙头节",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "duration": 1,
+      "days_left": 65,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "植树节",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "duration": 1,
+      "days_left": 68,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "清明节",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "duration": 3,
+      "days_left": 90,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    },
+    {
+      "name": "上巳节",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "duration": 1,
+      "days_left": 96,
+      "is_legal_holiday": false,
+      "is_off_day": false
+    },
+    {
+      "name": "劳动节 · 青年节",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-05",
+      "duration": 5,
+      "days_left": 118,
+      "is_legal_holiday": true,
+      "is_off_day": true
+    }
+  ],
+  "news_list": [
+    "交通运输部：元旦假期首日全社会跨区域人员流动量预计超 2.05 亿人次，环比增长 1.9%",
+    "多家车企 2026 年销量出炉：比亚迪以 460.58 万辆蝉联冠军，零跑超 100 万辆成新势力销冠",
+    "中指研究院：2026 年我国百城新房价格全年累计涨 1.69%，二手房价全年累计跌 6.12%",
+    "2026 年全国电影票房 341.1 亿元：均票价连续 3 年下降至 39.25 元，近三成观众独自观影",
+    "安徽卫视跨年晚会主持人、演员、观众都是 AI 引热议，网友称：像看了部 AI 短剧",
+    "多部门会商研判：1 月份北方部分地区雪灾风险高，南方多地低温雨雪冰冻风险较高",
+    "2027 首个 “生娃红包”：无痛分娩全国报销，生育保险扩围",
+    "北交所打新规则公开征求意见：网上申购需 1 万元市值，中签后再缴款",
+    "我国最高薪本科专业易主：微电子科学与工程以 7814 元平均月收入首次位居薪资榜首",
+    "国足新一期集训名单出炉：平均年龄降至 25.67 岁，较上次下降近 5 岁，00 后球员占比近七成",
+    "韩国给新婚夫妻发现金：2027 年新登记结婚的夫妻能领 100 万韩元补贴",
+    "英国 “世代禁烟令” 正式生效，2009 年及以后出生者终身不得购买烟草制品",
+    "英国家庭能源价格上限上调 26%，用电和用气年化费用上限上调至 2166 英镑，约 2000 万户家庭受影响",
+    "特斯拉第三代人形机器人亮相：能踢球、搬沙发，全程自主运行无人工远程操控",
+    "美国批准的第二个大规模太空数据中心项目，计划于 2040 年底前完成全部卫星部署"
+  ],
+  "news_meta": {
+    "date": "2027-01-02",
+    "updated": "2027-01-02T10:10:00+08:00",
+    "updated_at": 1798855857377
+  },
+  "fun_content": {
+    "type": "moyu_quote",
+    "title": "🐟 摸鱼小贴士",
+    "text": "历史上的今天，世界依然在运转。在这个平凡的日子里，你也可以选择不把事情放在心上。"
+  },
+  "kfc_content": null,
+  "kfc_content_full": null,
+  "stock_indices": {
+    "items": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3610.97,
+        "change": 27.4,
+        "change_pct": 0.76,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 10497.77,
+        "change": 173.59,
+        "change_pct": 1.68,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2227.2,
+        "change": 31.86,
+        "change_pct": 1.45,
+        "trend": "up",
+        "market": "A",
+        "is_trading_day": false
+      },
+      {
+        "code": "HSI",
+        "name": "恒生指数",
+        "price": 22773.48,
+        "change": 49.67,
+        "change_pct": 0.22,
+        "trend": "up",
+        "market": "HK",
+        "is_trading_day": false
+      },
+      {
+        "code": "DJIA",
+        "name": "道琼斯",
+        "price": 49520.78,
+        "change": -441.73,
+        "change_pct": -0.88,
+        "trend": "down",
+        "market": "US",
+        "is_trading_day": false
+      }
+    ],
+    "updated": "2027/01/03 03:03:08",
+    "updated_at": 1798916588041,
+    "trading_day": {
+      "A": false,
+      "HK": false,
+      "US": false
+    },
+    "is_stale": false
+  },
+  "gold_price": null,
+  "daily_english": {
+    "word": "seedman",
+    "phonetic": "'si:dmәn",
+    "translation": "n. 播种者, 卖种子的店铺",
+    "definition": "n a dealer in seeds",
+    "collins": null,
+    "oxford": false,
+    "tag": []
+  },
+  "is_stale": true,
+  "source_date": "2027-01-02",
+  "stale_sources": [],
+  "schema_version": 1
+}
